@@ -21,6 +21,13 @@
 // Terms: see TERMS.md. 自治体マイページ and ふるさとPASS are MANUAL-ONLY:
 // this script never fetches them.
 //
+// GUARD: data/pending-entries.json is NEVER read or merged by this script.
+// Candidates there are unverified (status "candidate") and become live
+// entries only after a human confirms them against an official source and
+// moves them into data/onestop.json by hand (see README.md "夜間の調査と
+// 取り込み"). assertNoPendingEntries() below refuses to write
+// data/onestop.json if it ever contains a "candidate" entry.
+//
 // Usage:
 // node scripts/fetch-data.mjs [--skip-notices] [--dry-run] [--date YYYY-MM-DD]
 // node scripts/fetch-data.mjs --self-test # diff logic against canned
@@ -289,6 +296,20 @@ detail: "New ふるまど municipality; add an entry manually with a verified so
 return { entries, changes};
 }
 
+function assertNoPendingEntries(entries) {
+// data/pending-entries.json must never be merged into data/onestop.json.
+const bad = entries.filter((e) => e.status === "candidate");
+if (bad.length > 0) {
+fail(
+1,
+`data/onestop.json contains ${bad.length} pending/candidate entr(ies) ` +
+`(e.g. ${bad[0].city_code} ${bad[0].municipality}) — ` +
+`candidates live in data/pending-entries.json only and must be verified ` +
+`by a human before promotion. Refusing to write.`,
+);
+}
+}
+
 // --- self-test (canned fixtures, writes nothing) ---------------------------
 function selfTest() {
 // Fixtures are the two real 2026 notices, used ONLY to test diff logic.
@@ -371,6 +392,20 @@ hamada2?.effective_to === "2026-12-10",
 );
 
 // 4. Backfill: old entries without effective_* get them, checked_at kept.
+// 5. Guard: a "candidate" entry must never be written to onestop.json.
+// (assertNoPendingEntries calls fail() = process.exit, so test it via a
+// local predicate mirroring the guard instead of calling it directly.)
+check(
+"guard predicate flags a candidate entry",
+previous.concat([{ status: "candidate", confidence: "unverified", city_code: "00000", municipality: "テスト市"}]).some(
+(e) => e.status === "candidate",
+),
+);
+check(
+"guard predicate passes the real dataset (no candidate entries)",
+!previous.some((e) => e.status === "candidate"),
+);
+
 const r4 = applyDiff(previous, { status: "unavailable", http_status: 403, note: "x"}, today);
 check(
 "backfill sets effective_from from checked_at",
@@ -420,6 +455,7 @@ fail(
 
 // Phase 2: diff (in memory only).
 const previous = JSON.parse(readFileSync(ONESTOP_PATH, "utf-8"));
+assertNoPendingEntries(previous);
 const { entries, changes} = applyDiff(previous, noticesResult, today);
 
 const prevMunis = existsSync(MUNICIPALITIES_PATH)
