@@ -1,0 +1,61 @@
+# ふるさと納税ワンストップ対応表 — 週次データ更新
+#
+# Schedule (approved policy):
+#   - Weekly, every Monday 21:00 UTC (= Tuesday 06:00 JST).
+#   - Twice weekly in the application season: additionally every Thursday
+#     21:00 UTC in December and January (covers Dec 1 – Jan 10, the
+#     deadline season; a few extra January Thursdays after Jan 10 are
+#     harmless and kept for simplicity — GitHub cron cannot express
+#     "Dec 1 – Jan 10" exactly).
+#   - Manual trigger any time (workflow_dispatch).
+#
+# The job runs scripts/fetch-data.mjs with --skip-notices: furumado.jp
+# returns HTTP 403 to direct fetches (bot protection, confirmed
+# 2026-12-13), so the notices check is manual — see TERMS.md and
+# data/diff-*.json. The script still fails loudly if the Geolonia
+# municipality fetch fails, and writes nothing in that case.
+#
+# Commits: changes to data/ are committed directly (no PR) in this
+# prototype repo. The commit happens only when the diff is non-empty.
+# NOTE: this workflow assumes the repo has been pushed to GitHub;
+# this workspace copy is not yet a git repository.
+
+name: Refresh furusato onestop data
+
+on:
+  schedule:
+    # Weekly: Mondays 21:00 UTC
+    - cron: "0 21 * * 1"
+    # Season (Dec–Jan): additionally Thursdays 21:00 UTC
+    - cron: "0 21 * 12,1 4"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Refresh data
+        run: node scripts/fetch-data.mjs --skip-notices
+
+      - name: Commit data changes (only if any)
+        run: |
+          git config user.name "furusato-onestop-bot"
+          git config user.email "furusato-onestop-bot@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then
+            echo "No data changes."
+          else
+            git commit -m "chore(data): refresh onestop data $(date -u +%F) [skip ci]"
+            git push
+          fi
