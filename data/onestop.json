@@ -1,0 +1,179 @@
+[
+  {
+    "candidates": [
+      "自治体マイページ"
+    ],
+    "checked_at": "2026-12-13",
+    "city_code": "43364",
+    "confidence": "verified",
+    "donation_site": "rakuten",
+    "municipality": "玉東町",
+    "notes": "玉東町の楽天ふるさと納税Q&Aに「オンライン（自治体マイページ）からでも申請可能」と記載。JALふるさと納税のオンライン申請対象自治体一覧にも玉東町が自治体マイページ側で掲載されている。",
+    "prefecture": "熊本県",
+    "source_url": "https://www.rakuten.ne.jp/gold/f433641-gyokuto/gy_faq.html",
+    "effective_from": "2026-12-13",
+    "effective_to": null,
+    "status": "active"
+  },
+  {
+    "candidates": [
+      "自治体マイページ"
+    ],
+    "checked_at": "2026-12-13",
+    "city_code": "43513",
+    "confidence": "verified",
+    "donation_site": "rakuten",
+    "municipality": "球磨村",
+    "notes": "JALふるさと納税の球磨村ページに、村からの案内として「オンラインでワンストップ特例申請が行える『自治体マイページ（無料）』をご利用いただけます」と記載。楽天サイト固有の案内ページでは未確認だが、窓口は寄付先自治体が導入するシステムで決まるため、自治体マイページを候補とする。",
+    "prefecture": "熊本県",
+    "source_url": "https://furusato.jal.co.jp/municipality/435139",
+    "effective_from": "2026-12-13",
+    "effective_to": null,
+    "status": "active"
+  },
+  {
+    "candidates": [
+      "ふるまど"
+    ],
+    "checked_at": "2026-12-13",
+    "city_code": "01609",
+    "confidence": "unverified",
+    "donation_site": "rakuten",
+    "municipality": "えりも町",
+    "notes": "未検証：ふるさとチョイスのえりも町返礼品ページに「オンラインワンストップ対応：おてがるチョイスアプリ ワンストップ申請／ふるまど」と記載があり、自治体としてふるまどに対応していることは示唆される。ただし楽天ふるさと納税の店舗ページでは「ワンストップオンライン」の選択肢があることは確認できたが、窓口名として「ふるまど」とは明記されていなかった。楽天での寄付確認メール／自治体からの案内で要確認。",
+    "prefecture": "北海道",
+    "source_url": "https://www.furusato-tax.jp/product/detail/01609/7274950",
+    "effective_from": "2026-12-13",
+    "effective_to": null,
+    "status": "active"
+  },
+  {
+    "candidates": [
+      "ふるさとPASS"
+    ],
+    "checked_at": "2026-12-13",
+    "city_code": "01641",
+    "confidence": "verified",
+    "donation_site": "rakuten",
+    "municipality": "大樹町",
+    "notes": "大樹町公式ホームページのワンストップ特例申請制度ページに「さとふる会員以外の方（ふるさとPASS）」と記載。JALふるさと納税の大樹町ページにも電子申請としてが記載されている。楽天での寄付も「さとふる会員以外」に該当するため、ふるさとPASSを候補とする。",
+    "prefecture": "北海道",
+    "source_url": "https://www.town.taiki.hokkaido.jp/kurashi-tetsuzuki/zeikin/2/3249.html",
+    "effective_from": "2026-12-13",
+    "effective_to": null,
+    "status": "active"
+  },
+  {
+    "candidates": [
+      "ふるまど"
+    ],
+    "checked_at": "2026-12-13",
+    "city_code": "32202",
+    "confidence": "verified",
+    "donation_site": "rakuten",
+    "municipality": "浜田市",
+    "notes": "浜田市公式ホームページのふるさと寄附Q&Aに「オンラインでワンストップの受付確認や書類のダウンロードが出来るサービス」と記載。ふるさとチョイスの浜田市返礼品ページにも「オンラインワンストップ対応：ふるまど」と記載。",
+    "prefecture": "島根県",
+    "source_url": "https://www.city.hamada.shimane.jp/www/contents/1690184169766/index.html",
+    "effective_from": "2026-12-13",
+    "effective_to": null,
+    "status": "active"
+  },
+  {
+    "candidates": [
+      "ふるさとPASS"
+    ],
+    "checked_at": "2026-12-13",
+    "city_code": "22211",
+    "confidence": "verified",
+    "donation_site": "rakuten",
+    "municipality": "磐田市",
+    "notes": "磐田市公式ホームページに、楽天を含む12サイトからの申込者は「ふるさとPASS」からオンライン申請が可能と明記。同じ自治体でも寄付サイトで窓口が変わる好例。",
+    "prefecture": "静岡県",
+    "source_url": "https://www.city.iwata.shizuoka.jp/shiseijouhou/fukusato_nouzei/1002781.html",
+    "effective_from": "2026-12-13",
+    "effective_to": null,
+    "status": "active"
+  },
+  {
+    "candidates": [
+      "さとふるアプリdeワンストップ申請"
+    ],
+    "checked_at": "2026-12-13",
+    "city_code": "22211",
+    "confidence": "verified",
+    "donation_site": "satofull",
+    "municipality": "磐田市",
+    "notes": "磐田市公式ホームページに「『さとふる』からお申込された方：『さとふるアプリdeワンストップ申請』が利用できます」と明記。",
+    "prefecture": "静岡県",
+    "source_url": "https://www.city.iwata.shizuoka.jp/shiseijouhou/fukusato_nouzei/1002781.html",
+    "effective_from": "2026-12-13",
+    "effective_to": null,
+    "status": "active"
+  },
+  {
+    "candidates": [
+      "自治体マイページ"
+    ],
+    "checked_at": "2026-12-13",
+    "city_code": "22211",
+    "confidence": "verified",
+    "donation_site": "mymegaphone",
+    "municipality": "磐田市",
+    "notes": "磐田市公式ホームページに「『マイメガホン』からお申込された方：申請専用サイト『自治体マイページ』にてお手続きいただけます」と明記。",
+    "prefecture": "静岡県",
+    "source_url": "https://www.city.iwata.shizuoka.jp/shiseijouhou/fukusato_nouzei/1002781.html",
+    "effective_from": "2026-12-13",
+    "effective_to": null,
+    "status": "active"
+  },
+  {
+    "candidates": [
+      "さとふるアプリdeワンストップ申請"
+    ],
+    "checked_at": "2026-12-13",
+    "city_code": "10205",
+    "confidence": "verified",
+    "donation_site": "satofull",
+    "municipality": "太田市",
+    "notes": "太田市公式ホームページに「さとふるからのご寄附：『さとふるアプリdeワンストップ申請』」と明記。",
+    "prefecture": "群馬県",
+    "source_url": "https://www.city.ota.gunma.jp/site/furusato/1038312.html",
+    "effective_from": "2026-12-13",
+    "effective_to": null,
+    "status": "active"
+  },
+  {
+    "candidates": [
+      "Yahoo!ショッピングアプリでワンストップ電子申請"
+    ],
+    "checked_at": "2026-12-13",
+    "city_code": "10205",
+    "confidence": "verified",
+    "donation_site": "yahoo",
+    "municipality": "太田市",
+    "notes": "太田市公式ホームページに「Yahoo!ふるさと納税からのご寄附：『Yahoo!ショッピングアプリでワンストップ電子申請』」と明記。",
+    "prefecture": "群馬県",
+    "source_url": "https://www.city.ota.gunma.jp/site/furusato/1038312.html",
+    "effective_from": "2026-12-13",
+    "effective_to": null,
+    "status": "active"
+  },
+  {
+    "candidates": [
+      "自治体マイページ",
+      "ふるさとPASS"
+    ],
+    "checked_at": "2026-12-13",
+    "city_code": "10205",
+    "confidence": "verified",
+    "donation_site": "rakuten",
+    "municipality": "太田市",
+    "notes": "太田市公式ホームページに「その他のポータルサイトからのご寄附：『自治体マイページ』、『ふるさとPASS』のいずれかのサービス」と明記。楽天は「その他」に該当するため両方を候補として返す。どちらを使うかは自治体からの案内メールで最終確認が必要。",
+    "prefecture": "群馬県",
+    "source_url": "https://www.city.ota.gunma.jp/site/furusato/1038312.html",
+    "effective_from": "2026-12-13",
+    "effective_to": null,
+    "status": "active"
+  }
+]
