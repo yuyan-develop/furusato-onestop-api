@@ -15,3 +15,8 @@
 - Municipalities: 1898 (source_updated 2024-12-25)
 - furumado notices: skipped
 - signal: {"type":"signal","kind":"furumado_notices_unavailable","detail":"--skip-notices: furumado notices were not fetched; check them manually."}
+## 2026-12-22
+
+- Municipalities: 1898 (source_updated 2024-12-25)
+- furumado notices: skipped
+- signal: {"type":"signal","kind":"furumado_notices_unavailable","detail":"--skip-notices: furumado notices were not fetched; check them manually."}

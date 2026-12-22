@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-22",
+  "fetched_at": "2026-12-22",
+  "sources": {
+    "municipalities": "https://japanese-addresses-v2.geoloniamaps.com/api/ja.json",
+    "municipalities_source_updated": "2024-12-25",
+    "furumado_notices": "skipped"
+  },
+  "changes": [
+    {
+      "type": "signal",
+      "kind": "furumado_notices_unavailable",
+      "detail": "--skip-notices: furumado notices were not fetched; check them manually."
+    }
+  ]
+}
