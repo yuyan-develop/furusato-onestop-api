@@ -1,0 +1,182 @@
+[
+  {
+    "city_code": "33205",
+    "municipality": "笠岡市",
+    "verdict": "verified",
+    "reason": "公式本文で自治体マイページ明記、公式申込ページに楽天ポータル掲載＋一般案内",
+    "evidence": "笠岡市公式HP: オンライン申請の見出し「自治体マイページ」、さとふるアプリは「さとふるからの寄附のみ対象」と分離",
+    "rakuten_evidence": "公式申込ページ https://www.city.kasaoka.okayama.jp/site/furusato/9223.html に「楽天ふるさと納税」はこちら掲載",
+    "source_url": "https://www.city.kasaoka.okayama.jp/site/furusato/63455.html"
+  },
+  {
+    "city_code": "19204",
+    "municipality": "都留市",
+    "verdict": "verified",
+    "reason": "公式本文で自治体マイページ明記、公式ページに楽天ポータル掲載＋一般案内",
+    "evidence": "都留市公式HP: 令和8（2026）年の寄附分のワンストップ特例申請は『自治体マイページ』よりお手続きください",
+    "rakuten_evidence": "公式 https://www.city.tsuru.yamanashi.jp/shigai/furusatonozei/index.html ふるさと納税ポータルサイト一覧に楽天ふるさと納税掲載",
+    "source_url": "https://www.city.tsuru.yamanashi.jp/shigai/furusatonozei/1714.html"
+  },
+  {
+    "city_code": "15211",
+    "municipality": "見附市",
+    "verdict": "verified",
+    "reason": "公式本文で自治体マイページ明記、公式ページに楽天ポータル掲載＋一般案内",
+    "evidence": "見附市公式HP: 『自治体マイページ』でオンラインでワンストップ特例申請",
+    "rakuten_evidence": "公式 https://www.city.mitsuke.niigata.jp/site/hurusatonozei/49247.html インターネット申込ポータルに楽天リンク掲載",
+    "source_url": "https://www.city.mitsuke.niigata.jp/site/hurusatonozei/49256.html"
+  },
+  {
+    "city_code": "24216",
+    "municipality": "伊賀市",
+    "verdict": "verified",
+    "reason": "公式本文でふるまど明記＋全ポータル対象、令和8年4月1日以降ふるまどへ変更済み時期",
+    "evidence": "伊賀市公式HP: ふるさと納税総合窓口「ふるまど」からワンストップ特例申請、自治体マイページは令和8年3月26日停止・4月1日以降ふるまど",
+    "rakuten_evidence": "本文明記: 寄附を申し込んだポータルサイトに関係なく、すべての寄附がオンラインワンストップ特例申請の対象",
+    "source_url": "https://www.city.iga.lg.jp/0000011013.html"
+  },
+  {
+    "city_code": "43507",
+    "municipality": "水上村",
+    "verdict": "verified",
+    "reason": "公式本文で自治体マイページ明記、公式ページに楽天ポータル掲載＋一般案内",
+    "evidence": "水上村公式: オンラインでワンストップ申請を行う場合は「自治体マイページ」というサイトまたはアプリで申請ができます",
+    "rakuten_evidence": "公式 https://www.vill.mizukami.lg.jp/furusato/default.html に (1)楽天ふるさと納税・Amazon・ふるさとチョイス・ふるなび等と掲載",
+    "source_url": "https://www.vill.mizukami.lg.jp/kiji003972/index.html"
+  },
+  {
+    "city_code": "37203",
+    "municipality": "坂出市",
+    "verdict": "hold",
+    "reason": "本文取得失敗（browser.open 429）",
+    "evidence": "公式ソース本文を直接確認できず",
+    "rakuten_evidence": "未確認",
+    "source_url": "https://www.city.sakaide.lg.jp/soshiki/seisaku/furusatoonestop.html"
+  },
+  {
+    "city_code": "47208",
+    "municipality": "浦添市",
+    "verdict": "hold",
+    "reason": "本文取得失敗（browser.open 429）",
+    "evidence": "公式ソース本文を直接確認できず",
+    "rakuten_evidence": "未確認",
+    "source_url": "https://www.city.urasoe.lg.jp/doc/2025120900045/"
+  },
+  {
+    "city_code": "44462",
+    "municipality": "玖珠町",
+    "verdict": "hold",
+    "reason": "本文取得失敗（browser.open 429）",
+    "evidence": "公式ソース本文を直接確認できず",
+    "rakuten_evidence": "未確認",
+    "source_url": "https://www.town.kusu.oita.jp/hometown/2787.html"
+  },
+  {
+    "city_code": "44210",
+    "municipality": "杵築市",
+    "verdict": "hold",
+    "reason": "本文取得失敗（browser.open 429）",
+    "evidence": "公式ソース本文を直接確認できず",
+    "rakuten_evidence": "未確認",
+    "source_url": "https://www.city.kitsuki.lg.jp/soshiki/1/syoukou_kankou/furusato/nenmatsu.html"
+  },
+  {
+    "city_code": "38214",
+    "municipality": "西予市",
+    "verdict": "hold",
+    "reason": "本文取得失敗（browser.open 429）",
+    "evidence": "自治体案内転載本文を直接確認できず",
+    "rakuten_evidence": "未確認",
+    "source_url": "https://furunavi.jp/product_detail.aspx?pid=512928"
+  },
+  {
+    "city_code": "05206",
+    "municipality": "男鹿市",
+    "verdict": "verified",
+    "reason": "自治体案内転載本文でふるまど明記、楽天店舗FAQにふるまど明記（ふるなび汎用一覧は根拠にせず）",
+    "evidence": "ふるなび掲載・男鹿市からのご案内: 男鹿市では、オンラインワンストップ申請サービス「ふるまど」をご利用いただけます",
+    "rakuten_evidence": "楽天店舗FAQ https://www.rakuten.ne.jp/gold/f052060-oga/23_qa.html に「ふるまど/IAM」にて申請書ダウンロード等の明記",
+    "source_url": "https://furunavi.jp/product_detail.aspx?pid=1614455"
+  },
+  {
+    "city_code": "45383",
+    "municipality": "綾町",
+    "verdict": "hold",
+    "reason": "楽天根拠なし",
+    "evidence": "ふるなび掲載・綾町からのご案内: ふるさと納税総合窓口「ふるまど」オンラインサービス明記",
+    "rakuten_evidence": "公式総合案内 https://www.town.aya.miyazaki.jp/site/furusato2/ に楽天ポータル掲載確認できず、楽天店舗FAQ明記も確認できず",
+    "source_url": "https://furunavi.jp/product_detail.aspx?pid=1341206"
+  },
+  {
+    "city_code": "20402",
+    "municipality": "松川町",
+    "verdict": "verified",
+    "reason": "自治体案内転載＋公式本文で自治体マイページ明記＋全ポータル対象（ふるなび汎用一覧は根拠にせず）",
+    "evidence": "松川町からのご案内: 「自治体マイページ」にてオンラインワンストップ特例申請に対応；公式 https://www.town.matsukawa.lg.jp/soshikikarasagasu/sangyokankoka/sanngyourennkeikakari/furusatonouzei_top/8881.html でも同明記",
+    "rakuten_evidence": "公式本文明記: 寄附で利用したポータルサイトに制限はなく、すべての寄附がオンラインワンストップ特例申請の対象",
+    "source_url": "https://furunavi.jp/product_detail.aspx?pid=1621967"
+  },
+  {
+    "city_code": "08220",
+    "municipality": "つくば市",
+    "verdict": "hold",
+    "reason": "本文取得失敗（browser.open 429）",
+    "evidence": "自治体案内転載本文を直接確認できず",
+    "rakuten_evidence": "未確認",
+    "source_url": "https://furunavi.jp/product_detail.aspx?pid=1156457"
+  },
+  {
+    "city_code": "24207",
+    "municipality": "鈴鹿市",
+    "verdict": "verified",
+    "reason": "公式本文で自治体マイページ明記＋同一公式ページに楽天ポータル掲載",
+    "evidence": "鈴鹿市公式: マイナンバーカードをお持ちの方は、「自治体マイページ」にてオンラインでワンストップ特例申請ができます",
+    "rakuten_evidence": "同一公式ページ申込外部サイト一覧に楽天ふるさと納税掲載",
+    "source_url": "https://www.city.suzuka.lg.jp/kurashi/zei/kifu/1010114.html"
+  },
+  {
+    "city_code": "32201",
+    "municipality": "松江市",
+    "verdict": "hold",
+    "reason": "楽天根拠なし（公式楽天掲載は仕様書等のみで確認、公式ポータル掲載・楽天店舗FAQ明記なし）",
+    "evidence": "ふるなび掲載・松江市よりのお知らせ: オンライン申請は「自治体マイページ」をご利用してのお手続き",
+    "rakuten_evidence": "公式検索では仕様書等に楽天ふるさと納税記載のみ、基準を満たす根拠確認できず",
+    "source_url": "https://furunavi.jp/product_detail.aspx?pid=1411035"
+  },
+  {
+    "city_code": "20214",
+    "municipality": "茅野市",
+    "verdict": "verified",
+    "reason": "自治体案内転載＋公式本文で自治体マイページ明記、公式本文に楽天明記＋全ポータル対象（ふるなび汎用一覧は根拠にせず）",
+    "evidence": "茅野市からのご案内: 「自治体マイページ」からオンラインでワンストップ申請；公式 https://www.city.chino.lg.jp/site/furusato/onestop.html でも同明記",
+    "rakuten_evidence": "公式本文: 他のポータルサイト（楽天、ふるさとチョイス、ふるなび等）、「自治体マイページ」ではどのポータルサイトからのご寄附でもオンライン申請が可能",
+    "source_url": "https://furunavi.jp/product_detail.aspx?pid=1018871"
+  },
+  {
+    "city_code": "40217",
+    "municipality": "筑紫野市",
+    "verdict": "verified",
+    "reason": "自治体案内転載本文で自治体マイページ明記、公式ページに楽天ポータル掲載＋一般案内（ふるなび汎用一覧は根拠にせず）",
+    "evidence": "筑紫野市案内: マイナンバーカードをお持ちの方は自治体マイページがおすすめ、オンライン申請案内",
+    "rakuten_evidence": "公式 https://www.city.chikushino.fukuoka.jp/soshiki/3/3868.html インターネットからの寄付に楽天ふるさと納税リンク掲載",
+    "source_url": "https://furunavi.jp/product_detail.aspx?pid=188100&rid=62e7b014376938d730961b3d"
+  },
+  {
+    "city_code": "05207",
+    "municipality": "湯沢市",
+    "verdict": "verified",
+    "reason": "公式掲載案内用紙でふるまど明記、公式寄附方法ページに楽天ポータル掲載＋一般案内",
+    "evidence": "湯沢市公式HP掲載ふるまど案内用紙: IAMをダウンロードし「ふるまど」サイトにアクセスして申請",
+    "rakuten_evidence": "公式 https://www.city-yuzawa.jp/site/furusato/474.html 各サイト申込フォーム一覧に楽天ふるさと納税掲載",
+    "source_url": "https://www.city-yuzawa.jp:443/uploaded/attachment/24343.pdf"
+  },
+  {
+    "city_code": "13103",
+    "municipality": "港区",
+    "verdict": "hold",
+    "reason": "楽天根拠なし（公式ポータル一覧に楽天掲載なし）",
+    "evidence": "港区公式HP掲載案内: オンライン申請は【ふるまど】より申請をお願いします",
+    "rakuten_evidence": "公式返礼品ページのポータル一覧に楽天ふるさと納税掲載確認できず、楽天店舗FAQ明記も確認できず",
+    "source_url": "https://www.city.minato.tokyo.jp/documents/81793/20260227105020.pdf"
+  }
+]

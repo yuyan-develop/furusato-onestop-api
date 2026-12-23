@@ -1,0 +1,182 @@
+[
+  {
+    "city_code": "27100",
+    "municipality": "大阪市",
+    "verdict": "hold",
+    "reason": "政令指定都市・区コード未決",
+    "evidence": "ふるさとチョイス転載の自治体案内にオンライン申請はふるさと納税総合窓口【ふるまど】、IAM使用と明記",
+    "rakuten_evidence": "",
+    "source_url": "https://www.furusato-tax.jp/product/detail/27100/7095790"
+  },
+  {
+    "city_code": "20416",
+    "municipality": "豊丘村",
+    "verdict": "verified",
+    "reason": "",
+    "evidence": "村公式HPにオンラインワンストップは自治体マイページ、受付サイトであればどちらのサイトで寄付しても対象と明記",
+    "rakuten_evidence": "(a)全サイト対象明記。村公式寄付方法ページにも楽天ふるさと納税が申込ポータルとして掲載",
+    "source_url": "https://www.vill.nagano-toyooka.lg.jp/22furusato/index.html"
+  },
+  {
+    "city_code": "18208",
+    "municipality": "あわら市",
+    "verdict": "hold",
+    "reason": "本文取得失敗",
+    "evidence": "browser.openが429で失敗し出典本文を直接確認できず",
+    "rakuten_evidence": "",
+    "source_url": "https://www.city.awara.lg.jp/mokuteki/industry/cityinfo0103/p011218.html"
+  },
+  {
+    "city_code": "25210",
+    "municipality": "野洲市",
+    "verdict": "hold",
+    "reason": "本文取得失敗",
+    "evidence": "browser.openが429で失敗し出典本文を直接確認できず",
+    "rakuten_evidence": "",
+    "source_url": "https://www.city.yasu.lg.jp/gyoseijoho/furusatonozei/5015.html"
+  },
+  {
+    "city_code": "46218",
+    "municipality": "霧島市",
+    "verdict": "verified",
+    "reason": "",
+    "evidence": "市公式HPにオンライン申請はふるさと納税総合窓口「ふるまど」からと明記（チョイス・さとふるは別経路も可）",
+    "rakuten_evidence": "(c)同公式ページの申込サイト一覧に楽天ふるさと納税掲載、窓口は一般案内",
+    "source_url": "https://www.city-kirishima.jp/kyodo/shise/furusatonoze/kifusha.html"
+  },
+  {
+    "city_code": "40206",
+    "municipality": "田川市",
+    "verdict": "verified",
+    "reason": "",
+    "evidence": "dショッピング自治体情報にワンストップ申請オンラインサービス｜自治体マイページと明記",
+    "rakuten_evidence": "(c)田川市公式HPに楽天ふるさと納税が扱うサイトとして掲載され、オンラインワンストップFAQは自治体マイページへ案内",
+    "source_url": "https://dshopping-furusato.docomo.ne.jp/jichitai/402061"
+  },
+  {
+    "city_code": "14217",
+    "municipality": "南足柄市",
+    "verdict": "hold",
+    "reason": "本文取得失敗",
+    "evidence": "browser.openが429で失敗し出典本文を直接確認できず",
+    "rakuten_evidence": "",
+    "source_url": "https://www.city.minamiashigara.kanagawa.jp/kurashi/zeikin/furusato/p05525.html"
+  },
+  {
+    "city_code": "09206",
+    "municipality": "日光市",
+    "verdict": "verified",
+    "reason": "",
+    "evidence": "ふるなび転載「日光市からのご案内」にオンライン申請はふるまどよりと明記（汎用対応サービス一覧は不使用）",
+    "rakuten_evidence": "(b)楽天店舗の返礼品ページにオンラインワンストップ申請「ふるまど」も利用可と明記",
+    "source_url": "https://furunavi.jp/product_detail.aspx?pid=723122"
+  },
+  {
+    "city_code": "43433",
+    "municipality": "南阿蘇村",
+    "verdict": "hold",
+    "reason": "本文取得失敗",
+    "evidence": "browser.openで本文取得失敗し出典本文を直接確認できず",
+    "rakuten_evidence": "",
+    "source_url": "https://www.vill.minamiaso.lg.jp/kiji0034147/index.html"
+  },
+  {
+    "city_code": "18210",
+    "municipality": "坂井市",
+    "verdict": "verified",
+    "reason": "",
+    "evidence": "市公式HPにマイナンバーカード所持者はふるさと納税総合窓口「ふるまど」からオンライン申請可と明記",
+    "rakuten_evidence": "(c)市公式申込方法ページのポータル一覧に楽天ふるさと納税バナー掲載、窓口は一般案内",
+    "source_url": "https://www.city.fukui-sakai.lg.jp/kikakuseisaku/shisei/kifu/furusato/onestop-shinseihouhou.html"
+  },
+  {
+    "city_code": "09203",
+    "municipality": "栃木市",
+    "verdict": "verified",
+    "reason": "",
+    "evidence": "市公式HPに栃木市では自治体マイページからオンライン申請できると明記",
+    "rakuten_evidence": "(c)市公式申込ページのポータル一覧に楽天ふるさと納税バナー掲載、窓口は一般案内",
+    "source_url": "https://www.city.tochigi.lg.jp/soshiki/4/85056.html"
+  },
+  {
+    "city_code": "23231",
+    "municipality": "田原市",
+    "verdict": "hold",
+    "reason": "楽天根拠なし",
+    "evidence": "ふるなび転載の市案内にマイナンバーカード所持者はふるまどにてオンラインワンストップ申請可と明記",
+    "rakuten_evidence": "",
+    "source_url": "https://furunavi.jp/municipal_single.aspx?municipalid=1016"
+  },
+  {
+    "city_code": "12218",
+    "municipality": "勝浦市",
+    "verdict": "verified",
+    "reason": "",
+    "evidence": "市公式HPに寄附サイト「楽天、ふるさとチョイス、Amazon等のさとふる以外他ポータルサイト」は自治体マイページと明記",
+    "rakuten_evidence": "(a)出典本文に楽天明記・さとふる以外対象",
+    "source_url": "https://www.city.katsuura.lg.jp/site/furusato/1648.html"
+  },
+  {
+    "city_code": "41207",
+    "municipality": "鹿島市",
+    "verdict": "verified",
+    "reason": "",
+    "evidence": "市公式HP「自治体マイページのご案内」にオンラインワンストップ特例申請ができると明記",
+    "rakuten_evidence": "(c)市公式Q&Aに寄附できるポータルとして楽天ふるさと納税掲載、窓口は一般案内",
+    "source_url": "https://www.city.saga-kashima.lg.jp/main/256.html"
+  },
+  {
+    "city_code": "46217",
+    "municipality": "曽於市",
+    "verdict": "hold",
+    "reason": "楽天根拠なし",
+    "evidence": "dショッピング自治体情報・お知らせにワンストップ申請オンラインサービス｜ふるまど、ふるさと納税総合窓口ふるまどと明記",
+    "rakuten_evidence": "",
+    "source_url": "https://dshopping-furusato.docomo.ne.jp/jichitai/462179"
+  },
+  {
+    "city_code": "43423",
+    "municipality": "南小国町",
+    "verdict": "verified",
+    "reason": "",
+    "evidence": "町公式HPにIAMでまとめて申請できる「新ふるまど」を導入と明記",
+    "rakuten_evidence": "(c)同公式ページのインターネット申込先に楽天ふるさと納税掲載、窓口は一般案内",
+    "source_url": "https://www.town.minamioguni.lg.jp/gyousei/project/furusato.html"
+  },
+  {
+    "city_code": "21220",
+    "municipality": "下呂市",
+    "verdict": "verified",
+    "reason": "",
+    "evidence": "市公式HPにワンストップオンライン申請4サイトの一つとして「ふるまど オンラインワンストップ申請」と明記（他はさとふる・ふるなび・チョイスのサイト別）",
+    "rakuten_evidence": "(c)市公式ふるさと納税ページの申込サイトに楽天リンク掲載、ふるまどは一般案内",
+    "source_url": "https://www.city.gero.lg.jp/site/furusatokifu-gero/499.html"
+  },
+  {
+    "city_code": "01438",
+    "municipality": "沼田町",
+    "verdict": "verified",
+    "reason": "",
+    "evidence": "町公式HPに「自治体マイページからワンストップオンライン申請」と明記",
+    "rakuten_evidence": "(c)町公式申込ページのポータル一覧に楽天ふるさと納税掲載、窓口は一般案内",
+    "source_url": "https://www.town.numata.hokkaido.jp/section/soumu/h0opp2000000km01.html"
+  },
+  {
+    "city_code": "06207",
+    "municipality": "上山市",
+    "verdict": "verified",
+    "reason": "",
+    "evidence": "市公式HPにふるさと納税総合窓口「ふるまど」を導入しIAMでオンライン申請と明記",
+    "rakuten_evidence": "(a)同ページに楽天ふるさと納税申込者への言及があり、ふるまどダウンロードはさとふる利用者のみ不可と明記",
+    "source_url": "https://www.city.kaminoyama.yamagata.jp/soshiki/3/furusatonouzeir3wannsuto.html"
+  },
+  {
+    "city_code": "44201",
+    "municipality": "大分市",
+    "verdict": "hold",
+    "reason": "本文取得失敗",
+    "evidence": "browser.openで本文取得失敗し出典本文を直接確認できず",
+    "rakuten_evidence": "",
+    "source_url": "https://www.city.oita.oita.jp/o154/shisejoho/kekakuzaise/20181106.html"
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "city_code": "42203",
+    "municipality": "島原市",
+    "verdict": "verified",
+    "reason": "窓口明記＋楽天店舗で窓口明記",
+    "evidence": "ファミマふるさと納税の島原市案内に「自治体マイページがおすすめ」「自治体マイページはこちら https://mypg.jp/」とオンライン申請を明記",
+    "rakuten_evidence": "楽天市場・島原市店舗ページ検索結果に「『自治体マイページ』対象自治体です」とワンストップオンライン申請を明記",
+    "source_url": "https://furusato.family.co.jp/gifts/detail/?gid=cafc0c8d7a1b02e177a9c0e954ac841ac4e58d62f1cb32f24a6d4ae575ee1602"
+  },
+  {
+    "city_code": "22222",
+    "municipality": "伊豆市",
+    "verdict": "hold",
+    "reason": "楽天根拠なし",
+    "evidence": "JALふるさと納税の伊豆市案内に「オンラインワンストップ申請（ふるまど）」「ふるさと納税総合窓口『ふるまど』からも申請できます」と明記。伊豆市公式HPでもふるまど明記を確認",
+    "rakuten_evidence": "",
+    "source_url": "https://furusato.jal.co.jp/municipality/222224"
+  },
+  {
+    "city_code": "27219",
+    "municipality": "和泉市",
+    "verdict": "verified",
+    "reason": "さとふる以外対象で楽天含む・両窓口明記",
+    "evidence": "和泉市公式HPに【さとふる以外】での寄附の場合のオンライン申請として「自治体マイページ」と「ふるさとPASS」の両方を明記（ふるさと応援納税ではふるさとPASS不可の注記あり）",
+    "rakuten_evidence": "公式HPの「さとふる以外」対象案内のため楽天寄附も含まれる",
+    "source_url": "https://www.city.osaka-izumi.lg.jp/furusato_nozei/21078.html"
+  },
+  {
+    "city_code": "16204",
+    "municipality": "魚津市",
+    "verdict": "hold",
+    "reason": "本文取得失敗（browser.open 429）",
+    "evidence": "",
+    "rakuten_evidence": "",
+    "source_url": "https://dshopping-furusato.docomo.ne.jp/jichitai/162043"
+  },
+  {
+    "city_code": "01578",
+    "municipality": "白老町",
+    "verdict": "hold",
+    "reason": "本文取得失敗（browser.open 429）",
+    "evidence": "",
+    "rakuten_evidence": "",
+    "source_url": "https://www.town.shiraoi.hokkaido.jp/docs/page2022082200015.html"
+  },
+  {
+    "city_code": "02202",
+    "municipality": "弘前市",
+    "verdict": "verified",
+    "reason": "窓口明記＋楽天店舗で窓口明記",
+    "evidence": "ふるさとチョイス転載の弘前市案内に「『ふるまど』と『IAM』を使用することでワンストップ特例申請を完結できます」「『自治体マイページ』には対応しておりません」と明記",
+    "rakuten_evidence": "楽天市場・弘前市店舗の年末年始案内（2026/12/04更新）に「『ふるまど』と『IAM』を使用することでワンストップ特例申請を完結」と明記",
+    "source_url": "https://www.furusato-tax.jp/city/product/02202/38"
+  },
+  {
+    "city_code": "08309",
+    "municipality": "大洗町",
+    "verdict": "hold",
+    "reason": "楽天根拠なし（窓口はバナー画像・mypg.jpリンクのみ）",
+    "evidence": "ふるなび転載の大洗町お知らせにオンラインでワンストップ申請等ができるとあり、自治体マイページバナー画像とリンク先 https://mypg.jp/ を明記（汎用対応サービス一覧は根拠にせず）",
+    "rakuten_evidence": "",
+    "source_url": "https://furunavi.jp/product_detail.aspx?pid=270723"
+  },
+  {
+    "city_code": "12219",
+    "municipality": "市原市",
+    "verdict": "hold",
+    "reason": "本文取得失敗（browser.open 429）",
+    "evidence": "",
+    "rakuten_evidence": "",
+    "source_url": "https://furunavi.jp/municipal_single.aspx?municipalid=591"
+  },
+  {
+    "city_code": "44204",
+    "municipality": "日田市",
+    "verdict": "hold",
+    "reason": "複数窓口で選択不明・楽天根拠なし",
+    "evidence": "ふるなび転載の日田市お知らせに「オンライン申請をされる場合は『ふるまど』／『自治体マイページ』をご利用」と両窓口を明記するが、楽天分でどちらかは不明（汎用対応サービス一覧は根拠にせず）",
+    "rakuten_evidence": "",
+    "source_url": "https://furunavi.jp/product_detail.aspx?pid=1619009"
+  },
+  {
+    "city_code": "41387",
+    "municipality": "玄海町",
+    "verdict": "verified",
+    "reason": "公式HPに楽天掲載＋窓口一般案内",
+    "evidence": "玄海町公式HPに「『ふるまど』でワンストップ特例申請ができます」「各ポータルサイトの注文番号または寄附受付番号を入力」と明記",
+    "rakuten_evidence": "同公式HPの申込サイト一覧に【楽天ふるさと納税】を掲載し、ふるまどは一般案内",
+    "source_url": "https://www.town.genkai.lg.jp/soshiki/19/1053.html"
+  },
+  {
+    "city_code": "45206",
+    "municipality": "日向市",
+    "verdict": "verified",
+    "reason": "さとふる限定注記はさとふるアプリ側のみで自治体マイページは一般案内",
+    "evidence": "日向市公式HPにオンライン申請として「自治体マイページ『オンラインワンストップ申請』」と「さとふるアプリdeワンストップ申請（さとふる寄附者のみ）」を明記",
+    "rakuten_evidence": "さとふる限定の注記はさとふるアプリ側のみで、自治体マイページはポータル限定のない一般案内のため楽天寄附も対象に含まれる",
+    "source_url": "https://www.hyugacity.jp/kiji003409/index.html"
+  },
+  {
+    "city_code": "13104",
+    "municipality": "新宿区",
+    "verdict": "hold",
+    "reason": "楽天根拠なし",
+    "evidence": "JRE MALL転載の新宿区案内に「ワンストップ特例申請のオンラインサービス『ふるまど』ご利用開始のお知らせ 2024年4月1日からご利用が可能」と明記",
+    "rakuten_evidence": "",
+    "source_url": "https://furusato.jreast.co.jp/furusato/municipality/detail/f381"
+  },
+  {
+    "city_code": "18423",
+    "municipality": "越前町",
+    "verdict": "hold",
+    "reason": "楽天根拠なし",
+    "evidence": "ふるなび転載の越前町案内に「【ふるまど】オンラインワンストップ特例申請が可能です」と明記（汎用対応サービス一覧は根拠にせず）",
+    "rakuten_evidence": "",
+    "source_url": "https://furunavi.jp/product_detail.aspx?pid=738168"
+  },
+  {
+    "city_code": "01663",
+    "municipality": "浜中町",
+    "verdict": "hold",
+    "reason": "楽天根拠なし",
+    "evidence": "ふるなび転載の浜中町案内に「ワンストップ特例申請・便利なオンラインサービスはこちら」「ふるさと納税総合窓口『ふるまど』」と明記（汎用対応サービス一覧は根拠にせず）",
+    "rakuten_evidence": "",
+    "source_url": "https://furunavi.jp/product_detail.aspx?pid=1102713"
+  },
+  {
+    "city_code": "15206",
+    "municipality": "新発田市",
+    "verdict": "hold",
+    "reason": "楽天根拠なし",
+    "evidence": "新発田市公式HPに「ふるさと納税総合窓口『ふるまど』」でオンラインワンストップ申請等が利用できると明記",
+    "rakuten_evidence": "",
+    "source_url": "https://www.city.shibata.lg.jp/machidukuri/furusato/1002039.html"
+  },
+  {
+    "city_code": "28585",
+    "municipality": "香美町",
+    "verdict": "hold",
+    "reason": "一部サイトではふるまど不使用の注記あり・楽天でのオンライン申請明記なし",
+    "evidence": "香美町公式HPに「『ふるまど』からオンライン申請の手続きが行えます」と明記するが「一部のサイトでは『ふるまど』を使用せずにオンライン申請が行えます」の注記あり",
+    "rakuten_evidence": "楽天店舗ページでは「『ふるまど』からも書類のダウンロードが可能です」のみで、楽天分オンライン申請の明記は確認できず",
+    "source_url": "https://www.town.mikata-kami.lg.jp/kurashi-tetsuzuki/zeikin/4496.html"
+  },
+  {
+    "city_code": "11233",
+    "municipality": "北本市",
+    "verdict": "hold",
+    "reason": "楽天根拠なし",
+    "evidence": "JALふるさと納税転載の北本市案内に「『自治体マイページ』から完全オンラインでのワンストップ特例申請も可能です」と明記",
+    "rakuten_evidence": "",
+    "source_url": "https://furusato.jal.co.jp/municipality/112330"
+  },
+  {
+    "city_code": "21217",
+    "municipality": "飛騨市",
+    "verdict": "verified",
+    "reason": "窓口明記＋楽天店舗で窓口明記（移行時期も明記）",
+    "evidence": "ふるさとチョイス転載の飛騨市案内に「オンライン申請のお手続きには『ふるまど』をご利用ください」「2025年5月より『自治体マイページ』から『ふるまど』へシステムが移行」と明記",
+    "rakuten_evidence": "楽天市場・飛騨市店舗に「『自治体マイページ』の利用は2025年3月末で終了し、2025年5月より『ふるまど』に移行。『ふるまど』より申請手続きを」と明記",
+    "source_url": "https://www.furusato-tax.jp/city/product/21217"
+  },
+  {
+    "city_code": "27228",
+    "municipality": "泉南市",
+    "verdict": "verified",
+    "reason": "窓口明記＋楽天店舗で窓口明記",
+    "evidence": "泉南市公式HPにスマートフォンで「ふるまど」から申請するよう明記し、ポータルサイト受付番号での寄附追加も案内",
+    "rakuten_evidence": "楽天市場・泉南市店舗の返礼品ページにカテゴリ「ワンスト＞ふるまど」が明記され、書類選択に「不要（ワンストップオンライン）」あり",
+    "source_url": "https://www.city.sennan.lg.jp/kakuka/seichousenryaku/furusatorenkei/furusatonouzei/kifusyasamahakochira/11314.html"
+  },
+  {
+    "city_code": "41208",
+    "municipality": "小城市",
+    "verdict": "verified",
+    "reason": "公式HPに楽天掲載＋窓口一般案内",
+    "evidence": "小城市公式HPに「ワンストップ受付確認窓口（ふるまど）を開設」「オンラインワンストップ特例申請ができます」「ポータルサイトの注文番号・寄附受付番号を入力」と明記",
+    "rakuten_evidence": "同公式HPに「楽天ふるさと納税（お礼の品不要の寄附）」等の楽天掲載があり、ふるまどは一般案内",
+    "source_url": "https://www.city.ogi.lg.jp/main/2310.html"
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "city_code": "45202",
+    "evidence": "ふるなび返礼品ページの都城市案内「『ふるまど』からオンライン申請ができます」",
+    "municipality": "都城市",
+    "rakuten_evidence": "楽天都城市FAQ「ふるまどでオンライン申請…楽天の注文番号」「楽天ふるさと納税マイページの寄附一覧からふるまどオンライン申請」",
+    "reason": "自治体案内転載で窓口明記、楽天FAQでも明記",
+    "source_url": "https://furunavi.jp/product_detail.aspx?pid=358500",
+    "verdict": "verified"
+  },
+  {
+    "city_code": "27213",
+    "evidence": "ふるなびの泉佐野市案内「大阪府泉佐野市『ふるまど』…IAMを利用したオンラインでのワンストップ特例申請」",
+    "municipality": "泉佐野市",
+    "rakuten_evidence": "楽天泉佐野市店舗のカテゴリ「総合窓口ふるまど ワンストップ特例申請 オンラインサービス」を検索確認",
+    "reason": "自治体案内転載で窓口明記、楽天店舗で窓口明記を検索確認",
+    "source_url": "https://furunavi.jp/product_detail.aspx?pid=291970",
+    "verdict": "verified"
+  },
+  {
+    "city_code": "01219",
+    "evidence": "楽天紋別市FAQ「ワンストップ特例申請は、自治体マイページにてオンライン申請が可能」",
+    "municipality": "紋別市",
+    "rakuten_evidence": "同楽天FAQ本文に自治体マイページ明記",
+    "reason": "楽天FAQで窓口明記（公式HPは取得429のため楽天FAQ本文で確認）",
+    "source_url": "https://www.rakuten.ne.jp/gold/f012190-mombetsu/FAQ/faq.html",
+    "verdict": "verified"
+  },
+  {
+    "city_code": "01668",
+    "evidence": "au PAYふるさと納税の白糠町案内「『自治体マイページ』をご利用いただくことでオンライン上でワンストップ特例申請」",
+    "municipality": "白糠町",
+    "rakuten_evidence": "楽天白糠町Q&Aはオンライン申請可能な『ふるページ』案内のみで自治体マイページ明記なし",
+    "reason": "複数窓口で選択不明（自治体マイページとふるページ）",
+    "source_url": "https://furusato.wowma.jp/016683",
+    "verdict": "hold"
+  },
+  {
+    "city_code": "41209",
+    "evidence": "嬉野市公式「嬉野市では『自治体マイページ』よりオンライン上でのワンストップ特例申請が可能です」",
+    "municipality": "嬉野市",
+    "rakuten_evidence": "公式本文「各ポータルサイトで発番された申込番号（注文番号）が必要」「各ポータルサイトからの寄附お申込み」",
+    "reason": "市公式で窓口明記、各ポータル対象の一般案内",
+    "source_url": "https://www.city.ureshino.lg.jp/shisei/furusato/_21261/_28898.html",
+    "verdict": "verified"
+  },
+  {
+    "city_code": "45406",
+    "evidence": "JALふるさと納税の都農町案内「ふるさと納税総合窓口『ふるまど』」",
+    "municipality": "都農町",
+    "rakuten_evidence": "",
+    "reason": "楽天根拠なし",
+    "source_url": "https://furusato.jal.co.jp/municipality/454061",
+    "verdict": "hold"
+  },
+  {
+    "city_code": "46220",
+    "municipality": "南さつま市",
+    "verdict": "hold",
+    "reason": "楽天根拠なし",
+    "evidence": "ふるなびの南さつま市お知らせ「『ふるさと納税総合窓口 ふるまど』へアクセス」オンライン申請案内",
+    "rakuten_evidence": "",
+    "source_url": "https://furunavi.jp/product_detail.aspx?pid=1706035"
+  },
+  {
+    "city_code": "04205",
+    "municipality": "気仙沼市",
+    "verdict": "hold",
+    "reason": "楽天根拠なし",
+    "evidence": "気仙沼市公式「オンラインでワンストップ特例申請ができる『自治体マイページ』を開設」",
+    "rakuten_evidence": "",
+    "source_url": "https://www.kesennuma.miyagi.jp/sec/s020/020/001/100/20240329173615.html"
+  },
+  {
+    "city_code": "01204",
+    "municipality": "旭川市",
+    "verdict": "hold",
+    "reason": "楽天根拠なし",
+    "evidence": "JRE MALLの旭川市案内「◆電子申請 【ふるさとPASS】ワンストップ特例制度の手続きをスマホでできるサービス」",
+    "rakuten_evidence": "",
+    "source_url": "https://furusato.jreast.co.jp/furusato/municipality/detail/f598"
+  },
+  {
+    "city_code": "01207",
+    "municipality": "帯広市",
+    "verdict": "hold",
+    "reason": "楽天根拠なし（楽天検索ではレビュー言及のみ）",
+    "evidence": "JRE MALLの帯広市案内「◆電子申請 【ふるさとPASS】」オンライン申請案内",
+    "rakuten_evidence": "",
+    "source_url": "https://furusato.jreast.co.jp/furusato/municipality/detail/f203"
+  },
+  {
+    "city_code": "01202",
+    "municipality": "函館市",
+    "verdict": "hold",
+    "reason": "楽天根拠なし",
+    "evidence": "函館市公式PDF（令和7年分）「『ふるまど』でのオンラインワンストップ申請をご利用いただけます」",
+    "rakuten_evidence": "",
+    "source_url": "https://www.city.hakodate.hokkaido.jp/assets/files/hometown-tax/20251209_nenmatsunenshi.pdf"
+  },
+  {
+    "city_code": "01211",
+    "municipality": "網走市",
+    "verdict": "verified",
+    "reason": "自治体案内転載で窓口明記、楽天店舗でも明記を検索確認",
+    "evidence": "JRE MALL返礼品ページ「無料でワンストップオンライン申請が可能な『自治体マイページ』をご用意」",
+    "rakuten_evidence": "楽天網走市店舗ページに同文「無料でワンストップオンライン申請が可能な『自治体マイページ』をご用意しております」を検索確認",
+    "source_url": "https://furusato.jreast.co.jp/furusato/products/detail/F619/F619-ABH004"
+  },
+  {
+    "city_code": "01230",
+    "municipality": "登別市",
+    "verdict": "hold",
+    "reason": "楽天根拠なし（出典は寄付サイト自治体情報のみ）",
+    "evidence": "dショッピング自治体情報「ワンストップ申請 オンラインサービス：自治体マイページ」",
+    "rakuten_evidence": "",
+    "source_url": "https://dshopping-furusato.docomo.ne.jp/jichitai/012301"
+  },
+  {
+    "city_code": "01212",
+    "municipality": "留萌市",
+    "verdict": "hold",
+    "reason": "楽天根拠なし（出典は寄付サイト自治体情報のみ、楽天はレビュー言及のみ）",
+    "evidence": "dショッピング自治体情報「ワンストップ申請 オンラインサービス：自治体マイページ」",
+    "rakuten_evidence": "",
+    "source_url": "https://dshopping-furusato.docomo.ne.jp/jichitai/012122"
+  },
+  {
+    "city_code": "01215",
+    "municipality": "美唄市",
+    "verdict": "hold",
+    "reason": "出典が仕様書で寄附者向けでない（異なるシステム提案も可能）",
+    "evidence": "美唄市業務委託仕様書「オンラインワンストップについても同社が提供する『自治体マイページ』を利用している」",
+    "rakuten_evidence": "仕様書に使用ポータルとして楽天ふるさと納税明記（ただし仕様書のため根拠にしない）",
+    "source_url": "https://www.city.bibai.hokkaido.jp/uploaded/attachment/19601.pdf"
+  },
+  {
+    "city_code": "01218",
+    "municipality": "赤平市",
+    "verdict": "hold",
+    "reason": "楽天根拠なし",
+    "evidence": "JRE MALLの赤平市案内「自治体マイページよりオンライン申請」QRコード案内",
+    "rakuten_evidence": "",
+    "source_url": "https://furusato.jreast.co.jp/furusato/municipality/detail/f527"
+  },
+  {
+    "city_code": "01222",
+    "municipality": "三笠市",
+    "verdict": "hold",
+    "reason": "本文取得で案内文確認できず（タグのみ）・楽天根拠なし",
+    "evidence": "JRE MALL返礼品ページ本文は「オンライン ワンストップ 自治体マイページ」タグのみで案内文なし",
+    "rakuten_evidence": "",
+    "source_url": "https://furusato.jreast.co.jp/furusato/products/detail/F392/F392-16077"
+  },
+  {
+    "city_code": "01224",
+    "municipality": "千歳市",
+    "verdict": "hold",
+    "reason": "楽天根拠なし（出典は寄付サイト自治体情報のみ）",
+    "evidence": "dショッピング自治体情報「ワンストップ申請 オンラインサービス：ふるまど」",
+    "rakuten_evidence": "",
+    "source_url": "https://dshopping-furusato.docomo.ne.jp/jichitai/012246"
+  },
+  {
+    "city_code": "01231",
+    "municipality": "恵庭市",
+    "verdict": "hold",
+    "reason": "楽天根拠なし",
+    "evidence": "JRE MALLの恵庭市案内「【オンライン申請】★自治体マイページ★」「恵庭市では『自治体マイページ』をご利用いただけます」",
+    "rakuten_evidence": "",
+    "source_url": "https://furusato.jreast.co.jp/furusato/municipality/detail/f031"
+  },
+  {
+    "city_code": "01233",
+    "municipality": "伊達市",
+    "verdict": "hold",
+    "reason": "楽天根拠なし（出典は寄付サイト自治体情報・お知らせ）",
+    "evidence": "dショッピングのお知らせ「便利な『自治体マイページ』のご利用をおすすめ」自治体情報にも明記",
+    "rakuten_evidence": "",
+    "source_url": "https://dshopping-furusato.docomo.ne.jp/jichitai/012335"
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "city_code": "04203",
+    "municipality": "塩竈市",
+    "verdict": "verified",
+    "reason": "自治体マイページ明記＋全ポータル対象",
+    "evidence": "市公式HP:「自治体マイページ」からオンラインで申請完結可能、「寄附で利用したポータルサイトに制限はなく、すべての寄附がオンラインワンストップ特例申請の対象」",
+    "rakuten_evidence": "全ポータルサイト対象の明記により楽天分も対象",
+    "source_url": "https://www.city.shiogama.miyagi.jp/soshiki/48/2212.html"
+  },
+  {
+    "city_code": "42205",
+    "municipality": "大村市",
+    "verdict": "hold",
+    "reason": "楽天根拠なし（公式ページ本文取得失敗含む）",
+    "evidence": "ふるさとチョイス掲載の大村市案内:オンライン申請は「自治体マイページ」を利用と明記。ただし楽天・全ポータル対象の明記なし。市公式寄附方法ページはbrowser.openで429となり本文未確認、楽天店舗ページ本文にも窓口名明記なし",
+    "rakuten_evidence": "なし",
+    "source_url": "https://www.furusato-tax.jp/city/info/42205"
+  },
+  {
+    "city_code": "33461",
+    "municipality": "矢掛町",
+    "verdict": "verified",
+    "reason": "自治体案内転載＋楽天店舗FAQ明記",
+    "evidence": "ふるなび転載の矢掛町案内（汎用一覧は不使用）:過去に「自治体マイページ」からオンラインワンストップ申請した方への案内を明記。町公式HP本文は429で未取得",
+    "rakuten_evidence": "矢掛町楽天ふるさと納税Q&A本文:「オンライン(自治体マイページ)からでも申請可能」と明記 https://www.rakuten.ne.jp/gold/f334618-yakage/yk_faq.html",
+    "source_url": "https://furunavi.jp/product_detail.aspx?pid=598849"
+  },
+  {
+    "city_code": "40221",
+    "municipality": "太宰府市",
+    "verdict": "verified",
+    "reason": "自治体案内転載の一般案内＋公式ページに楽天ポータル掲載",
+    "evidence": "ふるなび転載の太宰府市案内（汎用一覧は不使用）:「自治体マイページでのオンラインワンストップ特例申請をご利用ください」と明記。市公式ワンストップページ本文は429で未取得",
+    "rakuten_evidence": "市公式ふるさと納税ページ本文に「楽天ふるさと納税」ポータル掲載＋一般案内 https://www.city.dazaifu.lg.jp/site/furusatodazaifu/",
+    "source_url": "https://furunavi.jp/product_detail.aspx?pid=1785806"
+  },
+  {
+    "city_code": "24211",
+    "municipality": "鳥羽市",
+    "verdict": "verified",
+    "reason": "自治体マイページ明記＋全ポータル対象",
+    "evidence": "市公式HP:「自治体マイページ」からオンライン申請可能、「寄附で利用したポータルサイトに制限はなく、すべての寄附が対象」",
+    "rakuten_evidence": "全ポータルサイト対象の明記により楽天分も対象",
+    "source_url": "https://www.city.toba.mie.jp/gyosei_joho/furusato/3793.html"
+  },
+  {
+    "city_code": "43206",
+    "municipality": "玉名市",
+    "verdict": "verified",
+    "reason": "公式ページに楽天ポータル掲載＋一般案内",
+    "evidence": "市公式HP:オンラインワンストップについて「自治体マイページ」を確認するよう明記",
+    "rakuten_evidence": "同一市公式ページ本文に寄附申込先として「楽天ふるさと納税」掲載、窓口案内にポータル制限の明記なし",
+    "source_url": "https://www.city.tamana.lg.jp/q/aview/111/17518.html"
+  },
+  {
+    "city_code": "45207",
+    "municipality": "串間市",
+    "verdict": "verified",
+    "reason": "ふるまど明記＋本文に楽天明記",
+    "evidence": "市公式HP:「ふるさと納税総合窓口『ふるまど』でのオンライン申請」に協力要請、オンライン申請可能と明記",
+    "rakuten_evidence": "同一本文の注意点に「楽天ふるさと納税やふるさとチョイス等の寄附受付ポータルサイトに登録している氏名・電話番号」と楽天明記",
+    "source_url": "https://www.city.kushima.lg.jp/main/hometax/index.html"
+  },
+  {
+    "city_code": "09407",
+    "municipality": "那須町",
+    "verdict": "verified",
+    "reason": "公式ページに楽天ポータル掲載＋一般案内",
+    "evidence": "町公式HP:「オンラインワンストップ特例申請について（自治体マイページ）」と明記（自動販売機寄附のみ対象外）",
+    "rakuten_evidence": "町公式ポータルサイト一覧本文に「楽天ふるさと納税」掲載＋オンラインワンストップ一般案内 https://www.town.nasu.lg.jp/0258/info-0000004528-1.html",
+    "source_url": "https://www.town.nasu.lg.jp/0258/info-0000000316-1.html"
+  },
+  {
+    "city_code": "14212",
+    "municipality": "厚木市",
+    "verdict": "verified",
+    "reason": "公式一般案内＋楽天店舗明記",
+    "evidence": "市公式HP（年末年始手続き）:「自治体マイページ(ワンストップ)はこちら」とオンラインワンストップを案内。元の市公式ページ本文は取得失敗",
+    "rakuten_evidence": "厚木市楽天店舗本文:「自治体マイページからオンラインで申請ができます」と明記 https://www.rakuten.co.jp/f142123-atsugi/",
+    "source_url": "https://www.city.atsugi.kanagawa.jp/furusato/1/27071.html"
+  },
+  {
+    "city_code": "29201",
+    "municipality": "奈良市",
+    "verdict": "verified",
+    "reason": "自治体マイページ明記＋全ポータル対象",
+    "evidence": "市公式HP:「自治体マイページ」から申請完結可能、「寄附で利用したポータルサイトに制限はなく、すべての寄附が対象」",
+    "rakuten_evidence": "全ポータルサイト対象の明記により楽天分も対象（同一ページに楽天ポータル掲載もあり）",
+    "source_url": "https://www.city.nara.lg.jp/site/furusato/178138.html"
+  },
+  {
+    "city_code": "06213",
+    "municipality": "南陽市",
+    "verdict": "verified",
+    "reason": "公式ページに楽天ポータル掲載＋一般案内",
+    "evidence": "市公式HP:「南陽市はオンラインワンストップ申請サービス『ふるまど』の対象自治体です」と明記",
+    "rakuten_evidence": "同一市公式ページ本文の正規サイト一覧に「楽天ふるさと納税」掲載、窓口案内にポータル制限の明記なし",
+    "source_url": "http://www.city.nanyo.yamagata.jp/furusatonouzei/"
+  },
+  {
+    "city_code": "01545",
+    "municipality": "斜里町",
+    "verdict": "hold",
+    "reason": "楽天根拠なし（一部サイト限定で対象サイト不明）",
+    "evidence": "町公式HP:「ふるまどから申請が可能です」と明記する一方「一部サイトからの寄附はオンラインワンストップ特例申請に対応」と限定。さとふる・ふるなび向け案内も併記",
+    "rakuten_evidence": "なし（楽天店舗本文にもふるまど明記を確認できず、楽天が対応サイトか不明）",
+    "source_url": "https://www.town.shari.hokkaido.jp/choseijoho/machizukuri/furusato_nouzei/2209.html"
+  },
+  {
+    "city_code": "15210",
+    "municipality": "十日町市",
+    "verdict": "verified",
+    "reason": "ふるまど明記＋全ポータル対象",
+    "evidence": "市公式HP:「ふるさと納税総合窓口『ふるまど』から完全オンライン」で申請可能、「寄附を申し込んだポータルサイトに関係なく、すべての寄附が対象」",
+    "rakuten_evidence": "全ポータルサイト対象の明記により楽天分も対象",
+    "source_url": "https://www.city.tokamachi.lg.jp/kurashi_tetsuzuki/zeikin/furusatonozei/6964.html"
+  },
+  {
+    "city_code": "07214",
+    "municipality": "本宮市",
+    "verdict": "hold",
+    "reason": "楽天根拠なし（市公式HPで窓口名未確認）",
+    "evidence": "dショッピング自治体ページ表記:ワンストップ申請オンラインサービス「自治体マイページ」。市公式寄附申込ページ本文では窓口名の明記を確認できず",
+    "rakuten_evidence": "市公式ページに楽天ポータル掲載はあるが、一般案内は寄付サイト表記のみで楽天店舗本文にも窓口名明記なし https://www.city.motomiya.lg.jp/soshiki/15/mousikomi.html",
+    "source_url": "https://dshopping-furusato.docomo.ne.jp/jichitai/072141"
+  },
+  {
+    "city_code": "31202",
+    "municipality": "米子市",
+    "verdict": "verified",
+    "reason": "自治体マイページ明記＋受付サイト全て対象",
+    "evidence": "市公式HP:自治体マイページでオンラインワンストップ特例申請可能、「米子市が寄附を受付けているふるさと納税サイトであれば、どちらのサイトで御寄附いただいても対象」",
+    "rakuten_evidence": "受付サイト全て対象の明記により楽天分も対象（ふるなび汎用一覧は不使用、元返礼品ページは取扱なし表示）",
+    "source_url": "https://www.city.yonago.lg.jp/40565.htm"
+  },
+  {
+    "city_code": "42201",
+    "municipality": "長崎市",
+    "verdict": "verified",
+    "reason": "自治体案内転載の一般案内＋公式ページに楽天ポータル掲載",
+    "evidence": "ファミマふるさと納税転載の長崎市案内:「『自治体マイページ』のオンラインワンストップ申請に対応しています」と明記",
+    "rakuten_evidence": "市公式ページ本文のポータル一覧に楽天掲載＋一般案内 https://www.city.nagasaki.lg.jp/page/42305.html",
+    "source_url": "https://furusato.family.co.jp/gifts/detail/?gid=4deb20c6c4b906153bd11332a4b75b1923f97f1a957df2c037a77ebba098e272"
+  },
+  {
+    "city_code": "47210",
+    "municipality": "糸満市",
+    "verdict": "verified",
+    "reason": "自治体案内転載の一般案内＋公式ページに楽天ポータル掲載",
+    "evidence": "ファミマふるさと納税転載の糸満市案内:「自治体マイページよりオンラインワンストップ特例申請がご利用いただけます」と明記",
+    "rakuten_evidence": "市公式ページ本文に「楽天ふるさと納税」ポータル掲載＋自治体マイページバナー/一般案内 https://www.city.itoman.lg.jp/soshiki/7/1451.html",
+    "source_url": "https://furusato.family.co.jp/gifts/detail/?gid=df5cd5102df1c5c42a3b3311876fca706bb24ff372ae1d886f11de75d99b2854"
+  },
+  {
+    "city_code": "21218",
+    "municipality": "本巣市",
+    "verdict": "verified",
+    "reason": "公式ページに楽天ポータル掲載＋一般案内",
+    "evidence": "市公式HP:「《ふるまど》ワンストップ特例オンライン申請はこちら」と明記",
+    "rakuten_evidence": "市公式別ページ本文のふるさと納税サイト一覧に「楽天ふるさと納税」掲載、窓口案内にポータル制限の明記なし https://www.city.motosu.lg.jp/0000002644.html",
+    "source_url": "https://www.city.motosu.lg.jp/0000000123.html"
+  },
+  {
+    "city_code": "43204",
+    "municipality": "荒尾市",
+    "verdict": "verified",
+    "reason": "自治体マイページ明記＋全ポータル対象",
+    "evidence": "市公式HP:自治体マイページでオンラインワンストップ特例申請可能、「寄附で利用したポータルサイトに制限はなく、原則としてすべての寄附が対象」",
+    "rakuten_evidence": "全ポータルサイト対象の明記により楽天分も対象（同一本文に楽天ふるさと納税の明記もあり）",
+    "source_url": "https://www.city.arao.lg.jp/kurashi/zeikin/furusato/page834.html"
+  },
+  {
+    "city_code": "04212",
+    "municipality": "登米市",
+    "verdict": "verified",
+    "reason": "公式ページに楽天ポータル掲載＋一般案内",
+    "evidence": "市公式HP:「自治体マイページからオンラインでのワンストップ特例申請も可能です」と明記。ふるなび転載の登米市案内でも自治体マイページ明記（汎用一覧は不使用）",
+    "rakuten_evidence": "同一市公式ページ本文のインターネット申請先に「楽天ふるさと納税」掲載、窓口案内にポータル制限の明記なし",
+    "source_url": "https://www.city.tome.miyagi.jp/machi/kurashi/zekin/furusato/furusatonouzei/index.html"
+  }
+]

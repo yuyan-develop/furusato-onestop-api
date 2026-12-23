@@ -1,0 +1,182 @@
+[
+  {
+    "city_code": "08219",
+    "municipality": "牛久市",
+    "verdict": "hold",
+    "reason": "楽天ルート根拠なし（本文に楽天・全ポータル対象等の明記なし、追加確認はbrowser 429で停止）",
+    "evidence": "ふるなび掲載の牛久市案内本文に「オンラインワンストップ申請（自治体マイページ）をご利用ください」と明記（汎用対応サービス一覧は不使用）",
+    "rakuten_evidence": "なし",
+    "source_url": "https://furunavi.jp/product_detail.aspx?pid=474402"
+  },
+  {
+    "city_code": "22226",
+    "municipality": "牧之原市",
+    "verdict": "verified",
+    "reason": "公式HP本文で窓口明記＋楽天ポータル掲載＋一般案内",
+    "evidence": "牧之原市公式HPに「お手続きは『自治体マイページ』にてお願いします」と明記",
+    "rakuten_evidence": "同公式ページの申込ポータル一覧に「楽天ふるさと納税サイト」掲載、ワンストップ案内は寄付サイト限定なし",
+    "source_url": "https://www.city.makinohara.shizuoka.jp/soshiki/23/1653.html"
+  },
+  {
+    "city_code": "12236",
+    "municipality": "香取市",
+    "verdict": "hold",
+    "reason": "本文に自治体案内の窓口明記を確認できず（自治体情報欄の対応表示のみ）＋楽天ルート根拠なし",
+    "evidence": "ふるなび自治体紹介本文に引用案内文なし。自治体情報欄に「自治体マイページ対応」表示のみで根拠にしない",
+    "rakuten_evidence": "なし",
+    "source_url": "https://furunavi.jp/municipal_single.aspx?municipalid=608"
+  },
+  {
+    "city_code": "31201",
+    "municipality": "鳥取市",
+    "verdict": "hold",
+    "reason": "楽天ルート根拠なし（本文に楽天・全ポータル対象等の明記なし、追加確認はbrowser 429で停止）",
+    "evidence": "ふるなび掲載の鳥取市からのご案内本文に「『自治体マイページ』からオンラインワンストップ申請サービスをご利用いただけます」と明記",
+    "rakuten_evidence": "なし",
+    "source_url": "https://furunavi.jp:443/product_detail.aspx?pid=1781985"
+  },
+  {
+    "city_code": "45382",
+    "municipality": "国富町",
+    "verdict": "verified",
+    "reason": "公式HP本文で窓口明記＋楽天ポータル掲載＋一般案内",
+    "evidence": "国富町公式HPに「オンラインワンストップ特例申請はこちらから：ふるさと納税総合窓口『ふるまど』」と明記",
+    "rakuten_evidence": "同公式ページの申込サイト一覧に楽天（rakuten.co.jpへのリンク）掲載、ワンストップ案内は寄付サイト限定なし",
+    "source_url": "https://www.town.kunitomi.miyazaki.jp/main/administration/hurusato/page001255.html"
+  },
+  {
+    "city_code": "20215",
+    "municipality": "塩尻市",
+    "verdict": "hold",
+    "reason": "本文取得失敗（browser.open 429レート制限のため直接確認できず、再試行停止）",
+    "evidence": "本文未確認（候補ノートの窓口記載のみではverifiedにしない）",
+    "rakuten_evidence": "未確認",
+    "source_url": "https://furunavi.jp/product_detail.aspx?pid=1896940"
+  },
+  {
+    "city_code": "26201",
+    "municipality": "福知山市",
+    "verdict": "hold",
+    "reason": "本文取得失敗（browser.open 429レート制限のため直接確認できず、再試行停止）",
+    "evidence": "本文未確認（候補ノートの窓口記載のみではverifiedにしない）",
+    "rakuten_evidence": "未確認",
+    "source_url": "https://www.city.fukuchiyama.lg.jp/site/furusatotax/58878.html"
+  },
+  {
+    "city_code": "44205",
+    "municipality": "佐伯市",
+    "verdict": "hold",
+    "reason": "本文取得失敗（browser.open 429レート制限のため直接確認できず、再試行停止）",
+    "evidence": "本文未確認（候補ノートの窓口記載のみではverifiedにしない）",
+    "rakuten_evidence": "未確認",
+    "source_url": "https://furunavi.jp/product_detail.aspx?pid=349893"
+  },
+  {
+    "city_code": "09201",
+    "municipality": "宇都宮市",
+    "verdict": "hold",
+    "reason": "本文取得失敗（browser.open 429レート制限のため直接確認できず、再試行停止）",
+    "evidence": "本文未確認（候補ノートの窓口記載のみではverifiedにしない）",
+    "rakuten_evidence": "未確認",
+    "source_url": "https://www.city.utsunomiya.lg.jp/citypromotion/furusato/1034529/1033580.html"
+  },
+  {
+    "city_code": "19210",
+    "municipality": "甲斐市",
+    "verdict": "hold",
+    "reason": "本文取得失敗（browser.open 429レート制限のため直接確認できず、再試行停止）",
+    "evidence": "本文未確認（候補ノートの窓口記載のみではverifiedにしない）",
+    "rakuten_evidence": "未確認",
+    "source_url": "https://furunavi.jp/product_detail.aspx?pid=391527"
+  },
+  {
+    "city_code": "17204",
+    "municipality": "輪島市",
+    "verdict": "hold",
+    "reason": "本文取得失敗（browser.open 429レート制限のため直接確認できず、再試行停止）",
+    "evidence": "本文未確認（候補ノートの窓口記載のみではverifiedにしない）",
+    "rakuten_evidence": "未確認",
+    "source_url": "https://www.city.wajima.ishikawa.jp/docs/2022111800018/"
+  },
+  {
+    "city_code": "06428",
+    "municipality": "庄内町",
+    "verdict": "hold",
+    "reason": "本文取得失敗（browser.open 429レート制限のため直接確認できず、再試行停止）",
+    "evidence": "本文未確認（候補ノートの窓口記載のみではverifiedにしない）",
+    "rakuten_evidence": "未確認",
+    "source_url": "https://www.town.shonai.lg.jp/gyousei/furusato/furusato/furusatoouenkifukin.html"
+  },
+  {
+    "city_code": "27208",
+    "municipality": "貝塚市",
+    "verdict": "hold",
+    "reason": "本文取得失敗（browser.open 429レート制限のため直接確認できず、再試行停止）",
+    "evidence": "本文未確認（候補ノートの窓口記載のみではverifiedにしない）",
+    "rakuten_evidence": "未確認",
+    "source_url": "https://furusato.asahi.co.jp/city/detail/272086"
+  },
+  {
+    "city_code": "33202",
+    "municipality": "倉敷市",
+    "verdict": "hold",
+    "reason": "仕様書等（業務委託仕様書であり寄附者向け案内ではない）＋本文取得失敗（browser 429）",
+    "evidence": "本文未確認。候補ノートでは仕様書に自治体マイページ明記",
+    "rakuten_evidence": "未確認",
+    "source_url": "https://www.city.kurashiki.okayama.jp/_res/projects/default_project/_page_/001/027/121/siyousyor8.pdf"
+  },
+  {
+    "city_code": "25203",
+    "municipality": "長浜市",
+    "verdict": "hold",
+    "reason": "本文取得失敗（browser.open 429レート制限のため直接確認できず、再試行停止）",
+    "evidence": "本文未確認（候補ノートの窓口記載のみではverifiedにしない）",
+    "rakuten_evidence": "未確認",
+    "source_url": "https://furunavi.jp/product_detail.aspx?pid=1864969"
+  },
+  {
+    "city_code": "36201",
+    "municipality": "徳島市",
+    "verdict": "hold",
+    "reason": "本文取得失敗（browser 429）・ふるまど終了／自治体マイページ移行完了未確認",
+    "evidence": "本文未確認（候補ノートの窓口記載のみではverifiedにしない）",
+    "rakuten_evidence": "未確認",
+    "source_url": "https://www.furusato-tax.jp/city/info/36201"
+  },
+  {
+    "city_code": "15223",
+    "municipality": "阿賀野市",
+    "verdict": "hold",
+    "reason": "本文取得失敗（browser.open 429レート制限のため直接確認できず、再試行停止）",
+    "evidence": "本文未確認（候補ノートの窓口記載のみではverifiedにしない）",
+    "rakuten_evidence": "未確認",
+    "source_url": "https://www.city.agano.niigata.jp/soshiki/machizukuri-seisakuka/1/12120.html"
+  },
+  {
+    "city_code": "01561",
+    "municipality": "興部町",
+    "verdict": "hold",
+    "reason": "本文取得失敗（browser.open 429レート制限のため直接確認できず、再試行停止）",
+    "evidence": "本文未確認（候補ノートの窓口記載のみではverifiedにしない）",
+    "rakuten_evidence": "未確認",
+    "source_url": "https://www.town.okoppe.lg.jp/cms/furusato/nbm3tm00000016xn.html"
+  },
+  {
+    "city_code": "01581",
+    "municipality": "厚真町",
+    "verdict": "hold",
+    "reason": "本文取得失敗（browser.open 429レート制限のため直接確認できず、再試行停止）",
+    "evidence": "本文未確認（候補ノートの窓口記載のみではverifiedにしない）",
+    "rakuten_evidence": "未確認",
+    "source_url": "https://furunavi.jp/product_detail.aspx?pid=64056"
+  },
+  {
+    "city_code": "33100",
+    "municipality": "岡山市",
+    "verdict": "hold",
+    "reason": "政令指定都市・区コード未決",
+    "evidence": "本文取得はbrowser 429で未確認（候補ノートでは自治体マイページ明記）",
+    "rakuten_evidence": "未確認",
+    "source_url": "https://furunavi.jp/product_detail.aspx?pid=2077445"
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "city_code": "05211",
+    "municipality": "潟上市",
+    "verdict": "hold",
+    "reason": "楽天根拠の本文未確認（公式ポータル掲載ページ取得が429で検索抜粋のみ）",
+    "evidence": "公式HP本文：寄附者向けWebページ「自治体マイページ」でオンラインワンストップ申請可能と明記",
+    "rakuten_evidence": "",
+    "source_url": "https://www.city.katagami.lg.jp/gyosei/machizukuri/furusato/2615.html"
+  },
+  {
+    "city_code": "22215",
+    "municipality": "御殿場市",
+    "verdict": "hold",
+    "reason": "本文取得失敗（browser.open 429）",
+    "evidence": "",
+    "rakuten_evidence": "",
+    "source_url": "https://www.city.gotemba.lg.jp/gyousei/g-12/g-12-1/2247.html"
+  },
+  {
+    "city_code": "45205",
+    "municipality": "小林市",
+    "verdict": "hold",
+    "reason": "楽天根拠なし（楽天店舗・公式寄附者向けポータル掲載を確認できず、公式検索結果はプロポーザル要領のみ）",
+    "evidence": "JRE MALL自治体ページ本文：マイナンバーカード所持者は「ふるまど」からオンライン申請できると明記",
+    "rakuten_evidence": "",
+    "source_url": "https://furusato.jreast.co.jp/furusato/municipality/detail/f698"
+  },
+  {
+    "city_code": "13113",
+    "municipality": "渋谷区",
+    "verdict": "hold",
+    "reason": "本文取得失敗（browser.open 429）",
+    "evidence": "",
+    "rakuten_evidence": "",
+    "source_url": "https://www.city.shibuya.tokyo.jp/kurashi/kifu/kifu/furusatonozei.html"
+  },
+  {
+    "city_code": "03215",
+    "municipality": "奥州市",
+    "verdict": "hold",
+    "reason": "楽天根拠なし（公式受付ページ本文に楽天ポータル掲載なし、楽天ペイのみ）",
+    "evidence": "公式HP本文：申請方法は「ふるまど」より確認、IAM運用開始と明記。公式受付ページでも「ふるまど」利用可能と明記",
+    "rakuten_evidence": "",
+    "source_url": "https://www.city.oshu.iwate.jp/hurusato_tax/faq_hurusato/332.html"
+  },
+  {
+    "city_code": "12238",
+    "municipality": "いすみ市",
+    "verdict": "hold",
+    "reason": "楽天根拠なし・複数窓口で楽天分の選択不明",
+    "evidence": "公式HP本文：自治体マイページ・さとふるアプリ・Yahoo!アプリでオンラインワンストップ申請と併記、自治体マイページで申請可能と明記",
+    "rakuten_evidence": "",
+    "source_url": "https://www.city.isumi.lg.jp/furusato/6754.html"
+  },
+  {
+    "city_code": "37205",
+    "municipality": "観音寺市",
+    "verdict": "hold",
+    "reason": "楽天根拠なし",
+    "evidence": "公式HP本文（2026-10-13更新）：オンライン申請は「ふるまど」サイトとIAMを使用すると完了と明記",
+    "rakuten_evidence": "",
+    "source_url": "https://www.city.kanonji.kagawa.jp/site/furusato/41387.html"
+  },
+  {
+    "city_code": "23209",
+    "municipality": "碧南市",
+    "verdict": "hold",
+    "reason": "楽天根拠なし",
+    "evidence": "dショッピング自治体情報本文：「ワンストップ申請オンラインサービス｜ふるまど」、ふるまど・IAMとマイナンバーカードで申請と明記",
+    "rakuten_evidence": "",
+    "source_url": "https://dshopping-furusato.docomo.ne.jp/jichitai/232092"
+  },
+  {
+    "city_code": "30208",
+    "municipality": "紀の川市",
+    "verdict": "verified",
+    "reason": "楽天FAQ本文で窓口明記（基準b）",
+    "evidence": "紀の川市楽天ふるさと納税Q&A本文：マイナンバーカード所持者はオンライン申請可能、オンライン（自治体マイページ）からでも申請可能と明記",
+    "rakuten_evidence": "出典自体が楽天店舗Q&Aページで自治体マイページ明記",
+    "source_url": "https://www.rakuten.ne.jp/gold/f302082-kinokawa/kn_faq.html"
+  },
+  {
+    "city_code": "28224",
+    "municipality": "南あわじ市",
+    "verdict": "hold",
+    "reason": "楽天根拠なし（ふるまど案内は2023年付チョイス掲載）",
+    "evidence": "ふるさとチョイス「南あわじ市からのご案内」本文（2023-11-10）：ふるまど・IAMによるワンストップ特例（オンライン）利用方法を明記",
+    "rakuten_evidence": "",
+    "source_url": "https://www.furusato-tax.jp/city/product/28224"
+  },
+  {
+    "city_code": "38213",
+    "municipality": "四国中央市",
+    "verdict": "verified",
+    "reason": "全ポータル対象明記＋楽天掲載（基準a/c）",
+    "evidence": "公式HP本文（2026-11-06更新）：「自治体マイページ」からオンライン申請完結、ポータルサイトの制限はなくすべての寄附が対象と明記",
+    "rakuten_evidence": "同公式ページ本文に申込サイトとして「楽天ふるさと納税」掲載",
+    "source_url": "https://www.city.shikokuchuo.ehime.jp/soshiki/8/2908.html"
+  },
+  {
+    "city_code": "08203",
+    "municipality": "土浦市",
+    "verdict": "hold",
+    "reason": "楽天根拠なし",
+    "evidence": "公式HP本文：マイナンバーカード所持者はオンラインワンストップ申請サービス（自治体マイページ）を利用できると明記",
+    "rakuten_evidence": "",
+    "source_url": "https://www.city.tsuchiura.lg.jp/page/page000041.html"
+  },
+  {
+    "city_code": "02201",
+    "municipality": "青森市",
+    "verdict": "hold",
+    "reason": "楽天根拠なし（ふるなび汎用3並びは根拠にしない）",
+    "evidence": "ふるさとチョイス「青森市からのご案内」本文（2026-11-27）：自治体マイページからのオンラインワンストップ利用を明記",
+    "rakuten_evidence": "",
+    "source_url": "https://www.furusato-tax.jp/city/product/02201"
+  },
+  {
+    "city_code": "33203",
+    "municipality": "津山市",
+    "verdict": "hold",
+    "reason": "楽天根拠なし（案内は2024年付）",
+    "evidence": "JRE MALLお知らせ本文（2024-08-26）：ふるさとPASSでのアカウント登録・寄付情報登録・オンライン申請手順を明記",
+    "rakuten_evidence": "",
+    "source_url": "https://furusato.jreast.co.jp/furusato/news/detail/970"
+  },
+  {
+    "city_code": "40522",
+    "municipality": "大木町",
+    "verdict": "verified",
+    "reason": "さとふる・LINEヤフー以外対象で楽天含む（基準a）",
+    "evidence": "公式HP本文：さとふる・LINEヤフー以外から寄附した方は自治体マイページ登録の上オンライン申請可能と明記",
+    "rakuten_evidence": "「以外」対象に楽天が含まれる",
+    "source_url": "https://www.town.ooki.lg.jp/soshiki/sangyo/suishin/3/furusato_1/9582.html"
+  },
+  {
+    "city_code": "09204",
+    "municipality": "佐野市",
+    "verdict": "verified",
+    "reason": "さとふる以外対象で楽天含む（基準a）",
+    "evidence": "公式HP本文：さとふる以外のポータルサイトから寄附した方は「ふるさとPASS」を利用、どのポータルでもオンライン申請可能と明記",
+    "rakuten_evidence": "「さとふる以外」に楽天が含まれ、同ページ問合せ先に楽天も掲載",
+    "source_url": "https://www.city.sano.lg.jp/soshikiichiran/sougou/seisakuchoseika/gyomuannai/2/onestop/24086.html"
+  },
+  {
+    "city_code": "08217",
+    "municipality": "取手市",
+    "verdict": "hold",
+    "reason": "楽天根拠なし・公式HPとの表現食い違い未解消",
+    "evidence": "ファミマふるさと納税自治体案内本文：申込みは申請書もしくは自治体マイページにて手続きできると明記",
+    "rakuten_evidence": "",
+    "source_url": "https://furusato.family.co.jp/gifts/detail/?gid=4e38f2ba3c325f88a968bba6286b2657f6af4296d41f6f40b4b89876c0dd8efb"
+  },
+  {
+    "city_code": "46223",
+    "municipality": "南九州市",
+    "verdict": "verified",
+    "reason": "公式ページに楽天掲載＋窓口一般案内（基準c）",
+    "evidence": "公式HP FAQ本文：オンライン申請方法1としてふるさと納税総合窓口「ふるまど」×IAMにてオンライン申請と明記（さとふる・チョイスは各アプリも可）",
+    "rakuten_evidence": "同公式FAQ本文に申込サイトとして楽天を列挙",
+    "source_url": "https://www.city.minamikyushu.lg.jp/kurashi_tetsuzuki/zeikin/6/2730.html"
+  },
+  {
+    "city_code": "06212",
+    "municipality": "尾花沢市",
+    "verdict": "verified",
+    "reason": "楽天商品ページで窓口明記を検索確認（基準b）",
+    "evidence": "公式HP本文：自治体マイページに登録するとワンストップ特例申請がオンラインで可能と明記",
+    "rakuten_evidence": "楽天市場・尾花沢市ふるさと納税商品ページ検索結果に「ワンストップ申請オンラインサービス『自治体マイページ』をご利用ください」と明記",
+    "source_url": "https://www.city.obanazawa.yamagata.jp/iju-teiju/furusato-nozei/864"
+  },
+  {
+    "city_code": "40228",
+    "municipality": "朝倉市",
+    "verdict": "verified",
+    "reason": "公式ページに楽天掲載＋窓口一般案内（基準c）",
+    "evidence": "公式HP本文（2026-02-20更新）：オンライン申請はふるさと納税総合窓口「ふるまど」にアクセスして申請、さとふる・Yahoo!は各アプリも可と明記",
+    "rakuten_evidence": "公式「寄附申し込み」ページ本文にポータルサイトとして「楽天ふるさと納税」掲載を確認",
+    "source_url": "https://www.city.asakura.lg.jp/site/furusatonouzei/8979.html"
+  }
+]

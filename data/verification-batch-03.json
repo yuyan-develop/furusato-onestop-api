@@ -1,0 +1,182 @@
+[
+  {
+    "city_code": "28100",
+    "municipality": "神戸市",
+    "verdict": "hold",
+    "reason": "政令指定都市・区コード未決",
+    "evidence": "公式サイト本文: 自治体マイページにアカウント登録し案内に従いオンライン申請",
+    "rakuten_evidence": "",
+    "source_url": "https://furusato-kobe.city.kobe.lg.jp/what-furusato/index.html"
+  },
+  {
+    "city_code": "06201",
+    "municipality": "山形市",
+    "verdict": "verified",
+    "reason": "基準充足",
+    "evidence": "JRE自治体案内本文: 山形市では自治体マイページを利用可能、オンライン申請案内",
+    "rakuten_evidence": "(c) 山形市公式ページ検索結果に申込ポータルとして楽天ふるさと納税掲載、窓口は一般案内",
+    "source_url": "https://furusato.jreast.co.jp/furusato/municipality/detail/f205"
+  },
+  {
+    "city_code": "21214",
+    "municipality": "可児市",
+    "verdict": "verified",
+    "reason": "基準充足",
+    "evidence": "可児市公式本文: オンライン申請はふるまどでアカウント登録・IAM認証",
+    "rakuten_evidence": "(c) 同公式本文に寄附ポータルとして楽天ふるさと納税掲載、窓口は一般案内",
+    "source_url": "https://furusato.jreast.co.jp/furusato/municipality/detail/f606"
+  },
+  {
+    "city_code": "28220",
+    "municipality": "加西市",
+    "verdict": "verified",
+    "reason": "基準充足",
+    "evidence": "加西市公式本文: ふるまどにログインしIAM認証でワンストップ申請完了",
+    "rakuten_evidence": "(b) 楽天商品ページ本文に書面申請はふるまどから申請書ダウンロード可能と明記",
+    "source_url": "https://furusato.mynavi.jp/products/detail/adf75c574b52ea8cd1838a2f649965aa/"
+  },
+  {
+    "city_code": "15204",
+    "municipality": "三条市",
+    "verdict": "verified",
+    "reason": "基準充足",
+    "evidence": "JRE自治体案内本文: 自治体マイページからオンラインワンストップ申請可能",
+    "rakuten_evidence": "(a) 三条市プレスリリース検索結果: 楽天ふるさと納税等からの寄附者は自治体マイページ申請と明記",
+    "source_url": "https://furusato.jreast.co.jp/furusato/news/detail/199"
+  },
+  {
+    "city_code": "19213",
+    "municipality": "甲州市",
+    "verdict": "verified",
+    "reason": "基準充足",
+    "evidence": "甲州市公式PDF本文: ワンストップオンライン申請はふるまどから可能、現行公式案内でもふるまど継続",
+    "rakuten_evidence": "(c) 甲州市公式検索結果に楽天ふるさと納税が寄附ポータルとして掲載、窓口は一般案内",
+    "source_url": "https://www.city.koshu.yamanashi.jp/docs/2022021500121/file_contents/onestop2023.pdf"
+  },
+  {
+    "city_code": "14130",
+    "municipality": "川崎市",
+    "verdict": "hold",
+    "reason": "政令指定都市・区コード未決",
+    "evidence": "公式本文: 令和8年4月以降オンライン申請は自治体マイページからふるまどへ変更",
+    "rakuten_evidence": "",
+    "source_url": "https://www.city.kawasaki.jp/230/page/0000117428.html"
+  },
+  {
+    "city_code": "40130",
+    "municipality": "福岡市",
+    "verdict": "hold",
+    "reason": "政令指定都市・区コード未決",
+    "evidence": "公式出典本文取得失敗。検索結果の自治体案内転載: 令和8年4月1日以降ふるまどで手続き",
+    "rakuten_evidence": "",
+    "source_url": "https://www.city.fukuoka.lg.jp/zaisei/ouen-kifu/shisei/kihu/kifu_qa.html"
+  },
+  {
+    "city_code": "22100",
+    "municipality": "静岡市",
+    "verdict": "hold",
+    "reason": "政令指定都市・区コード未決",
+    "evidence": "公式出典本文取得失敗。公式ページ検索結果: オンライン申請は自治体マイページより申請",
+    "rakuten_evidence": "",
+    "source_url": "https://www.city.shizuoka.lg.jp/s3627/s008176.html"
+  },
+  {
+    "city_code": "41327",
+    "municipality": "吉野ヶ里町",
+    "verdict": "verified",
+    "reason": "基準充足",
+    "evidence": "JRE自治体案内本文: ふるまどで申請希望者向け案内・URL明記",
+    "rakuten_evidence": "(c) 吉野ヶ里町公式検索結果に申込フォーム(楽天ふるさと納税)掲載、窓口は一般案内",
+    "source_url": "https://furusato.jreast.co.jp/furusato/municipality/detail/f122"
+  },
+  {
+    "city_code": "45204",
+    "municipality": "日南市",
+    "verdict": "verified",
+    "reason": "基準充足",
+    "evidence": "自治体情報本文: ワンストップ申請オンラインサービスはふるまど、IAM利用",
+    "rakuten_evidence": "(c) 日南市公式検索結果に申込サイトとして楽天掲載、窓口は一般案内",
+    "source_url": "https://dshopping-furusato.docomo.ne.jp/jichitai/452041"
+  },
+  {
+    "city_code": "38202",
+    "municipality": "今治市",
+    "verdict": "verified",
+    "reason": "基準充足",
+    "evidence": "今治市公式本文: 自治体マイページから完全オンライン申請可能",
+    "rakuten_evidence": "(a) 同公式本文: 寄附ポータルに制限なくすべての寄附が対象",
+    "source_url": "https://furusato.jreast.co.jp/furusato/municipality/detail/f501"
+  },
+  {
+    "city_code": "43428",
+    "municipality": "高森町",
+    "verdict": "verified",
+    "reason": "基準充足",
+    "evidence": "自治体お知らせ本文: オンライン申請【自治体マイページ】に対応",
+    "rakuten_evidence": "(b) 楽天店舗ページ検索結果に自治体マイページ対応・登録必要と明記",
+    "source_url": "https://dshopping-furusato.docomo.ne.jp/jichitai/434281"
+  },
+  {
+    "city_code": "40609",
+    "municipality": "赤村",
+    "verdict": "hold",
+    "reason": "楽天根拠なし",
+    "evidence": "JRE自治体案内本文: 福岡県赤村『総合窓口 ふるまど』でIAMオンライン申請可能",
+    "rakuten_evidence": "",
+    "source_url": "https://furusato.jreast.co.jp/furusato/municipality/list?region_id=8"
+  },
+  {
+    "city_code": "30204",
+    "municipality": "有田市",
+    "verdict": "verified",
+    "reason": "基準充足",
+    "evidence": "自治体情報本文・有田市公式本文: 自治体マイページでオンライン申請",
+    "rakuten_evidence": "(a) 公式本文は自治体マイページを一般案内し、さとふるのみ別途さとふるアプリを案内",
+    "source_url": "https://dshopping-furusato.docomo.ne.jp/jichitai/302040"
+  },
+  {
+    "city_code": "05201",
+    "municipality": "秋田市",
+    "verdict": "verified",
+    "reason": "基準充足",
+    "evidence": "秋田市公式本文: オンラインワンストップ申請は自治体マイページから",
+    "rakuten_evidence": "(a) 同公式本文: 寄附ポータルに制限なくすべての寄附が対象",
+    "source_url": "https://furusato.mynavi.jp/products/detail/3d2fd0fcc77312c09c843493440700b5/"
+  },
+  {
+    "city_code": "21203",
+    "municipality": "高山市",
+    "verdict": "verified",
+    "reason": "基準充足",
+    "evidence": "高山市公式本文: 申請方法(1)ふるまどからのオンライン申請",
+    "rakuten_evidence": "(c) 高山市公式検索結果に寄附ポータルとして楽天ふるさと納税掲載、窓口は一般案内",
+    "source_url": "https://www.city.takayama.lg.jp/furusatonozei/1017763.html"
+  },
+  {
+    "city_code": "08202",
+    "municipality": "日立市",
+    "verdict": "verified",
+    "reason": "基準充足",
+    "evidence": "自治体情報本文: ワンストップ申請オンラインサービスは自治体マイページ",
+    "rakuten_evidence": "(c) 日立市公式検索結果に申込サイトとして楽天ふるさと納税掲載、窓口は一般案内",
+    "source_url": "https://dshopping-furusato.docomo.ne.jp/jichitai/082023"
+  },
+  {
+    "city_code": "15225",
+    "municipality": "魚沼市",
+    "verdict": "verified",
+    "reason": "基準充足",
+    "evidence": "魚沼市公式申込書PDF本文: 自治体マイページからワンストップ申請手続き",
+    "rakuten_evidence": "(b) 楽天商品ページ検索結果に自治体マイページからオンライン申請と明記",
+    "source_url": "https://www.city.uonuma.lg.jp/uploaded/attachment/30392.pdf"
+  },
+  {
+    "city_code": "22130",
+    "municipality": "浜松市",
+    "verdict": "hold",
+    "reason": "政令指定都市・区コード未決",
+    "evidence": "公式本文: オンライン申請は申請専用サイト『自治体マイページ』で手続き",
+    "rakuten_evidence": "",
+    "source_url": "https://www.city.hamamatsu.shizuoka.jp/kanko/furusato/furusato_keisanrei.html"
+  }
+]

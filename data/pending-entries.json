@@ -1,1 +1,2319 @@
-{"_schema":"entries[] uses exactly the fields of data/onestop.json (candidates, checked_at, city_code, confidence, donation_site, effective_from, effective_to, municipality, notes, prefecture, source_url, status) plus researcher_note. confidence is always \"unverified\" here; status is always \"candidate\"; effective_from/effective_to are null until promotion.","_warning":"DO NOT AUTO-MERGE: entries in this file are UNVERIFIED candidates only. scripts/fetch-data.mjs never reads this file and refuses to write any entry with status \"candidate\" into data/onestop.json. A candidate becomes a live entry only after a human confirms it against an official source (see README.md \"夜間の調査と取り込み\"). JSON has no comments, so this warning is a field, not a comment.","entries":[{"candidates":["ふるまど"],"checked_at":"2026-12-13","city_code":"45202","confidence":"unverified","donation_site":"rakuten","effective_from":null,"effective_to":null,"municipality":"都城市","notes":"都城市からの案内（ふるなびに掲載）に「マイナンバーカードをお持ちの方は、書類の到着を待たずに『ふるまど』からオンライン申請ができます」と記載。ふるなびの汎用「対応サービス一覧」（ふるなび／ふるまど／自治体マイページの3つ並び）は根拠にしていない。","prefecture":"宮崎県","researcher_note":"要確認：出典は自治体からの案内の転載（ふるなび）。都城市公式ホームページまたは楽天ふるさと納税の都城市店舗Q&Aで、楽天からの寄附でもふるまどが使えることを確認してから verified にする。","source_url":"https://furunavi.jp/Municipal/Product/Search?municipalid=1634&subcategoryid=12","status":"candidate"},{"candidates":["ふるまど"],"checked_at":"2026-12-13","city_code":"27213","confidence":"unverified","donation_site":"rakuten","effective_from":null,"effective_to":null,"municipality":"泉佐野市","notes":"泉佐野市からの案内（ふるなびカタログに掲載）に「大阪府泉佐野市『ふるまど』」から、IAMを利用したオンラインでのワンストップ特例申請が可能と記載。ふるなびの汎用「対応サービス一覧」は根拠にしていない。","prefecture":"大阪府","researcher_note":"要確認：出典は自治体からの案内の転載（ふるなびカタログ）。泉佐野市公式ホームページまたは楽天ふるさと納税の泉佐野市店舗ページで、楽天からの寄附でもふるまどが使えることを確認してから verified にする。","source_url":"https://furunavi.jp/catalog/Municipal/Detail?MunicipalId=1127","status":"candidate"},{"candidates":["自治体マイページ"],"checked_at":"2026-12-13","city_code":"01219","confidence":"unverified","donation_site":"rakuten","effective_from":null,"effective_to":null,"municipality":"紋別市","notes":"紋別市公式ホームページ「ふるさと納税ワンストップ特例制度」に「マイナンバーカードをお持ちの方は『自治体マイページ』よりオンラインで申請いただけます」と記載。楽天ふるさと納税の紋別市FAQにも「ワンストップ特例申請は、自治体マイページにてオンライン申請が可能」と記載。","prefecture":"北海道","researcher_note":"要確認：公式ページの記載は寄付サイトを問わない一般案内。楽天からの寄附で自治体マイページに寄附情報が反映されることは楽天FAQの記載から裏付けられるが、昇格時に楽天FAQ（https://www.rakuten.ne.jp/gold/f012190-mombetsu/FAQ/faq.html）を出典として併記するとよい。","source_url":"https://www.mombetsu.jp/life/?content=910","status":"candidate"},{"candidates":["自治体マイページ"],"checked_at":"2026-12-13","city_code":"01668","confidence":"unverified","donation_site":"rakuten","effective_from":null,"effective_to":null,"municipality":"白糠町","notes":"白糠町の案内（au PAYふるさと納税に掲載）に「白糠町では『自治体マイページ』をご利用いただくことで、オンライン上でワンストップ特例申請ができます」と記載。","prefecture":"北海道","researcher_note":"要確認：楽天ふるさと納税の白糠町Q&A（https://www.rakuten.ne.jp/gold/f016683-shiranuka/qa/）にはオンライン申請可能な『ふるページ』への言及もあり、楽天からの寄附で自治体マイページが使えるのか、ふるページなのかが曖昧。白糠町公式ホームページで楽天ルートを確認してから verified にする。","source_url":"https://furusato.wowma.jp/016683","status":"candidate"},{"candidates":["自治体マイページ"],"checked_at":"2026-12-13","city_code":"41209","confidence":"unverified","donation_site":"rakuten","effective_from":null,"effective_to":null,"municipality":"嬉野市","notes":"嬉野市公式ホームページ「オンラインワンストップ特例申請について」に「嬉野市では『自治体マイページ』よりオンライン上でのワンストップ特例申請が可能です」と記載。佐賀県の提出先一覧にも嬉野市は自治体マイページと記載。","prefecture":"佐賀県","researcher_note":"要確認：公式ページの記載は寄付サイトを問わない一般案内。さとふるからの寄附は「さとふるアプリdeワンストップ申請」も利用可と市が別途案内しているため、satofull用の別エントリは出典付きで別途追加する（今回は楽天分のみ）。楽天ルートの最終確認として楽天店舗ページでの記載があれば併記する。","source_url":"https://www.city.ureshino.lg.jp/shisei/furusato/_21261/_28898.html","status":"candidate"},{"candidates":["ふるまど"],"checked_at":"2026-12-13","city_code":"45406","confidence":"unverified","donation_site":"rakuten","effective_from":null,"effective_to":null,"municipality":"都農町","notes":"都農町からの案内（JALふるさと納税に掲載）に「ふるさと納税総合窓口『ふるまど』」と「都農町『ふるまど』」からオンライン申請が可能と記載。ふるなびの汎用「対応サービス一覧」は根拠にしていない。","prefecture":"宮崎県","researcher_note":"要確認：出典は自治体からの案内の転載（JALふるさと納税）。都農町公式ホームページまたは楽天ふるさと納税の都農町店舗ページで、楽天からの寄附でもふるまどが使えることを確認してから verified にする。","source_url":"https://furusato.jal.co.jp/municipality/454061","status":"candidate"},{"candidates":["ふるまど"],"checked_at":"2026-12-13","city_code":"46220","confidence":"unverified","donation_site":"rakuten","effective_from":null,"effective_to":null,"municipality":"南さつま市","notes":"南さつま市からの案内（ふるなびに掲載）に「12月25日以降にご寄附された方で、ワンストップ特例申請を希望される場合は、オンライン申請にてお手続き下さい。（1）『ふるまど』へアクセス」と記載。ふるまどの対応自治体一覧（dev.furumado.jp/municipalities）にも南さつま市が掲載されている。","prefecture":"鹿児島県","researcher_note":"要確認：出典は自治体からの案内の転載（ふるなび）。南さつま市公式ホームページまたは楽天ふるさと納税の南さつま市店舗ページで、楽天からの寄附でもふるまどが使えることを確認してから verified にする。","source_url":"https://furunavi.jp/product_detail.aspx?pid=1706035","status":"candidate"},{"candidates":["自治体マイページ"],"checked_at":"2026-12-13","city_code":"04205","confidence":"unverified","donation_site":"rakuten","effective_from":null,"effective_to":null,"municipality":"気仙沼市","notes":"気仙沼市公式ホームページ「オンラインワンストップ特例申請（自治体マイページ）」に「気仙沼市ではオンラインでワンストップ特例申請ができる『自治体マイページ』を開設しております」と記載。","prefecture":"宮城県","researcher_note":"要確認：公式ページの記載は寄付サイトを問わない一般案内。楽天からの寄附で自治体マイページに寄附情報が反映されることは、ふるなびの気仙沼市案内に「マイナンバーカードをお持ちの方は自治体マイページがおすすめ」とあることから裏付けられるが、昇格時に楽天店舗ページでの記載があれば併記するとよい。","source_url":"https://www.kesennuma.miyagi.jp/sec/s020/020/001/100/20240329173615.html","status":"candidate"}]}
+{
+  "_schema": "entries[] uses exactly the fields of data/onestop.json (candidates, checked_at, city_code, confidence, donation_site, effective_from, effective_to, municipality, notes, prefecture, source_url, status) plus researcher_note. confidence is always \"unverified\" here; status is always \"candidate\"; effective_from/effective_to are null until promotion.",
+  "_warning": "DO NOT AUTO-MERGE: entries in this file are UNVERIFIED candidates only. scripts/fetch-data.mjs never reads this file and refuses to write any entry with status \"candidate\" into data/onestop.json. A candidate becomes a live entry only after a human confirms it against an official source (see README.md \"夜間の調査と取り込み\"). JSON has no comments, so this warning is a field, not a comment.",
+  "entries": [
+    {
+      "candidates": [
+        "自治体マイページ"
+      ],
+      "checked_at": "2026-12-13",
+      "city_code": "01668",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "白糠町",
+      "notes": "白糠町の案内（au PAYふるさと納税に掲載）に「白糠町では『自治体マイページ』をご利用いただくことで、オンライン上でワンストップ特例申請ができます」と記載。",
+      "prefecture": "北海道",
+      "researcher_note": "要確認：楽天ふるさと納税の白糠町Q&A（https://www.rakuten.ne.jp/gold/f016683-shiranuka/qa/）にはオンライン申請可能な『ふるページ』への言及もあり、楽天からの寄附で自治体マイページが使えるのか、ふるページなのかが曖昧。白糠町公式ホームページで楽天ルートを確認してから verified にする。 検証保留（2026-12-23）：複数窓口で選択不明（自治体マイページとふるページ）。確認内容：au PAYふるさと納税の白糠町案内「『自治体マイページ』をご利用いただくことでオンライン上でワンストップ特例申請」 楽天根拠：楽天白糠町Q&Aはオンライン申請可能な『ふるページ』案内のみで自治体マイページ明記なし",
+      "source_url": "https://furusato.wowma.jp/016683",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "ふるまど"
+      ],
+      "checked_at": "2026-12-13",
+      "city_code": "45406",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "都農町",
+      "notes": "都農町からの案内（JALふるさと納税に掲載）に「ふるさと納税総合窓口『ふるまど』」と「都農町『ふるまど』」からオンライン申請が可能と記載。ふるなびの汎用「対応サービス一覧」は根拠にしていない。",
+      "prefecture": "宮崎県",
+      "researcher_note": "要確認：出典は自治体からの案内の転載（JALふるさと納税）。都農町公式ホームページまたは楽天ふるさと納税の都農町店舗ページで、楽天からの寄附でもふるまどが使えることを確認してから verified にする。 検証保留（2026-12-23）：楽天根拠なし。確認内容：JALふるさと納税の都農町案内「ふるさと納税総合窓口『ふるまど』」",
+      "source_url": "https://furusato.jal.co.jp/municipality/454061",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "ふるまど"
+      ],
+      "checked_at": "2026-12-13",
+      "city_code": "46220",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "南さつま市",
+      "notes": "南さつま市からの案内（ふるなびに掲載）に「12月25日以降にご寄附された方で、ワンストップ特例申請を希望される場合は、オンライン申請にてお手続き下さい。（1）『ふるまど』へアクセス」と記載。ふるまどの対応自治体一覧（dev.furumado.jp/municipalities）にも南さつま市が掲載されている。",
+      "prefecture": "鹿児島県",
+      "researcher_note": "要確認：出典は自治体からの案内の転載（ふるなび）。南さつま市公式ホームページまたは楽天ふるさと納税の南さつま市店舗ページで、楽天からの寄附でもふるまどが使えることを確認してから verified にする。 検証保留（2026-12-23）：楽天根拠なし。確認内容：ふるなびの南さつま市お知らせ「『ふるさと納税総合窓口 ふるまど』へアクセス」オンライン申請案内",
+      "source_url": "https://furunavi.jp/product_detail.aspx?pid=1706035",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "自治体マイページ"
+      ],
+      "checked_at": "2026-12-13",
+      "city_code": "04205",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "気仙沼市",
+      "notes": "気仙沼市公式ホームページ「オンラインワンストップ特例申請（自治体マイページ）」に「気仙沼市ではオンラインでワンストップ特例申請ができる『自治体マイページ』を開設しております」と記載。",
+      "prefecture": "宮城県",
+      "researcher_note": "要確認：公式ページの記載は寄付サイトを問わない一般案内。楽天からの寄附で自治体マイページに寄附情報が反映されることは、ふるなびの気仙沼市案内に「マイナンバーカードをお持ちの方は自治体マイページがおすすめ」とあることから裏付けられるが、昇格時に楽天店舗ページでの記載があれば併記するとよい。 検証保留（2026-12-23）：楽天根拠なし。確認内容：気仙沼市公式「オンラインでワンストップ特例申請ができる『自治体マイページ』を開設」",
+      "source_url": "https://www.kesennuma.miyagi.jp/sec/s020/020/001/100/20240329173615.html",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "ふるさとPASS"
+      ],
+      "checked_at": "2026-12-14",
+      "city_code": "01204",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "旭川市",
+      "notes": "旭川市の案内（JRE MALLふるさと納税の旭川市自治体ページに掲載）に「◆電子申請 【ふるさとPASS】ワンストップ特例制度の手続きをスマホでできるサービス」と記載。案内文は寄付サイトを限定しておらず、申請期限は令和8年1月10日必着。",
+      "prefecture": "北海道",
+      "researcher_note": "要確認：出典は自治体からの案内の転載（JRE MALLふるさと納税）。旭川市公式ホームページで楽天からの寄附でもふるさとPASSが使えることを確認してから verified にする。 検証保留（2026-12-23）：楽天根拠なし。確認内容：JRE MALLの旭川市案内「◆電子申請 【ふるさとPASS】ワンストップ特例制度の手続きをスマホでできるサービス」",
+      "source_url": "https://furusato.jreast.co.jp/furusato/municipality/detail/f598",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "ふるさとPASS"
+      ],
+      "checked_at": "2026-12-14",
+      "city_code": "01207",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "帯広市",
+      "notes": "帯広市の案内（JRE MALLふるさと納税の帯広市自治体ページに掲載）に「マイナンバーカードをお持ちの方は、オンラインで申請いただけます」とあり、「◆電子申請 【ふるさとPASS】ワンストップ特例制度の手続きをスマホでできるサービス」と記載。案内文は寄付サイトを限定しておらず、申請期限は寄附をされた翌年の1月10日必着。",
+      "prefecture": "北海道",
+      "researcher_note": "要確認：出典は自治体からの案内の転載（JRE MALLふるさと納税）。帯広市公式ホームページで楽天からの寄附でもふるさとPASSが使えることを確認してから verified にする。 検証保留（2026-12-23）：楽天根拠なし（楽天検索ではレビュー言及のみ）。確認内容：JRE MALLの帯広市案内「◆電子申請 【ふるさとPASS】」オンライン申請案内",
+      "source_url": "https://furusato.jreast.co.jp/furusato/municipality/detail/f203",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "ふるまど"
+      ],
+      "checked_at": "2026-12-15",
+      "city_code": "01202",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "函館市",
+      "notes": "函館市公式ホームページの案内（ふるさと納税の年末年始の取扱いについて）に「『ふるまど』でのオンラインワンストップ申請をご利用いただけます」と記載。ふるなび・ふるさとチョイス・さとふる・Yahoo!ふるさと納税で寄附した場合は寄附申込サイト上でもオンライン申請できると併記されている。",
+      "prefecture": "北海道",
+      "researcher_note": "要確認：公式案内は寄付サイトを問わない一般案内で、楽天はサイト上申請の対象として明記されていない。楽天からの寄附でもふるまどが使えることを楽天店舗ページまたは市公式の最新案内で確認してから verified にする。出典PDFは令和7年分寄附向けの案内。 検証保留（2026-12-23）：楽天根拠なし。確認内容：函館市公式PDF（令和7年分）「『ふるまど』でのオンラインワンストップ申請をご利用いただけます」",
+      "source_url": "https://www.city.hakodate.hokkaido.jp/assets/files/hometown-tax/20251209_nenmatsunenshi.pdf",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "自治体マイページ"
+      ],
+      "checked_at": "2026-12-15",
+      "city_code": "01230",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "登別市",
+      "notes": "登別市の自治体情報（dショッピングふるさと納税百選の登別市ページ）に「ワンストップ申請 オンラインサービス：自治体マイページ」と記載され、自治体マイページとマイナポータルアプリからマイナンバーカードを利用して申請すると案内されている。",
+      "prefecture": "北海道",
+      "researcher_note": "要確認：出典は寄付サイト上の自治体情報であり、自治体発行の案内文ではない。登別市公式ホームページで楽天からの寄附でも自治体マイページが使えることを確認してから verified にする。 検証保留（2026-12-23）：楽天根拠なし（出典は寄付サイト自治体情報のみ）。確認内容：dショッピング自治体情報「ワンストップ申請 オンラインサービス：自治体マイページ」",
+      "source_url": "https://dshopping-furusato.docomo.ne.jp/jichitai/012301",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "自治体マイページ"
+      ],
+      "checked_at": "2026-12-16",
+      "city_code": "01212",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "留萌市",
+      "notes": "留萌市の自治体情報（dショッピングふるさと納税百選の留萌市ページ）に「ワンストップ申請 オンラインサービス：自治体マイページ」と記載され、自治体マイページとマイナポータルアプリからマイナンバーカードを利用して申請すると案内されている。JRE MALLふるさと納税の返礼品ページのタグにも「オンライン ワンストップ 自治体マイページ」と表示されるが、タグは根拠にしていない。",
+      "prefecture": "北海道",
+      "researcher_note": "要確認：出典は寄付サイト上の自治体情報であり、自治体発行の案内文ではない。留萌市公式ホームページで楽天からの寄附でも自治体マイページが使えることを確認してから verified にする。 検証保留（2026-12-23）：楽天根拠なし（出典は寄付サイト自治体情報のみ、楽天はレビュー言及のみ）。確認内容：dショッピング自治体情報「ワンストップ申請 オンラインサービス：自治体マイページ」",
+      "source_url": "https://dshopping-furusato.docomo.ne.jp/jichitai/012122",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "自治体マイページ"
+      ],
+      "checked_at": "2026-12-16",
+      "city_code": "01215",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "美唄市",
+      "notes": "美唄市公式ホームページ掲載の「美唄市ふるさと納税業務委託 仕様書」に、使用ポータルサイトとして楽天ふるさと納税が挙げられ、「オンラインワンストップについても同社が提供する『自治体マイページ』を利用している」と記載。委託期間は令和8年4月1日から令和9年3月31日までで、異なるシステムの提案も可能とされている。",
+      "prefecture": "北海道",
+      "researcher_note": "要確認：出典は業務委託の仕様書で、寄附者向け案内ではない。美唄市公式ホームページの寄附者向けワンストップ案内、または楽天店舗ページで、楽天からの寄附でも自治体マイページが使えることと、委託期間中の窓口変更がないことを確認してから verified にする。 検証保留（2026-12-23）：出典が仕様書で寄附者向けでない（異なるシステム提案も可能）。確認内容：美唄市業務委託仕様書「オンラインワンストップについても同社が提供する『自治体マイページ』を利用している」 楽天根拠：仕様書に使用ポータルとして楽天ふるさと納税明記（ただし仕様書のため根拠にしない）",
+      "source_url": "https://www.city.bibai.hokkaido.jp/uploaded/attachment/19601.pdf",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "自治体マイページ"
+      ],
+      "checked_at": "2026-12-16",
+      "city_code": "01218",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "赤平市",
+      "notes": "赤平市の案内（JRE MALLふるさと納税の赤平市自治体ページに掲載）に「ワンストップ特例をご利用される場合、令和9年1月10日(日)までに、自治体マイページよりオンライン申請いただくか、申請書が当庁まで届くように発送ください」と記載。寄附金受領証明書（QRコード付き圧着ハガキ）のQRコードから自治体マイページで手続きするとも案内されている。",
+      "prefecture": "北海道",
+      "researcher_note": "要確認：出典は自治体からの案内の転載（JRE MALLふるさと納税）。赤平市公式ホームページで楽天からの寄附でも自治体マイページが使えることを確認してから verified にする。 検証保留（2026-12-23）：楽天根拠なし。確認内容：JRE MALLの赤平市案内「自治体マイページよりオンライン申請」QRコード案内",
+      "source_url": "https://furusato.jreast.co.jp/furusato/municipality/detail/f527",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "自治体マイページ"
+      ],
+      "checked_at": "2026-12-16",
+      "city_code": "01222",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "三笠市",
+      "notes": "三笠市の案内（JRE MALLふるさと納税の返礼品ページに掲載）に「三笠市では、寄附者様専用のウェブページである『自治体マイページ』をご利用いただけます。『自治体マイページ』では『オンラインワンストップ特例申請』など以下の機能をご利用いただけます」と記載。申請期限は寄附した翌年1月10日23時59分までと案内されている。",
+      "prefecture": "北海道",
+      "researcher_note": "要確認：出典は自治体からの案内の転載（JRE MALLふるさと納税の返礼品ページ）。三笠市公式ホームページで楽天からの寄附でも自治体マイページが使えることを確認してから verified にする。ANAふるさと納税の三笠市ページには同文で「恵庭市では」と誤記があるため出典にしていない。 検証保留（2026-12-23）：本文取得で案内文確認できず（タグのみ）・楽天根拠なし。確認内容：JRE MALL返礼品ページ本文は「オンライン ワンストップ 自治体マイページ」タグのみで案内文なし",
+      "source_url": "https://furusato.jreast.co.jp/furusato/products/detail/F392/F392-16077",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "ふるまど"
+      ],
+      "checked_at": "2026-12-16",
+      "city_code": "01224",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "千歳市",
+      "notes": "千歳市の自治体情報（dショッピングふるさと納税百選の千歳市ページ）に「ワンストップ申請 オンラインサービス：ふるまど」と記載され、「ふるまど」および公的個人認証アプリ＜アイアム＞とマイナンバーカードを利用して申請すると案内されている。",
+      "prefecture": "北海道",
+      "researcher_note": "要確認：出典は寄付サイト上の自治体情報であり、自治体発行の案内文ではない。千歳市公式ホームページで楽天からの寄附でもふるまどが使えることを確認してから verified にする。 検証保留（2026-12-23）：楽天根拠なし（出典は寄付サイト自治体情報のみ）。確認内容：dショッピング自治体情報「ワンストップ申請 オンラインサービス：ふるまど」",
+      "source_url": "https://dshopping-furusato.docomo.ne.jp/jichitai/012246",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "自治体マイページ"
+      ],
+      "checked_at": "2026-12-17",
+      "city_code": "01231",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "恵庭市",
+      "notes": "恵庭市の案内（JRE MALLふるさと納税の恵庭市自治体ページに掲載）に「【オンライン申請】★自治体マイページ★ https://mypg.jp」と記載され、「恵庭市では、寄附者様専用のウェブページである『自治体マイページ』をご利用いただけます。『自治体マイページ』では『オンラインワンストップ特例申請』など以下の機能をご利用いただけます」と案内されている。申請期限は2027年1月10日必着（オンラインは寄附した翌年1月10日23時59分まで）。",
+      "prefecture": "北海道",
+      "researcher_note": "要確認：出典は自治体からの案内の転載（JRE MALLふるさと納税）。恵庭市公式ホームページで楽天からの寄附でも自治体マイページが使えることを確認してから verified にする。 検証保留（2026-12-23）：楽天根拠なし。確認内容：JRE MALLの恵庭市案内「【オンライン申請】★自治体マイページ★」「恵庭市では『自治体マイページ』をご利用いただけます」",
+      "source_url": "https://furusato.jreast.co.jp/furusato/municipality/detail/f031",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "自治体マイページ"
+      ],
+      "checked_at": "2026-12-17",
+      "city_code": "01233",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "伊達市",
+      "notes": "伊達市の自治体情報（dショッピングふるさと納税百選の伊達市ページ）に「ワンストップ申請 オンラインサービス：自治体マイページ」と記載され、「書類の到着を待たずに手続きできる便利な『自治体マイページ』のご利用をおすすめしております」と案内されている。2026年寄附分の申請期限は2027年1月10日必着。",
+      "prefecture": "北海道",
+      "researcher_note": "要確認：出典は寄付サイト上の自治体情報・案内であり、伊達市公式ホームページではない。市公式ホームページで楽天からの寄附でも自治体マイページが使えることを確認してから verified にする。 検証保留（2026-12-23）：楽天根拠なし（出典は寄付サイト自治体情報・お知らせ）。確認内容：dショッピングのお知らせ「便利な『自治体マイページ』のご利用をおすすめ」自治体情報にも明記",
+      "source_url": "https://dshopping-furusato.docomo.ne.jp/jichitai/012335",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "自治体マイページ"
+      ],
+      "checked_at": "2026-12-18",
+      "city_code": "01334",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "木古内町",
+      "notes": "木古内町の自治体情報（dショッピングふるさと納税百選の木古内町ページ）に「ワンストップ申請 オンラインサービス：自治体マイページ」と記載され、自治体マイページとマイナポータルアプリからマイナンバーカードを利用して申請すると案内されている。JRE MALLふるさと納税の返礼品ページは「自治体にお問い合わせください」と自治体マイページ・ふるまど両サービスの汎用一覧のみで、根拠にしていない。",
+      "prefecture": "北海道",
+      "researcher_note": "要確認：出典は寄付サイト上の自治体情報であり、自治体発行の案内文ではない。木古内町公式ホームページで楽天からの寄附でも自治体マイページが使えることを確認してから verified にする。 検証保留（2026-12-23）：楽天根拠なし。確認内容：dショッピング自治体情報に「ワンストップ申請 オンラインサービス：自治体マイページ」と明記",
+      "source_url": "https://dshopping-furusato.docomo.ne.jp/jichitai/013340",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "自治体マイページ"
+      ],
+      "checked_at": "2026-12-19",
+      "city_code": "01364",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "乙部町",
+      "notes": "乙部町の自治体情報（dショッピングふるさと納税百選の乙部町ページ）に「ワンストップ申請 オンラインサービス：自治体マイページ」と記載され、自治体マイページとマイナポータルアプリからマイナンバーカードを利用して申請すると案内されている。同ページのお知らせ（ワンストップ特例申請書の送付予定）にも「オンラインでの申請も可能です」とある。",
+      "prefecture": "北海道",
+      "researcher_note": "要確認：出典は寄付サイト上の自治体情報・お知らせであり、乙部町公式ホームページではない。町公式ホームページで楽天からの寄附でも自治体マイページが使えることを確認してから verified にする。 検証保留（2026-12-23）：楽天根拠なし（公式ページで楽天の寄付ポータル掲載を確認できず、楽天店舗でも窓口名明記なし）。確認内容：dショッピング自治体情報に「ワンストップ申請 オンラインサービス：自治体マイページ」と明記",
+      "source_url": "https://dshopping-furusato.docomo.ne.jp/jichitai/013641",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "自治体マイページ"
+      ],
+      "checked_at": "2026-12-19",
+      "city_code": "01370",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "今金町",
+      "notes": "今金町の自治体情報（dショッピングふるさと納税百選の今金町ページ）に「ワンストップ申請 オンラインサービス：自治体マイページ」と記載され、自治体マイページとマイナポータルアプリからマイナンバーカードを利用して申請すると案内されている。同ページのお知らせ（2026.12.18）にも「今金町では『自治体マイページ』に対応しています」とあり、お知らせ（2024.04.16）では寄附で利用したポータルサイトに制限はなく全ての寄附がオンラインワンストップの対象と案内されている。",
+      "prefecture": "北海道",
+      "researcher_note": "要確認：出典は寄付サイト上の自治体情報・お知らせであり、今金町公式ホームページではない。町公式ホームページで楽天からの寄附でも自治体マイページが使えることを確認してから verified にする。 検証保留（2026-12-23）：本文取得失敗（429）。確認内容：出典本文取得失敗のため窓口明記を直接確認できず",
+      "source_url": "https://dshopping-furusato.docomo.ne.jp/jichitai/013706",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "自治体マイページ"
+      ],
+      "checked_at": "2026-12-19",
+      "city_code": "01371",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "せたな町",
+      "notes": "せたな町の自治体情報（dショッピングふるさと納税百選のせたな町ページ）に「ワンストップ申請 オンラインサービス：自治体マイページ」と記載され、自治体マイページとマイナポータルアプリからマイナンバーカードを利用して申請すると案内されている。同ページのお知らせ（2023.09.06）にも「せたな町はオンラインワンストップ申請対象自治体です」とあり、自治体マイページでの完全オンライン申請が案内されている。",
+      "prefecture": "北海道",
+      "researcher_note": "要確認：出典は寄付サイト上の自治体情報・お知らせであり、せたな町公式ホームページではない。町公式ホームページで楽天からの寄附でも自治体マイページが使えることを確認してから verified にする。 検証保留（2026-12-23）：本文取得失敗（429）。確認内容：出典本文取得失敗のため窓口明記を直接確認できず",
+      "source_url": "https://dshopping-furusato.docomo.ne.jp/jichitai/013714",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "ふるまど"
+      ],
+      "checked_at": "2026-12-19",
+      "city_code": "01393",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "黒松内町",
+      "notes": "黒松内町の自治体情報（dショッピングふるさと納税百選の黒松内町ページ）に「ワンストップ申請 オンラインサービス：ふるまど」と記載され、「ふるまど」および公的個人認証アプリ＜アイアム＞とマイナンバーカードを利用して申請すると案内されている。",
+      "prefecture": "北海道",
+      "researcher_note": "要確認：出典は寄付サイト上の自治体情報であり、黒松内町公式ホームページではない。町公式ホームページで楽天からの寄附でもふるまどが使えることを確認してから verified にする。 検証保留（2026-12-23）：本文取得失敗（429）。確認内容：出典本文取得失敗のため窓口明記を直接確認できず",
+      "source_url": "https://dshopping-furusato.docomo.ne.jp/jichitai/013935",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "自治体マイページ"
+      ],
+      "checked_at": "2026-12-20",
+      "city_code": "01395",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "ニセコ町",
+      "notes": "ニセコ町の案内（JRE MALLふるさと納税の返礼品ページに掲載）に「ニセコ町では、寄附者様専用のウェブページである『自治体マイページ』をご利用いただけます。『自治体マイページ』では『オンラインワンストップ特例申請』など以下の機能をご利用いただけます」と記載。申請期限は寄附した翌年1月10日23時59分までと案内されている。",
+      "prefecture": "北海道",
+      "researcher_note": "要確認：出典は自治体からの案内の転載（JRE MALLふるさと納税の返礼品ページ）。ニセコ町公式ホームページで楽天からの寄附でも自治体マイページが使えることを確認してから verified にする。 検証保留（2026-12-23）：楽天根拠なし。確認内容：JRE MALL返礼品ページに「オンライン ワンストップ 自治体マイページ」と明記",
+      "source_url": "https://furusato.jreast.co.jp/furusato/products/detail/F073/F073-24200",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "自治体マイページ"
+      ],
+      "checked_at": "2026-12-20",
+      "city_code": "01396",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "真狩村",
+      "notes": "真狩村公式ホームページ掲載の「真狩村ふるさと納税推進業務 仕様書」に、使用ポータルサイトとして楽天ふるさと納税が挙げられ、「オンラインワンストップについても同社（株式会社 Workthy）が提供する『自治体マイページ』を利用している」と記載。同等以上の異なるシステムの提案も可能とされている。",
+      "prefecture": "北海道",
+      "researcher_note": "要確認：出典は業務委託の仕様書で、寄附者向け案内ではない。真狩村公式ホームページの寄附者向けワンストップ案内、または楽天店舗ページで、楽天からの寄附でも自治体マイページが使えることと、委託先変更による窓口変更がないことを確認してから verified にする。 検証保留（2026-12-23）：出典が仕様書で寄附者向け案内でない。確認内容：仕様書に使用ポータルとして楽天ふるさと納税、オンラインワンストップは「自治体マイページ」を利用と記載（同等以上の異なるシステム提案も可） 楽天根拠：仕様書本文に楽天ふるさと納税の掲載あり（ただし寄附者向け案内でないためhold）",
+      "source_url": "https://www.vill.makkari.lg.jp/resources/output/contents/file/release/1845/12531/shiyosho.pdf",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "自治体マイページ"
+      ],
+      "checked_at": "2026-12-20",
+      "city_code": "01399",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "京極町",
+      "notes": "京極町公式ホームページ掲載の「京極町ふるさと納税中間管理業務公募型プロポーザル 仕様書」に、使用ポータルサイトとして楽天ふるさと納税が挙げられ、「オンラインワンストップについても同社（株式会社 Workthy）が提供する『自治体マイページ』を利用することとする」と記載。さとふる独自のオンライン申請サービス分は町が取り込むともある。",
+      "prefecture": "北海道",
+      "researcher_note": "要確認：出典は業務委託の仕様書で、寄附者向け案内ではない。京極町公式ホームページの寄附者向けワンストップ案内、または楽天店舗ページで、楽天からの寄附でも自治体マイページが使えることを確認してから verified にする。さとふる用の別エントリは出典付きで別途追加する（今回は楽天分のみ）。 検証保留（2026-12-23）：出典が仕様書で寄附者向け案内でない。確認内容：仕様書に使用ポータルとして楽天ふるさと納税、オンラインワンストップは「自治体マイページ」を利用することとすると記載 楽天根拠：仕様書本文に楽天ふるさと納税の掲載あり（ただし寄附者向け案内でないためhold）",
+      "source_url": "https://www.town-kyogoku.jp/uploaded/attachment/3086.pdf",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "自治体マイページ"
+      ],
+      "checked_at": "2026-12-20",
+      "city_code": "01402",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "岩内町",
+      "notes": "岩内町からの年末年始のお知らせ（マイナビふるさと納税の返礼品ページに掲載）に、ワンストップ特例申請書の提出期限（令和8年1月10日必着）に続けて「自治体マイページよりオンライン申請も可能ですので、ご利用いただけますと幸いです」と記載。",
+      "prefecture": "北海道",
+      "researcher_note": "要確認：出典は自治体からの案内の転載（マイナビふるさと納税）で、令和7年分寄附向けの案内。ページ本文の直接取得は失敗し検索結果の抜粋で確認したため、岩内町公式ホームページまたは楽天店舗ページで現在の案内でも窓口が自治体マイページのままか、楽天からの寄附で使えるかを確認してから verified にする。 検証保留（2026-12-23）：本文取得失敗。確認内容：出典本文取得失敗のため窓口明記を直接確認できず",
+      "source_url": "https://furusato.mynavi.jp/products/detail/20dde29c7d1d68b3d968df6fdfeb5007/",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "自治体マイページ"
+      ],
+      "checked_at": "2026-12-21",
+      "city_code": "01423",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "南幌町",
+      "notes": "南幌町公式ホームページ「ふるさと納税（個人・企業版）」（2026年12月15日更新）に「オンラインワンストップや配送状況の確認など便利な機能がたくさん！ぜひ、自治体マイページをご利用ください」「○オンライン（自治体マイページをご利用ください）」「自治体マイページをご利用いただくとワンストップ申請も変更届もオンラインでラクラク完結」と記載。",
+      "prefecture": "北海道",
+      "researcher_note": "要確認：公式ページの記載は寄付サイトを問わない一般案内。楽天からの寄附で自治体マイページに寄附情報が反映されることを楽天店舗ページ等で確認してから verified にする。 検証保留（2026-12-23）：本文取得失敗（429）。確認内容：出典本文取得失敗のため窓口明記を直接確認できず",
+      "source_url": "https://www.town.nanporo.hokkaido.jp/about/hometown-tax/",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "自治体マイページ"
+      ],
+      "checked_at": "2026-12-22",
+      "city_code": "08224",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "守谷市",
+      "notes": "守谷市の案内（マイナビふるさと納税に掲載）に「自治体マイページからオンライン申請をご利用ください」と明記され、オンライン申請URLとして https://mypg.jp が案内されている。",
+      "prefecture": "茨城県",
+      "researcher_note": "要確認：出典は自治体からの案内の転載（マイナビふるさと納税）。守谷市公式ホームページまたは楽天店舗ページで、楽天からの寄附でも自治体マイページが使えることを確認してから verified にする。 検証保留（2026-12-23）：本文取得失敗。確認内容：出典本文取得失敗のため窓口明記を直接確認できず 楽天根拠：(b)楽天店舗FAQ検索結果に「自治体マイページよりオンラインワンストップ申請もご利用いただけます」と明記（ただし出典本文未確認のためhold）",
+      "source_url": "https://furusato.mynavi.jp/products/detail/c53a28208793f94b2fe636a0fa495495/",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "ふるまど"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "40609",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "赤村",
+      "notes": "JRE MALLふるさと納税の自治体一覧ページの赤村の節（自治体からの案内文）に「福岡県赤村『総合窓口 ふるまど』」と明記され、公的個人認証サービスIAMを利用したオンラインでのワンストップ特例申請・変更申請が可能と案内されている。",
+      "prefecture": "福岡県",
+      "researcher_note": "要確認：出典URLは九州・沖縄地方の自治体一覧ページ（赤村の節に記載）。昇格時に赤村自治体ページ個別のURLがあれば差し替える。要確認：楽天からの寄附でもふるまどが使えることを確認してから verified にする。 検証保留（2026-12-23）：楽天根拠なし。確認内容：JRE自治体案内本文: 福岡県赤村『総合窓口 ふるまど』でIAMオンライン申請可能",
+      "source_url": "https://furusato.jreast.co.jp/furusato/municipality/list?region_id=8",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "自治体マイページ"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "43202",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "八代市",
+      "notes": "JRE MALLふるさと納税の八代市自治体ページのお知らせ／自治体案内文に「ワンストップ特例申請の管理は、2026年ご寄附より『自治体マイページ』に対応」と明記。",
+      "prefecture": "熊本県",
+      "researcher_note": "要確認：2026年寄附分から自治体マイページ対応とされており、それ以前の寄附の窓口と寄附時期による違い（effective_from等）の扱いを昇格時に決める。要確認：楽天からの寄附でも自治体マイページが使えることを確認してから verified にする。 検証保留（2026-12-23）：窓口変更時期の扱い未決（2026年寄附分から自治体マイページ対応、effective_from等未決）。確認内容：JRE MALL自治体案内：2026年ご寄附よりワンストップ管理は自治体マイページ対応、QRから自治体マイページへ",
+      "source_url": "https://furusato.jreast.co.jp/furusato/municipality/detail/f369",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "ふるまど"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "05213",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "北秋田市",
+      "notes": "北秋田市公式HP（2023年1月20日付）に、ふるまどの新規アカウント登録後、寄附を選択してワンストップ特例申請を行いIAMで認証する手順を明記。ふるなび転載の市の案内では自治体マイページには対応していないとも明記。",
+      "prefecture": "秋田県",
+      "researcher_note": "要確認：楽天からの寄附でもふるまどが使えることを確認してから verified にする。 出典が2023年付のため現行案内でも同じか再確認する。 検証保留（2026-12-23）：本文取得失敗（browser.open 429）。確認内容：",
+      "source_url": "https://www.city.kitaakita.akita.jp/archive/p15174",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "ふるまど"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "19209",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "北杜市",
+      "notes": "ふるなび掲載の「北杜市からのご案内」に、ふるまどを使えばワンストップ特例申請が可能でIAM併用でスマホで完結すると明記（汎用対応サービス一覧は根拠にしていない）。",
+      "prefecture": "山梨県",
+      "researcher_note": "要確認：楽天からの寄附でもふるまどが使えることを確認してから verified にする。 検証保留（2026-12-23）：本文取得失敗（browser.open 429）。確認内容：",
+      "source_url": "https://furunavi.jp/product_detail.aspx?pid=1502275",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "ふるまど"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "06206",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "寒河江市",
+      "notes": "寒河江市公式HP（更新日2026年9月30日）に「オンラインでの申請の場合 ふるまどにて申請ください」と明記。",
+      "prefecture": "山形県",
+      "researcher_note": "要確認：楽天からの寄附でもふるまどが使えることを確認してから verified にする。 検証保留（2026-12-23）：本文取得失敗（browser.open 429）。確認内容：",
+      "source_url": "https://www.city.sagae.yamagata.jp/shisei/nouzei/onestop.html",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "自治体マイページ"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "41210",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "神埼市",
+      "notes": "ふるなび掲載の「神埼市からのご案内」に「自治体マイページからオンラインで即座に申請を完結させることが可能です」と明記（汎用対応サービス一覧は根拠にしていない）。",
+      "prefecture": "佐賀県",
+      "researcher_note": "要確認：楽天からの寄附でも自治体マイページが使えることを確認してから verified にする。 検証保留（2026-12-23）：楽天根拠なし（楽天店舗・公式楽天掲載を確認できず）。確認内容：ふるなび神埼市からのご案内：自治体マイページからオンライン申請完結可能（汎用一覧は不使用）",
+      "source_url": "https://furunavi.jp/product_detail.aspx?pid=1401740",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "自治体マイページ"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "05211",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "潟上市",
+      "notes": "潟上市公式HPに、寄附者が利用できるWebページ「自治体マイページ」を用意しておりオンラインワンストップ申請が可能と明記。",
+      "prefecture": "秋田県",
+      "researcher_note": "要確認：楽天からの寄附でも自治体マイページが使えることを確認してから verified にする。 ページ更新情報が古いため現行案内として維持されているか確認する。要確認：出典ページ本文を直接確認できず検索結果抜粋に基づくため、verified化前に本文を再確認する。 検証保留（2026-12-23）：楽天根拠の本文未確認（公式ポータル掲載ページ取得が429で検索抜粋のみ）。確認内容：公式HP本文：寄附者向けWebページ「自治体マイページ」でオンラインワンストップ申請可能と明記",
+      "source_url": "https://www.city.katagami.lg.jp/gyosei/machizukuri/furusato/2615.html",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "自治体マイページ"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "22215",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "御殿場市",
+      "notes": "御殿場市公式HPに「ワンストップ特例のオンライン申請『自治体マイページ』を導入しています」と明記。",
+      "prefecture": "静岡県",
+      "researcher_note": "要確認：楽天からの寄附でも自治体マイページが使えることを確認してから verified にする。 要確認：出典ページ本文を直接確認できず検索結果抜粋に基づくため、verified化前に本文を再確認する。 検証保留（2026-12-23）：本文取得失敗（browser.open 429）。確認内容：",
+      "source_url": "https://www.city.gotemba.lg.jp/gyousei/g-12/g-12-1/2247.html",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "ふるまど"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "45205",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "小林市",
+      "notes": "JRE MALLふるさと納税の小林市自治体ページの案内文に「マイナンバーカードをお持ちの方は、書類の到着を待たずに『ふるまど』からオンライン申請ができます」と明記。",
+      "prefecture": "宮崎県",
+      "researcher_note": "要確認：楽天からの寄附でもふるまどが使えることを確認してから verified にする。 要確認：出典ページ本文を直接確認できず検索結果抜粋に基づくため、verified化前に本文を再確認する。 検証保留（2026-12-23）：楽天根拠なし（楽天店舗・公式寄附者向けポータル掲載を確認できず、公式検索結果はプロポーザル要領のみ）。確認内容：JRE MALL自治体ページ本文：マイナンバーカード所持者は「ふるまど」からオンライン申請できると明記",
+      "source_url": "https://furusato.jreast.co.jp/furusato/municipality/detail/f698",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "ふるまど"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "13113",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "渋谷区",
+      "notes": "渋谷区公式HPに申請アプリIAMの運用開始（2023年10月25日寄附分より）を案内し、ふるまどではワンストップ特例制度の申請をまとめて行うことができると明記。",
+      "prefecture": "東京都",
+      "researcher_note": "要確認：楽天からの寄附でもふるまどが使えることを確認してから verified にする。 要確認：出典ページ本文を直接確認できず検索結果抜粋に基づくため、verified化前に本文を再確認する。 検証保留（2026-12-23）：本文取得失敗（browser.open 429）。確認内容：",
+      "source_url": "https://www.city.shibuya.tokyo.jp/kurashi/kifu/kifu/furusatonozei.html",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "ふるまど"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "03215",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "奥州市",
+      "notes": "奥州市公式HPに申請アプリIAMの運用を2023年3月よりスタートしたと案内し、申請方法はふるまどより確認するよう明記。",
+      "prefecture": "岩手県",
+      "researcher_note": "要確認：楽天からの寄附でもふるまどが使えることを確認してから verified にする。 要確認：出典ページ本文を直接確認できず検索結果抜粋に基づくため、verified化前に本文を再確認する。 検証保留（2026-12-23）：楽天根拠なし（公式受付ページ本文に楽天ポータル掲載なし、楽天ペイのみ）。確認内容：公式HP本文：申請方法は「ふるまど」より確認、IAM運用開始と明記。公式受付ページでも「ふるまど」利用可能と明記",
+      "source_url": "https://www.city.oshu.iwate.jp/hurusato_tax/faq_hurusato/332.html",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "自治体マイページ"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "12238",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "いすみ市",
+      "notes": "いすみ市公式HPに、自治体マイページではオンラインワンストップ申請も可能と明記。さとふるアプリ・Yahoo!アプリ経由分は別窓口として併記。",
+      "prefecture": "千葉県",
+      "researcher_note": "要確認：楽天からの寄附でも自治体マイページが使えることを確認してから verified にする。 要確認：出典ページ本文を直接確認できず検索結果抜粋に基づくため、verified化前に本文を再確認する。 検証保留（2026-12-23）：楽天根拠なし・複数窓口で楽天分の選択不明。確認内容：公式HP本文：自治体マイページ・さとふるアプリ・Yahoo!アプリでオンラインワンストップ申請と併記、自治体マイページで申請可能と明記",
+      "source_url": "https://www.city.isumi.lg.jp/furusato/6754.html",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "ふるまど"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "37205",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "観音寺市",
+      "notes": "観音寺市公式HP（更新日2026年10月13日）に、オンライン申請はふるさと納税総合窓口「ふるまど」サイトと申請アプリIAMを使用すると申請が完了すると明記。",
+      "prefecture": "香川県",
+      "researcher_note": "要確認：楽天からの寄附でもふるまどが使えることを確認してから verified にする。 要確認：出典ページ本文を直接確認できず検索結果抜粋に基づくため、verified化前に本文を再確認する。 検証保留（2026-12-23）：楽天根拠なし。確認内容：公式HP本文（2026-10-13更新）：オンライン申請は「ふるまど」サイトとIAMを使用すると完了と明記",
+      "source_url": "https://www.city.kanonji.kagawa.jp/site/furusato/41387.html",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "ふるまど"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "23209",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "碧南市",
+      "notes": "dショッピングふるさと納税の碧南市自治体情報に「ワンストップ申請オンラインサービス｜ふるまど」と明記し、ふるまどおよびIAMとマイナンバーカードを利用して申請すると記載。",
+      "prefecture": "愛知県",
+      "researcher_note": "要確認：楽天からの寄附でもふるまどが使えることを確認してから verified にする。 検索結果の最終クロールが約100日前のため最新案内で再確認する。要確認：出典ページ本文を直接確認できず検索結果抜粋に基づくため、verified化前に本文を再確認する。 検証保留（2026-12-23）：楽天根拠なし。確認内容：dショッピング自治体情報本文：「ワンストップ申請オンラインサービス｜ふるまど」、ふるまど・IAMとマイナンバーカードで申請と明記",
+      "source_url": "https://dshopping-furusato.docomo.ne.jp/jichitai/232092",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "ふるまど"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "28224",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "南あわじ市",
+      "notes": "ふるさとチョイス掲載の「南あわじ市からのご案内」（2023年11月10日付）に、ふるまど・IAMによるワンストップ特例（オンライン）の利用方法を明記。",
+      "prefecture": "兵庫県",
+      "researcher_note": "要確認：楽天からの寄附でもふるまどが使えることを確認してから verified にする。 案内が2023年付のため最新案内で再確認する。要確認：出典ページ本文を直接確認できず検索結果抜粋に基づくため、verified化前に本文を再確認する。 検証保留（2026-12-23）：楽天根拠なし（ふるまど案内は2023年付チョイス掲載）。確認内容：ふるさとチョイス「南あわじ市からのご案内」本文（2023-11-10）：ふるまど・IAMによるワンストップ特例（オンライン）利用方法を明記",
+      "source_url": "https://www.furusato-tax.jp/city/product/28224",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "自治体マイページ"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "08203",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "土浦市",
+      "notes": "土浦市公式HPに、マイナンバーカード所持者はオンラインワンストップ申請サービス（自治体マイページ）を利用できると明記。",
+      "prefecture": "茨城県",
+      "researcher_note": "要確認：楽天からの寄附でも自治体マイページが使えることを確認してから verified にする。 要確認：出典ページ本文を直接確認できず検索結果抜粋に基づくため、verified化前に本文を再確認する。 検証保留（2026-12-23）：楽天根拠なし。確認内容：公式HP本文：マイナンバーカード所持者はオンラインワンストップ申請サービス（自治体マイページ）を利用できると明記",
+      "source_url": "https://www.city.tsuchiura.lg.jp/page/page000041.html",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "自治体マイページ"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "02201",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "青森市",
+      "notes": "ふるさとチョイス掲載の「青森市からのご案内」（2026年11月27日）に、自治体マイページからのオンラインワンストップを利用するよう明記。",
+      "prefecture": "青森県",
+      "researcher_note": "要確認：楽天からの寄附でも自治体マイページが使えることを確認してから verified にする。 要確認：出典ページ本文を直接確認できず検索結果抜粋に基づくため、verified化前に本文を再確認する。 検証保留（2026-12-23）：楽天根拠なし（ふるなび汎用3並びは根拠にしない）。確認内容：ふるさとチョイス「青森市からのご案内」本文（2026-11-27）：自治体マイページからのオンラインワンストップ利用を明記",
+      "source_url": "https://www.furusato-tax.jp/city/product/02201",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "ふるさとPASS"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "33203",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "津山市",
+      "notes": "JRE MALLふるさと納税の津山市お知らせ（2024年8月26日）に、ふるさとPASSでのアカウント登録・寄付情報登録・オンライン申請手順を明記。",
+      "prefecture": "岡山県",
+      "researcher_note": "要確認：楽天からの寄附でもふるさとPASSが使えることを確認してから verified にする。 案内が2024年付のため現行案内で再確認する。要確認：出典ページ本文を直接確認できず検索結果抜粋に基づくため、verified化前に本文を再確認する。 検証保留（2026-12-23）：楽天根拠なし（案内は2024年付）。確認内容：JRE MALLお知らせ本文（2024-08-26）：ふるさとPASSでのアカウント登録・寄付情報登録・オンライン申請手順を明記",
+      "source_url": "https://furusato.jreast.co.jp/furusato/news/detail/970",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "自治体マイページ"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "08217",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "取手市",
+      "notes": "ファミマふるさと納税掲載の自治体案内文に、申込みは申請書もしくは自治体マイページにて手続きできると明記（令和8年分）。",
+      "prefecture": "茨城県",
+      "researcher_note": "要確認：楽天からの寄附でも自治体マイページが使えることを確認してから verified にする。 取手市公式HPの寄附金税額控除ページには「メール、インターネットでの申請はできません」との記載もあり、表現の食い違いを確認する。要確認：出典ページ本文を直接確認できず検索結果抜粋に基づくため、verified化前に本文を再確認する。 検証保留（2026-12-23）：楽天根拠なし・公式HPとの表現食い違い未解消。確認内容：ファミマふるさと納税自治体案内本文：申込みは申請書もしくは自治体マイページにて手続きできると明記",
+      "source_url": "https://furusato.family.co.jp/gifts/detail/?gid=4e38f2ba3c325f88a968bba6286b2657f6af4296d41f6f40b4b89876c0dd8efb",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "自治体マイページ"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "40212",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "大川市",
+      "notes": "大川市公式HPに「オンライン申請は、自治体マイページ(外部サイト)より可能です」と明記。",
+      "prefecture": "福岡県",
+      "researcher_note": "要確認：楽天からの寄附でも自治体マイページが使えることを確認してから verified にする。 当該ページはAmazonふるさと納税利用者向け注意喚起の中で明記されたもので、楽天分専用の案内文は未確認。要確認：出典ページ本文を直接確認できず検索結果抜粋に基づくため、verified化前に本文を再確認する。 検証保留（2026-12-23）：楽天根拠なし（出典はAmazon利用者向け注意喚起で、楽天店舗ページにも窓口明記なし）。確認内容：公式HPに「オンライン申請は、自治体マイページより可能です」と明記",
+      "source_url": "https://www.city.okawa.lg.jp/s007/010/050/20250616112935.html",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "自治体マイページ"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "22205",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "熱海市",
+      "notes": "熱海市公式HPに、株式会社Workthyが提供する自治体マイページを利用しておりマイナンバーカードでオンラインでワンストップ特例申請ができると明記。楽天ふるさと納税も寄附受付サイトとして掲載。",
+      "prefecture": "静岡県",
+      "researcher_note": "要確認：楽天からの寄附でも自治体マイページが使えることを確認してから verified にする。 検証保留（2026-12-23）：本文取得失敗（browser.open 429）。確認内容：",
+      "source_url": "https://www.city.atami.lg.jp/kurashi/zeikin/1000740/1014794.html",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "自治体マイページ"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "08521",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "八千代町",
+      "notes": "八千代町公式HP「自治体マイページのご案内」に、完全オンラインでのワンストップ特例申請も可能と明記。",
+      "prefecture": "茨城県",
+      "researcher_note": "要確認：楽天からの寄附でも自治体マイページが使えることを確認してから verified にする。 検証保留（2026-12-23）：本文取得失敗（browser.open 429）。確認内容：",
+      "source_url": "https://www.town.ibaraki-yachiyo.lg.jp/sp/page/page007689.html",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "ふるまど"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "24215",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "志摩市",
+      "notes": "ふるさとチョイス掲載の「志摩市からのご案内」（2024年2月1日）に、ワンストップ特例申請のオンライン受付を導入しており【ふるまど】と明記。",
+      "prefecture": "三重県",
+      "researcher_note": "要確認：楽天からの寄附でもふるまどが使えることを確認してから verified にする。 案内日が2024年2月1日と古く、志摩市公式HPの現行ページはふるまどを受付確認・申請書ダウンロード窓口としてのみ明記しオンライン申請自体は明記していないため、現行性を再確認する。要確認：出典ページ本文を直接確認できず検索結果抜粋に基づくため、verified化前に本文を再確認する。 検証保留（2026-12-23）：現行性・楽天根拠未確認（出典案内は2024年2月、公式現行ページはふるまどを受付確認・申請書DL窓口としてのみ案内）。確認内容：ふるさとチョイス「志摩市からのご案内」(2024/02/01)にオンライン受付導入・【ふるまど】と明記",
+      "source_url": "https://www.furusato-tax.jp/city/product/24215?product-detail_watched",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "自治体マイページ"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "04211",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "岩沼市",
+      "notes": "岩沼市公式HP（更新日2026年11月13日）に、マイナンバーカード所持者は自治体マイページにてオンライン申請が可能で、令和8年4月より自治体マイページの利用を開始しふるまどでの申請受付は終了したと明記。",
+      "prefecture": "宮城県",
+      "researcher_note": "要確認：楽天からの寄附でも自治体マイページが使えることを確認してから verified にする。 2026年4月にふるまどから自治体マイページへ移行したため、寄附時期による窓口の違いの扱いを昇格時に決める。要確認：出典ページ本文を直接確認できず検索結果抜粋に基づくため、verified化前に本文を再確認する。 検証保留（2026-12-23）：窓口変更時期の扱い未決（令和8年4月よりふるまど終了・自治体マイページ開始）。確認内容：公式HPに自治体マイページでオンライン申請可能、令和8年4月より利用開始しふるまど受付終了と明記",
+      "source_url": "https://www.city.iwanuma.miyagi.jp/shisei/gienkin/furusato-nozei/onestoptokureisinsei.html",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "自治体マイページ"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "30381",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "美浜町",
+      "notes": "楽天店舗FAQに、マイナンバーカード所持者は自治体マイページでオンライン申請が可能と明記。",
+      "prefecture": "和歌山県",
+      "researcher_note": "要確認：楽天からの寄附でも自治体マイページが使えることを確認してから verified にする。 旧案内では2025年12月末までの申込はふるまど（IAM）、2026年1月以降の申込は2026年2月中旬頃から自治体マイページ開始予定とされていたため、寄附時期による窓口の違いの扱いを昇格時に決める。 検証保留（2026-12-23）：窓口変更時期の扱い未決（2025年12月末までふるまど、2026年1月以降は自治体マイページ開始予定とされていた）＋出典本文取得失敗（429）。確認内容：出典本文取得失敗（429）のため窓口明記を直接確認できず",
+      "source_url": "https://www.rakuten.ne.jp/gold/f303810-mihama/faq/",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "ふるまど"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "44214",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "国東市",
+      "notes": "国東市公式HP（更新日2025年11月19日）に、オンライン申請方法として外部リンク「ふるさと納税総合窓口『ふるまど』」を明記。",
+      "prefecture": "大分県",
+      "researcher_note": "要確認：楽天からの寄附でもふるまどが使えることを確認してから verified にする。 検証保留（2026-12-23）：本文取得失敗（429）。確認内容：出典本文取得失敗（429）のため窓口明記を直接確認できず",
+      "source_url": "https://www.city.kunisaki.oita.jp/soshiki/shinko/onestop-dl.html",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "ふるまど"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "41205",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "伊万里市",
+      "notes": "ファミマふるさと納税掲載の自治体案内に、マイナンバーカード所持者は書類到着を待たずふるまどからオンライン申請ができると明記。",
+      "prefecture": "佐賀県",
+      "researcher_note": "要確認：楽天からの寄附でもふるまどが使えることを確認してから verified にする。 検証保留（2026-12-23）：楽天根拠なし（楽天店舗・公式ページで窓口明記／楽天掲載を確認できず）。確認内容：ファミマふるさと納税掲載の自治体案内：マイナンバーカード所持者は書類到着を待たず「ふるまど」からオンライン申請ができると明記",
+      "source_url": "https://furusato.family.co.jp/gifts/detail/?gid=a016d0b7330c0b43c2b1644f0dfd8d1e5b8fd2757ccf567b8fd21efe4cb8d52a",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "自治体マイページ"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "46204",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "枕崎市",
+      "notes": "ファミマふるさと納税掲載の自治体案内に、マイナンバーカード所持者は自治体マイページからの電子申請が可能と明記。",
+      "prefecture": "鹿児島県",
+      "researcher_note": "要確認：楽天からの寄附でも自治体マイページが使えることを確認してから verified にする。 検証保留（2026-12-23）：楽天根拠なし（楽天店舗・公式ページで窓口明記／楽天掲載を確認できず）。確認内容：ファミマふるさと納税掲載の自治体案内：マイナンバーカード所持者は【自治体マイページ】からの電子申請が可能と明記",
+      "source_url": "https://furusato.family.co.jp/gifts/detail/?gid=b1a08b7e934bd1bf8e47876346523112eda46282a762502bfa22e9ae39923a25",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "ふるまど"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "42323",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "波佐見町",
+      "notes": "ふるなび掲載の「波佐見町からのご案内」に「『ふるまど』にてオンラインワンストップ申請を受け付けております」と明記。",
+      "prefecture": "長崎県",
+      "researcher_note": "要確認：楽天からの寄附でもふるまどが使えることを確認してから verified にする。 要確認：出典ページ本文を直接確認できず検索結果抜粋に基づくため、verified化前に本文を再確認する。 検証保留（2026-12-23）：楽天根拠なし（楽天店舗・公式ページで窓口明記／楽天掲載を確認できず）。確認内容：ふるなび掲載「波佐見町からのご案内」：「ふるまど」にてオンラインワンストップ申請を受け付けていると明記（汎用対応サービス一覧は不使用）",
+      "source_url": "https://furunavi.jp/product_detail.aspx?pid=273047",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "自治体マイページ"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "18208",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "あわら市",
+      "notes": "あわら市公式HP（最終更新日2026年12月7日）に、オンラインでのワンストップ特例申請のリンクとして自治体マイページを明記。公式ポータル一覧に楽天ふるさと納税の記載あり。",
+      "prefecture": "福井県",
+      "researcher_note": "要確認：楽天からの寄附でも自治体マイページが使えることを確認してから verified にする。 検証保留（2026-12-23）：本文取得失敗。確認内容：browser.openが429で失敗し出典本文を直接確認できず",
+      "source_url": "https://www.city.awara.lg.jp/mokuteki/industry/cityinfo0103/p011218.html",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "自治体マイページ"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "25210",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "野洲市",
+      "notes": "野洲市公式HPに、ワンストップ特例申請は自治体マイページを利用しオンラインで行えるサービスと明記。公式寄付サイト一覧に楽天ふるさと納税の記載あり。",
+      "prefecture": "滋賀県",
+      "researcher_note": "要確認：楽天からの寄附でも自治体マイページが使えることを確認してから verified にする。 要確認：出典ページ本文を直接確認できず検索結果抜粋に基づくため、verified化前に本文を再確認する。 検証保留（2026-12-23）：本文取得失敗。確認内容：browser.openが429で失敗し出典本文を直接確認できず",
+      "source_url": "https://www.city.yasu.lg.jp/gyoseijoho/furusatonozei/5015.html",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "自治体マイページ"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "14217",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "南足柄市",
+      "notes": "南足柄市公式HPに、ワンストップ特例申請手続きはオンラインで可能で、オンライン申請をするためには自治体マイページの登録が必要と明記。",
+      "prefecture": "神奈川県",
+      "researcher_note": "要確認：楽天からの寄附でも自治体マイページが使えることを確認してから verified にする。 公式HPの寄附申込サイト一覧に楽天の記載が見当たらないため、楽天寄付可否を別途確認する。 検証保留（2026-12-23）：本文取得失敗。確認内容：browser.openが429で失敗し出典本文を直接確認できず",
+      "source_url": "https://www.city.minamiashigara.kanagawa.jp/kurashi/zeikin/furusato/p05525.html",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "自治体マイページ"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "43433",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "南阿蘇村",
+      "notes": "南阿蘇村公式HP「年末年始のふるさと納税に関するお知らせ」に、楽天ふるさと納税等からの申込みの場合は自治体マイページが利用できると明記。さとふる分は別窓口。",
+      "prefecture": "熊本県",
+      "researcher_note": "要確認：楽天からの寄附でも自治体マイページが使えることを確認してから verified にする。 検証保留（2026-12-23）：本文取得失敗。確認内容：browser.openで本文取得失敗し出典本文を直接確認できず",
+      "source_url": "https://www.vill.minamiaso.lg.jp/kiji0034147/index.html",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "ふるまど"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "23231",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "田原市",
+      "notes": "ふるなび自治体紹介ページ内「愛知県田原市からの最新情報」に、マイナンバーカード所持者はふるまどにてオンラインワンストップを申請できると明記。",
+      "prefecture": "愛知県",
+      "researcher_note": "要確認：楽天からの寄附でもふるまどが使えることを確認してから verified にする。 掲載日表示は2025年12月10日だが本文は令和8年分の案内。 検証保留（2026-12-23）：楽天根拠なし。確認内容：ふるなび転載の市案内にマイナンバーカード所持者はふるまどにてオンラインワンストップ申請可と明記",
+      "source_url": "https://furunavi.jp/municipal_single.aspx?municipalid=1016",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "ふるまど"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "46217",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "曽於市",
+      "notes": "dショッピングふるさと納税百選の曽於市自治体情報に「ワンストップ申請オンラインサービス｜ふるまど」と明記し、ふるまどおよびIAMとマイナンバーカードを利用して申請すると記載。",
+      "prefecture": "鹿児島県",
+      "researcher_note": "要確認：楽天からの寄附でもふるまどが使えることを確認してから verified にする。 要確認：出典ページ本文を直接確認できず検索結果抜粋に基づくため、verified化前に本文を再確認する。 検証保留（2026-12-23）：楽天根拠なし。確認内容：dショッピング自治体情報・お知らせにワンストップ申請オンラインサービス｜ふるまど、ふるさと納税総合窓口ふるまどと明記",
+      "source_url": "https://dshopping-furusato.docomo.ne.jp/jichitai/462179",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "ふるまど"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "44201",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "大分市",
+      "notes": "大分市公式HPに「ふるさと納税総合窓口『ふるまど』では個人認証アプリ『IAM』を利用したワンストップ特例申請のオンライン申請ができます」と明記（本文確認済み）。寄付可能サイトに楽天が含まれ、各サイトの注文番号でふるまど利用可と案内。",
+      "prefecture": "大分県",
+      "researcher_note": "楽天分として候補化。 検証保留（2026-12-23）：本文取得失敗。確認内容：browser.openで本文取得失敗し出典本文を直接確認できず",
+      "source_url": "https://www.city.oita.oita.jp/o154/shisejoho/kekakuzaise/20181106.html",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "ふるまど"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "22222",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "伊豆市",
+      "notes": "JALふるさと納税の伊豆市ページに「オンラインワンストップ申請（ふるまど）」「ふるさと納税総合窓口『ふるまど』からも申請できます」と明記（本文確認済み）。",
+      "prefecture": "静岡県",
+      "researcher_note": "要確認：楽天からの寄附でも使えることを確認してから verified にする。 検証保留（2026-12-23）：楽天根拠なし。確認内容：JALふるさと納税の伊豆市案内に「オンラインワンストップ申請（ふるまど）」「ふるさと納税総合窓口『ふるまど』からも申請できます」と明記。伊豆市公式HPでもふるまど明記を確認",
+      "source_url": "https://furusato.jal.co.jp/municipality/222224",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "自治体マイページ"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "16204",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "魚津市",
+      "notes": "dショッピング自治体ページに「ワンストップ申請オンラインサービス：自治体マイページ」と明記し、mypg.jpからの申請方法を案内（本文確認済み）。",
+      "prefecture": "富山県",
+      "researcher_note": "要確認：楽天からの寄附でも使えることを確認してから verified にする。 検証保留（2026-12-23）：本文取得失敗（browser.open 429）。確認内容：",
+      "source_url": "https://dshopping-furusato.docomo.ne.jp/jichitai/162043",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "自治体マイページ"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "01578",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "白老町",
+      "notes": "白老町公式HPに「『自治体マイページ』による完全電子化でのオンラインでのワンストップ特例申請がご利用可能」「ポータルサイトの制限はなく、すべての寄付が対象」と明記（本文確認済み）。",
+      "prefecture": "北海道",
+      "researcher_note": "ページ更新日は2022年9月6日のため、現行案内での継続確認が望ましい。 検証保留（2026-12-23）：本文取得失敗（browser.open 429）。確認内容：",
+      "source_url": "https://www.town.shiraoi.hokkaido.jp/docs/page2022082200015.html",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "自治体マイページ"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "08309",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "大洗町",
+      "notes": "大洗町からのお知らせにオンラインでワンストップ申請等ができるとあり、自治体マイページバナーとリンク先 https://mypg.jp/ が明記。",
+      "prefecture": "茨城県",
+      "researcher_note": "要確認：楽天可否と、窓口名のテキスト明記を本文で再確認してから verified にする。検索抜粋に基づく。 検証保留（2026-12-23）：楽天根拠なし（窓口はバナー画像・mypg.jpリンクのみ）。確認内容：ふるなび転載の大洗町お知らせにオンラインでワンストップ申請等ができるとあり、自治体マイページバナー画像とリンク先 https://mypg.jp/ を明記（汎用対応サービス一覧は根拠にせず）",
+      "source_url": "https://furunavi.jp/product_detail.aspx?pid=270723",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "ふるまど"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "12219",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "市原市",
+      "notes": "市原市からのご案内にIAM導入と「ふるまどのご案内 ふるまどではワンストップ特例申請の受付確認等ができます」と明記。",
+      "prefecture": "千葉県",
+      "researcher_note": "要確認：ふるまどでの申請自体の明記表現と楽天可否を本文で再確認してから verified にする。検索抜粋に基づく。 検証保留（2026-12-23）：本文取得失敗（browser.open 429）。確認内容：",
+      "source_url": "https://furunavi.jp/municipal_single.aspx?municipalid=591",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "ふるまど",
+        "自治体マイページ"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "44204",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "日田市",
+      "notes": "日田市からのお知らせに「オンライン申請をされる場合は『ふるまど』／『自治体マイページ』をご利用」と明記。",
+      "prefecture": "大分県",
+      "researcher_note": "要確認：楽天分でどちらを使うかを確認してから verified にする。検索抜粋に基づくため本文再確認。 検証保留（2026-12-23）：複数窓口で選択不明・楽天根拠なし。確認内容：ふるなび転載の日田市お知らせに「オンライン申請をされる場合は『ふるまど』／『自治体マイページ』をご利用」と両窓口を明記するが、楽天分でどちらかは不明（汎用対応サービス一覧は根拠にせず）",
+      "source_url": "https://furunavi.jp/product_detail.aspx?pid=1619009",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "ふるまど"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "13104",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "新宿区",
+      "notes": "新宿区からのご案内に「ワンストップ特例申請のオンラインサービス『ふるまど』ご利用開始のお知らせ 2024年4月1日からご利用が可能」と明記。",
+      "prefecture": "東京都",
+      "researcher_note": "要確認：楽天可否を確認してから verified にする。検索抜粋に基づくため本文再確認。 検証保留（2026-12-23）：楽天根拠なし。確認内容：JRE MALL転載の新宿区案内に「ワンストップ特例申請のオンラインサービス『ふるまど』ご利用開始のお知らせ 2024年4月1日からご利用が可能」と明記",
+      "source_url": "https://furusato.jreast.co.jp/furusato/municipality/detail/f381",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "ふるまど"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "18423",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "越前町",
+      "notes": "越前町からのご案内に「【ふるまど】オンラインワンストップ特例申請が可能です」と明記。",
+      "prefecture": "福井県",
+      "researcher_note": "要確認：楽天可否を確認してから verified にする。検索抜粋に基づくため本文再確認。 検証保留（2026-12-23）：楽天根拠なし。確認内容：ふるなび転載の越前町案内に「【ふるまど】オンラインワンストップ特例申請が可能です」と明記（汎用対応サービス一覧は根拠にせず）",
+      "source_url": "https://furunavi.jp/product_detail.aspx?pid=738168",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "ふるまど"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "01663",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "浜中町",
+      "notes": "浜中町からのご案内に「ふるさと納税総合窓口『ふるまど』」とオンラインサービスを明記。",
+      "prefecture": "北海道",
+      "researcher_note": "要確認：楽天可否を確認してから verified にする。検索抜粋に基づくため本文再確認。 検証保留（2026-12-23）：楽天根拠なし。確認内容：ふるなび転載の浜中町案内に「ワンストップ特例申請・便利なオンラインサービスはこちら」「ふるさと納税総合窓口『ふるまど』」と明記（汎用対応サービス一覧は根拠にせず）",
+      "source_url": "https://furunavi.jp/product_detail.aspx?pid=1102713",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "ふるまど"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "15206",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "新発田市",
+      "notes": "新発田市公式HPに、ふるさと納税総合窓口「ふるまど」でオンラインワンストップ申請が可能と明記。",
+      "prefecture": "新潟県",
+      "researcher_note": "要確認：楽天可否を確認してから verified にする。検索抜粋に基づくため本文再確認。 検証保留（2026-12-23）：楽天根拠なし。確認内容：新発田市公式HPに「ふるさと納税総合窓口『ふるまど』」でオンラインワンストップ申請等が利用できると明記",
+      "source_url": "https://www.city.shibata.lg.jp/machidukuri/furusato/1002039.html",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "ふるまど"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "28585",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "香美町",
+      "notes": "香美町公式HPに「ふるまど」からオンラインでのワンストップ特例申請手続きが行えると明記。",
+      "prefecture": "兵庫県",
+      "researcher_note": "要確認：楽天可否を確認してから verified にする。検索抜粋に基づくため本文再確認。 検証保留（2026-12-23）：一部サイトではふるまど不使用の注記あり・楽天でのオンライン申請明記なし。確認内容：香美町公式HPに「『ふるまど』からオンライン申請の手続きが行えます」と明記するが「一部のサイトでは『ふるまど』を使用せずにオンライン申請が行えます」の注記あり 楽天根拠：楽天店舗ページでは「『ふるまど』からも書類のダウンロードが可能です」のみで、楽天分オンライン申請の明記は確認できず",
+      "source_url": "https://www.town.mikata-kami.lg.jp/kurashi-tetsuzuki/zeikin/4496.html",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "自治体マイページ"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "11233",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "北本市",
+      "notes": "寄付サイト転載の北本市案内に「自治体マイページ」から完全オンラインでのワンストップ特例申請が可能と明記。",
+      "prefecture": "埼玉県",
+      "researcher_note": "要確認：楽天可否を確認してから verified にする。検索抜粋に基づくため本文再確認。市公式HPでは窓口名未確認。 検証保留（2026-12-23）：楽天根拠なし。確認内容：JALふるさと納税転載の北本市案内に「『自治体マイページ』から完全オンラインでのワンストップ特例申請も可能です」と明記",
+      "source_url": "https://furusato.jal.co.jp/municipality/112330",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "自治体マイページ"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "41401",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "有田町",
+      "notes": "有田町公式HPに自治体マイページが利用できオンライン申請可能と明記。",
+      "prefecture": "佐賀県",
+      "researcher_note": "要確認：楽天可否を確認してから verified にする。検索抜粋に基づくため本文再確認。 検証保留（2026-12-23）：本文取得失敗（browser.open 429）。確認内容：source_url本文をbrowser.openしたが429 upstream_unavailableで取得できず、窓口明記を直接確認できなかった 楽天根拠：なし（本文未確認のため楽天ルートも未確認）",
+      "source_url": "https://www.town.arita.lg.jp/kiji003645/index.html",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "ふるまど"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "30205",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "御坊市",
+      "notes": "dショッピング自治体ページにワンストップ申請オンラインサービス「ふるまど」と明記（本文確認済み）。",
+      "prefecture": "和歌山県",
+      "researcher_note": "要確認：楽天可否を確認してから verified にする。市公式HPでは窓口名未確認。 検証保留（2026-12-23）：本文取得失敗（browser.open 429）。確認内容：source_url本文をbrowser.openしたが429 upstream_unavailableで取得できず、窓口明記を直接確認できなかった 楽天根拠：なし（本文未確認のため楽天ルートも未確認）",
+      "source_url": "https://dshopping-furusato.docomo.ne.jp/jichitai/302058",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "自治体マイページ"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "39201",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "高知市",
+      "notes": "高知市公式HPに自治体マイページオンラインワンストップ申請対象自治体と明記。",
+      "prefecture": "高知県",
+      "researcher_note": "要確認：楽天可否を確認してから verified にする。検索抜粋に基づくため本文再確認。 検証保留（2026-12-23）：本文取得失敗（browser.open 429）。確認内容：source_url本文をbrowser.openしたが429 upstream_unavailableで取得できず、窓口明記を直接確認できなかった 楽天根拠：なし（本文未確認のため楽天ルートも未確認）",
+      "source_url": "https://www.city.kochi.kochi.jp/soshiki/204/kakuteisinkokuwansutopu.html",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "自治体マイページ"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "17206",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "加賀市",
+      "notes": "加賀市公式HPに自治体マイページよりオンライン申請と明記。",
+      "prefecture": "石川県",
+      "researcher_note": "要確認：楽天可否を確認してから verified にする。検索抜粋に基づくため本文再確認。 検証保留（2026-12-23）：本文取得失敗（browser.open 429）。確認内容：source_url本文をbrowser.openしたが429 upstream_unavailableで取得できず、窓口明記を直接確認できなかった 楽天根拠：なし（本文未確認のため楽天ルートも未確認）",
+      "source_url": "https://www.city.kaga.ishikawa.jp/kurashi/furusato/3324.html",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "ふるまど"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "13107",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "墨田区",
+      "notes": "墨田区公式HPにふるさと納税総合窓口「ふるまど」とIAMでオンライン申請できると明記。",
+      "prefecture": "東京都",
+      "researcher_note": "要確認：楽天可否を確認してから verified にする。検索抜粋に基づくため本文再確認。 検証保留（2026-12-23）：本文取得失敗（browser.open 429）。確認内容：source_url本文をbrowser.openしたが429 upstream_unavailableで取得できず、窓口明記を直接確認できなかった 楽天根拠：なし（本文未確認のため楽天ルートも未確認）",
+      "source_url": "https://www.city.sumida.lg.jp/bunka_kanko/katusika_hokusai/kihu/furusato_shinsei2021.html",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "ふるまど"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "22214",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "藤枝市",
+      "notes": "楽天市場内の自治体案内に、ふるさと納税総合窓口「ふるまど」でのオンラインワンストップ申請手順が明記。",
+      "prefecture": "静岡県",
+      "researcher_note": "楽天分として確認済み。検索抜粋に基づくため本文再確認。 検証保留（2026-12-23）：本文取得失敗（browser.open 429）。確認内容：source_url本文をbrowser.openしたが429 upstream_unavailableで取得できず、窓口明記を直接確認できなかった 楽天根拠：なし（本文未確認のため楽天ルートも未確認）",
+      "source_url": "https://item.rakuten.co.jp/f222143-fujieda/c/0000000159",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "自治体マイページ"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "10426",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "草津町",
+      "notes": "転載された「草津町からのご案内」に「草津町では自治体マイページを利用したオンライン申請がご利用可能です」と明記（ふるなび汎用一覧は不使用）。",
+      "prefecture": "群馬県",
+      "researcher_note": "要確認：楽天可否を確認してから verified にする。検索抜粋に基づくため本文再確認。 検証保留（2026-12-23）：楽天根拠なし（公式一般案内は確認できたが、公式ページの楽天ポータル掲載・楽天店舗FAQ明記のいずれも確認できず）。確認内容：ふるなび掲載『草津町からのご案内』本文『草津町では自治体マイページを利用したオンライン申請がご利用可能です』および草津町公式特設サイト本文で同旨をbrowser.openで確認（ふるなび汎用一覧は根拠にしていない） 楽天根拠：なし。楽天店舗の存在は検索で確認できたが、窓口を明記する楽天店舗FAQも、楽天ポータル掲載を示す公式ページも確認できなかった",
+      "source_url": "https://furunavi.jp/product_detail.aspx?pid=1112007",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "自治体マイページ"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "05204",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "大館市",
+      "notes": "転載された「大館市からのご案内」に「『自治体マイページ』よりオンライン申請が可能です」と明記（ふるなび汎用一覧は不使用）。",
+      "prefecture": "秋田県",
+      "researcher_note": "要確認：楽天可否を確認してから verified にする。検索抜粋に基づくため本文再確認。 検証保留（2026-12-23）：公式案内本文に窓口明記なし（ふるなび汎用一覧のみで根拠にできない）。確認内容：ふるなび掲載『大館市からのご案内』本文をbrowser.openで確認したが、オンライン申請の利用推奨のみで自治体マイページ等の窓口名明記はなかった。窓口名はふるなび汎用『対応サービス一覧』にのみ現れた 楽天根拠：なし（窓口自体が公式案内本文で未確認）",
+      "source_url": "https://furunavi.jp/product_detail.aspx?pid=396217&rid=0a6c354d0fb16c07b4b51702",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "自治体マイページ"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "42205",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "大村市",
+      "notes": "寄付サイト掲載の大村市案内にオンライン申請は「自治体マイページ」を利用する旨明記。",
+      "prefecture": "長崎県",
+      "researcher_note": "要確認：楽天可否を確認してから verified にする。検索抜粋に基づくため本文再確認。 検証保留（2026-12-23）：楽天根拠なし（公式ページ本文取得失敗含む）。確認内容：ふるさとチョイス掲載の大村市案内:オンライン申請は「自治体マイページ」を利用と明記。ただし楽天・全ポータル対象の明記なし。市公式寄附方法ページはbrowser.openで429となり本文未確認、楽天店舗ページ本文にも窓口名明記なし 楽天根拠：なし",
+      "source_url": "https://www.furusato-tax.jp/city/info/42205",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "ふるまど"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "01545",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "斜里町",
+      "notes": "斜里町公式HPに「ふるまどから申請が可能です」と明記。ただし「一部サイトからの寄附は対応」との限定付き。",
+      "prefecture": "北海道",
+      "researcher_note": "要確認：楽天が対応サイトかを確認してから verified にする。検索抜粋に基づくため本文再確認。 検証保留（2026-12-23）：楽天根拠なし（一部サイト限定で対象サイト不明）。確認内容：町公式HP:「ふるまどから申請が可能です」と明記する一方「一部サイトからの寄附はオンラインワンストップ特例申請に対応」と限定。さとふる・ふるなび向け案内も併記 楽天根拠：なし（楽天店舗本文にもふるまど明記を確認できず、楽天が対応サイトか不明）",
+      "source_url": "https://www.town.shari.hokkaido.jp/choseijoho/machizukuri/furusato_nouzei/2209.html",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "自治体マイページ"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "07214",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "本宮市",
+      "notes": "寄付サイト自治体ページに「ワンストップ申請オンラインサービス：自治体マイページ」と明記。",
+      "prefecture": "福島県",
+      "researcher_note": "要確認：楽天可否を確認してから verified にする。市公式HPでは窓口名未確認のため検証時に再確認。検索抜粋に基づく。 検証保留（2026-12-23）：楽天根拠なし（市公式HPで窓口名未確認）。確認内容：dショッピング自治体ページ表記:ワンストップ申請オンラインサービス「自治体マイページ」。市公式寄附申込ページ本文では窓口名の明記を確認できず 楽天根拠：市公式ページに楽天ポータル掲載はあるが、一般案内は寄付サイト表記のみで楽天店舗本文にも窓口名明記なし https://www.city.motomiya.lg.jp/soshiki/15/mousikomi.html",
+      "source_url": "https://dshopping-furusato.docomo.ne.jp/jichitai/072141",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "ふるまど"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "21206",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "中津川市",
+      "notes": "中津川市からのお知らせに「便利な『ふるまど』からオンラインで申請が可能です」と明記（ふるなび汎用一覧は不使用）。",
+      "prefecture": "岐阜県",
+      "researcher_note": "要確認：楽天可否を確認してから verified にする。検索抜粋に基づくため本文再確認。 検証保留（2026-12-23）：楽天根拠なし（楽天ポータル掲載は仕様書のみで使用不可）。確認内容：ふるなび掲載の中津川市からのお知らせ本文「便利な『ふるまど』からオンラインで申請が可能です」（汎用一覧は不使用） 楽天根拠：なし。本文に楽天明記なし、楽天店舗FAQ明記・公式楽天ポータル掲載を確認できず",
+      "source_url": "https://furunavi.jp/product_detail.aspx?pid=246166",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "ふるまど"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "24442",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "明和町",
+      "notes": "三重県明和町からのご案内に「『ふるまど』…公的個人認証サービス【IAM】を利用したオンラインでのワンストップ特例申請が可能です」と明記。",
+      "prefecture": "三重県",
+      "researcher_note": "要確認：楽天可否を確認してから verified にする。根拠ページのクロールが約360日前と古いため再確認。検索抜粋に基づく。群馬県明和町と混同しないこと。 検証保留（2026-12-23）：楽天根拠なし（楽天店舗カテゴリ名『NEWふるまど』のみでFAQ明記なし）。確認内容：pending本文の自治体案内にふるまど記載なし。ファミマ掲載案内本文「ふるまどからオンライン申請ができます」で窓口は確認 楽天根拠：なし。楽天店舗ページはカテゴリ名・画像のみで申請案内の明記なし",
+      "source_url": "https://furunavi.jp/product_detail.aspx?pid=1706706",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "自治体マイページ"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "06363",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "舟形町",
+      "notes": "ふるさとチョイスの舟形町案内に「オンラインワンストップ特例申請（自治体マイページ）」と明記。",
+      "prefecture": "山形県",
+      "researcher_note": "要確認：楽天可否を確認してから verified にする。検索抜粋に基づくため本文再確認。 検証保留（2026-12-23）：楽天根拠なし。確認内容：ふるさとチョイス掲載の舟形町案内本文「オンラインワンストップ特例申請（自治体マイページ）」 楽天根拠：なし。本文に楽天明記なし、楽天店舗FAQ・公式楽天ポータル掲載を確認できず",
+      "source_url": "https://www.furusato-tax.jp/city/product/06363?search_rank-category",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "ふるまど"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "23445",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "南知多町",
+      "notes": "寄付サイト掲載の南知多町案内に「ふるまど」を利用したオンライン申請が明記（ふるなび汎用一覧は不使用）。",
+      "prefecture": "愛知県",
+      "researcher_note": "要確認：楽天可否を確認してから verified にする。検索抜粋に基づくため本文再確認。 検証保留（2026-12-23）：楽天根拠なし。確認内容：ふるなび掲載の南知多町案内本文「『ふるまど』を利用したPCやスマートフォンで申請が完結する方法」（汎用一覧は不使用） 楽天根拠：なし。本文に楽天明記なし、楽天店舗FAQ・公式楽天ポータル掲載を確認できず（募集要項は使用不可）",
+      "source_url": "https://furunavi.jp/product_detail.aspx?pid=545581",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "ふるまど"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "02205",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "五所川原市",
+      "notes": "五所川原市公式HPにオンライン申請に「ふるさと納税総合窓口 ふるまど」への登録が必要と明記。",
+      "prefecture": "青森県",
+      "researcher_note": "要確認：楽天可否を確認してから verified にする。検索抜粋に基づくため本文再確認。 検証保留（2026-12-23）：本文取得失敗・楽天根拠なし（楽天店舗カテゴリ名のみ）。確認内容：公式HP本文取得失敗（429、再試行不可）。検索抜粋のみでは判定しない 楽天根拠：なし。楽天店舗はカテゴリ名『ふるまど（ふるさと納税総合窓口）』のみでFAQ明記なし",
+      "source_url": "https://www.city.goshogawara.lg.jp/furusato/2020-0529-1706-101.html",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "ふるまど"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "01662",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "厚岸町",
+      "notes": "厚岸町公式HPに「ふるまど」から受付状況確認や申請書ダウンロードが可能と明記され、アプリでオンライン申請を完結できると案内。",
+      "prefecture": "北海道",
+      "researcher_note": "要確認：楽天可否を確認してから verified にする。検索抜粋に基づくため本文再確認。 検証保留（2026-12-23）：楽天根拠なし（指定納付受託者に楽天グループ名のみでポータル掲載明記なし）。確認内容：厚岸町公式HP本文「『ふるまど』から受付状況確認や申請書ダウンロードが可能。アプリでオンライン申請を完結」 楽天根拠：なし。本文に楽天明記なし。公式指定納付ページの楽天グループ名のみでは楽天ポータル掲載とみなさない",
+      "source_url": "https://www.akkeshi-town.jp/furusato/onestop/",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "自治体マイページ"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "41204",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "多久市",
+      "notes": "寄付サイト掲載の多久市お知らせに「自治体マイページを使用したオンラインワンストップ申請ができます」と明記。",
+      "prefecture": "佐賀県",
+      "researcher_note": "要確認：楽天可否を確認してから verified にする。検索抜粋に基づくため本文再確認。 検証保留（2026-12-23）：楽天根拠なし。確認内容：dショッピング掲載の多久市お知らせ本文「当市へのご寄附については、自治体マイページを使用したオンラインワンストップ申請ができます」 楽天根拠：なし。本文に楽天明記なし、楽天店舗FAQ・公式楽天ポータル掲載を確認できず",
+      "source_url": "https://dshopping-furusato.docomo.ne.jp/jichitai/412040",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "自治体マイページ"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "43208",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "山鹿市",
+      "notes": "ふるさとチョイス掲載の山鹿市案内にオンライン申請は「自治体マイページ」を利用すると明記。",
+      "prefecture": "熊本県",
+      "researcher_note": "要確認：楽天可否を確認してから verified にする。検索抜粋に基づくため本文再確認。 検証保留（2026-12-23）：楽天根拠なし。確認内容：ふるさとチョイス掲載の山鹿市案内本文「オンライン申請をされる場合は『自治体マイページ』をご利用」 楽天根拠：なし。本文に楽天明記なし、楽天店舗FAQ・公式楽天ポータル掲載を確認できず",
+      "source_url": "https://www.furusato-tax.jp/product/detail/43208/7318004",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "自治体マイページ"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "44213",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "由布市",
+      "notes": "由布市公式資料に「自治体マイページでできること」「オンラインワンストップ申請サービス」と明記。JAL掲載案内でも自治体マイページ対応と確認。",
+      "prefecture": "大分県",
+      "researcher_note": "要確認：楽天可否を確認してから verified にする。公式資料は2023年1月付のため現行性再確認。検索抜粋に基づく。 検証保留（2026-12-23）：楽天根拠なし（pending公式資料は2023年1月付で現行性未確認）。確認内容：JAL掲載の由布市案内（検索抜粋）「由布市はオンラインワンストップ（自治体マイページ）対応自治体です」。pending PDF本文は未確認 楽天根拠：なし。楽天明記・楽天店舗FAQ・公式楽天ポータル掲載を確認できず",
+      "source_url": "https://www.city.yufu.oita.jp/uploads/files/2023/01/r5.1mypagechirashi.pdf",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "自治体マイページ"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "14206",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "小田原市",
+      "notes": "小田原市公式HPにオンライン申請は「自治体マイページから申請してください」と明記。",
+      "prefecture": "神奈川県",
+      "researcher_note": "要確認：楽天可否を確認してから verified にする。検索抜粋に基づくため本文再確認。 検証保留（2026-12-23）：本文取得失敗・楽天根拠なし。確認内容：公式HP本文取得失敗（再試行不可）。検索抜粋のみでは判定しない 楽天根拠：なし。楽天明記・楽天店舗FAQ・公式楽天ポータル掲載を本文で確認できず",
+      "source_url": "https://www.city.odawara.kanagawa.jp/field/tax-resi/tax2/furusato/onestop.html",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "自治体マイページ"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "01631",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "音更町",
+      "notes": "音更町公式HPに「自治体マイページよりオンラインでワンストップ申請が可能」と明記。",
+      "prefecture": "北海道",
+      "researcher_note": "要確認：楽天可否を確認してから verified にする。検索抜粋に基づくため本文再確認。 検証保留（2026-12-23）：楽天根拠なし（指定納付受託者に楽天グループ名のみ、ポータル一覧本文で楽天確認できず）。確認内容：音更町公式HP本文「自治体マイページよりオンラインでワンストップ特例申請が可能です」 楽天根拠：なし。公式申込方法ページのポータル一覧は本文テキストで楽天を確認できず、指定納付名のみではみなさない",
+      "source_url": "https://www.town.otofuke.hokkaido.jp/kurashi/zei/furusatonozei/yearend_newyear.html",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "自治体マイページ"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "22344",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "小山町",
+      "notes": "小山町公式HPに、2026年12月2日よりオンライン申請は「自治体マイページ」を利用し、「ふるまど」での申請受付は2026年11月30日をもって終了したと明記。現行窓口は自治体マイページ。",
+      "prefecture": "静岡県",
+      "researcher_note": "要確認：楽天可否と寄附時期による窓口の扱いを確認してから verified にする。検索抜粋に基づくため本文再確認。 検証保留（2026-12-23）：時期切替・楽天根拠なし（2026年12月2日より自治体マイページ、ふるまどは2026年11月30日終了。寄附時期による扱い不明）。確認内容：小山町公式HP本文「2026年12月2日より『自治体マイページ』をご利用ください。『ふるまど』での申請受付は2026年11月30日をもって終了」 楽天根拠：なし。本文に楽天明記なし、楽天店舗FAQ・公式楽天ポータル掲載を確認できず",
+      "source_url": "https://www.fuji-oyama.jp/page/1400.html",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "自治体マイページ"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "08231",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "桜川市",
+      "notes": "ふるさとチョイス掲載の桜川市案内に「オンラインワンストップ申請（自治体マイページ）」と明記。",
+      "prefecture": "茨城県",
+      "researcher_note": "要確認：楽天可否を確認してから verified にする。検索抜粋に基づくため本文再確認。 検証保留（2026-12-23）：楽天根拠なし。確認内容：ふるさとチョイス掲載の桜川市案内本文「オンラインワンストップ申請（自治体マイページ）」 楽天根拠：なし。本文に楽天明記なし、楽天店舗FAQ・公式楽天ポータル掲載を確認できず",
+      "source_url": "https://www.furusato-tax.jp/product/detail/08231/7103227",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "自治体マイページ"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "22209",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "島田市",
+      "notes": "楽天市場の島田市返礼品ページ案内文に「以下より『自治体マイページ』にご登録ください」と明記。",
+      "prefecture": "静岡県",
+      "researcher_note": "要確認：島田市固有の案内か楽天汎用テンプレートか本文再確認し、市公式HPで裏付けてから verified にする。 検証保留（2026-12-23）：公式・自治体案内にオンライン窓口の明記がなく、楽天返礼品ページの汎用ガイド案内のみで窓口を特定できないため（複数窓口選択不明）。確認内容：楽天市場島田市返礼品ページ本文は「以下より『自治体マイページ』にご登録ください」と楽天汎用ガイドURLを示すのみ（browser.openで本文確認）。市公式・ふるなび自治体案内検索では紙申請案内のみでオンライン窓口明記を確認できず、ふるなび汎用一覧は根拠にしない 楽天根拠：楽天店舗ページの汎用テンプレート的案内のみで、島田市固有の楽天ルート窓口明記として確認できず",
+      "source_url": "https://item.rakuten.co.jp/f222097-shimada/56951348/?rafcid=wsc_i_is_ed38fe9c23d5d918c2d4d9db1673d4a3&scid=af_pc_etc&sc2id=af_103_0_10002071",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "自治体マイページ"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "15224",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "佐渡市",
+      "notes": "さど観光ナビ掲載の佐渡市案内に、さとふる以外から申込みの方は「自治体マイページ」と明記。",
+      "prefecture": "新潟県",
+      "researcher_note": "要確認：楽天可否（さとふる以外に含まれるか）と現行年度の案内か本文再確認してから verified にする。 検証保留（2026-12-23）：時期未決：窓口案内は申請期限が令和8年1月10日の前年案内のみで、現行年度（令和8年寄附分）の案内を確認できないため。確認内容：さど観光ナビ掲載の佐渡市案内「さとふる以外のサイトからお申込みの方：自治体マイページ」と明記するが、申請期限は「令和8年1月10日必着」（browser.openで本文確認） 楽天根拠：さとふる以外対象＋佐渡市公式HPに「楽天ふるさと納税」掲載（https://www.city.sado.niigata.jp/site/furusato-tax/44142.html、browser.openで本文確認）だが、現行年度案内が未確認",
+      "source_url": "http://www.visitsado.com/furusato/news/30875/",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "自治体マイページ"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "43403",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "大津町",
+      "notes": "大津町楽天ふるさと納税Q&Aに「オンライン(自治体マイページ)からでも申請可能でございます」と明記。",
+      "prefecture": "熊本県",
+      "researcher_note": "要確認：検索抜粋に基づくため本文再確認してから verified にする（楽天Q&A出典）。 検証保留（2026-12-23）：本文取得失敗（browser.open 429）・楽天根拠を本文で未確認。確認内容：楽天FAQおよび大津町公式ワンストップページのbrowser.openがいずれも429で取得失敗。検索抜粋のみでは判定しない 楽天根拠：本文未確認のためなし",
+      "source_url": "https://www.rakuten.ne.jp/gold/f434035-ozu/oz_faq.html",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "自治体マイページ"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "47209",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "名護市",
+      "notes": "ふるなび掲載の名護市案内に「オンラインワンストップ申請対応。自治体マイページに登録していただくと、オンラインでワンストップ申請が可能です」と明記。",
+      "prefecture": "沖縄県",
+      "researcher_note": "要確認：楽天可否を確認してから verified にする。検索抜粋に基づくため本文再確認。 検証保留（2026-12-23）：本文取得失敗（公式HP browser.open 429）・楽天根拠なし。確認内容：ふるなび自治体紹介本文は「自治体マイページ対応」の表示のみ。名護市公式HP本文は429で取得失敗し再試行不可 楽天根拠：開けた本文に楽天ルートの明記なし",
+      "source_url": "https://furunavi.jp/municipal_single.aspx?municipalid=1706",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "自治体マイページ"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "08219",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "牛久市",
+      "notes": "ふるなび掲載の牛久市案内に「オンラインワンストップ申請（自治体マイページ）をご利用ください」と明記。",
+      "prefecture": "茨城県",
+      "researcher_note": "要確認：楽天可否を確認してから verified にする。検索抜粋に基づくため本文再確認。 検証保留（2026-12-23）：楽天ルート根拠なし（本文に楽天・全ポータル対象等の明記なし、追加確認はbrowser 429で停止）。確認内容：ふるなび掲載の牛久市案内本文に「オンラインワンストップ申請（自治体マイページ）をご利用ください」と明記（汎用対応サービス一覧は不使用） 楽天根拠：なし",
+      "source_url": "https://furunavi.jp/product_detail.aspx?pid=474402",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "自治体マイページ"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "12236",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "香取市",
+      "notes": "ふるなび掲載の香取市案内に「オンライン申請をご希望の場合は、『自治体マイページ』より申請をお願いいたします」と明記。",
+      "prefecture": "千葉県",
+      "researcher_note": "要確認：楽天可否を確認してから verified にする。検索抜粋に基づくため本文再確認。 検証保留（2026-12-23）：本文に自治体案内の窓口明記を確認できず（自治体情報欄の対応表示のみ）＋楽天ルート根拠なし。確認内容：ふるなび自治体紹介本文に引用案内文なし。自治体情報欄に「自治体マイページ対応」表示のみで根拠にしない 楽天根拠：なし",
+      "source_url": "https://furunavi.jp/municipal_single.aspx?municipalid=608",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "自治体マイページ"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "31201",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "鳥取市",
+      "notes": "ふるなび掲載の鳥取市からのご案内に「鳥取市では、『自治体マイページ』からオンラインワンストップ申請サービスをご利用いただけます」と明記。",
+      "prefecture": "鳥取県",
+      "researcher_note": "要確認：楽天可否を確認してから verified にする。検索抜粋に基づくため本文再確認。 検証保留（2026-12-23）：楽天ルート根拠なし（本文に楽天・全ポータル対象等の明記なし、追加確認はbrowser 429で停止）。確認内容：ふるなび掲載の鳥取市からのご案内本文に「『自治体マイページ』からオンラインワンストップ申請サービスをご利用いただけます」と明記 楽天根拠：なし",
+      "source_url": "https://furunavi.jp:443/product_detail.aspx?pid=1781985",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "自治体マイページ"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "20215",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "塩尻市",
+      "notes": "ふるなび掲載の自治体案内に「オンラインのお手続きをお勧めします。『自治体マイページ』よりお手続きください」と明記。",
+      "prefecture": "長野県",
+      "researcher_note": "要確認：楽天可否を確認してから verified にする。検索抜粋に基づくため本文再確認。 検証保留（2026-12-23）：本文取得失敗（browser.open 429レート制限のため直接確認できず、再試行停止）。確認内容：本文未確認（候補ノートの窓口記載のみではverifiedにしない） 楽天根拠：未確認",
+      "source_url": "https://furunavi.jp/product_detail.aspx?pid=1896940",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "自治体マイページ"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "26201",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "福知山市",
+      "notes": "福知山市公式HP「オンラインワンストップに対応！『自治体マイページ』のご案内」に自治体マイページでオンラインワンストップ特例申請ができると明記（更新日2023年9月1日表示）。",
+      "prefecture": "京都府",
+      "researcher_note": "要確認：楽天可否を確認してから verified にする。検索抜粋に基づくため本文再確認。 検証保留（2026-12-23）：本文取得失敗（browser.open 429レート制限のため直接確認できず、再試行停止）。確認内容：本文未確認（候補ノートの窓口記載のみではverifiedにしない） 楽天根拠：未確認",
+      "source_url": "https://www.city.fukuchiyama.lg.jp/site/furusatotax/58878.html",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "自治体マイページ"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "44205",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "佐伯市",
+      "notes": "ふるなび掲載の佐伯市からのご案内に「【オンラインワンストップ特例申請URL】自治体マイページ：https://mypg.jp/」と明記。",
+      "prefecture": "大分県",
+      "researcher_note": "要確認：楽天可否を確認してから verified にする。検索抜粋に基づくため本文再確認。 検証保留（2026-12-23）：本文取得失敗（browser.open 429レート制限のため直接確認できず、再試行停止）。確認内容：本文未確認（候補ノートの窓口記載のみではverifiedにしない） 楽天根拠：未確認",
+      "source_url": "https://furunavi.jp/product_detail.aspx?pid=349893",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "自治体マイページ"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "09201",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "宇都宮市",
+      "notes": "宇都宮市公式サイトに「オンライン申請アプリ『自治体マイページ』もご利用いただけます」と明記。",
+      "prefecture": "栃木県",
+      "researcher_note": "要確認：楽天可否を確認してから verified にする。ふるなび汎用表示は公式案内と食い違うため本文再確認。 検証保留（2026-12-23）：本文取得失敗（browser.open 429レート制限のため直接確認できず、再試行停止）。確認内容：本文未確認（候補ノートの窓口記載のみではverifiedにしない） 楽天根拠：未確認",
+      "source_url": "https://www.city.utsunomiya.lg.jp/citypromotion/furusato/1034529/1033580.html",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "自治体マイページ"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "19210",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "甲斐市",
+      "notes": "ふるなび掲載の甲斐市からのご案内に「マイナンバーカードをお持ちの方は、『自治体マイページ』より申請可能です」と明記。",
+      "prefecture": "山梨県",
+      "researcher_note": "要確認：楽天可否を確認してから verified にする。検索抜粋に基づくため本文再確認。 検証保留（2026-12-23）：本文取得失敗（browser.open 429レート制限のため直接確認できず、再試行停止）。確認内容：本文未確認（候補ノートの窓口記載のみではverifiedにしない） 楽天根拠：未確認",
+      "source_url": "https://furunavi.jp/product_detail.aspx?pid=391527",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "ふるまど"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "17204",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "輪島市",
+      "notes": "輪島市公式ページに「利用登録・申請はこちらから ⇒ 『ふるまど』」と明記。どのポータルサイトからの申込みでも全寄附が対象とも記載（公開日2022年11月18日表示）。",
+      "prefecture": "石川県",
+      "researcher_note": "要確認：楽天可否を確認してから verified にする。検索抜粋に基づくため本文再確認。 検証保留（2026-12-23）：本文取得失敗（browser.open 429レート制限のため直接確認できず、再試行停止）。確認内容：本文未確認（候補ノートの窓口記載のみではverifiedにしない） 楽天根拠：未確認",
+      "source_url": "https://www.city.wajima.ishikawa.jp/docs/2022111800018/",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "ふるまど"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "06428",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "庄内町",
+      "notes": "庄内町公式HPに「オンライン申請も可能ですので、ご利用ください。『ふるまど』のご案内（PDF）」と明記。",
+      "prefecture": "山形県",
+      "researcher_note": "要確認：楽天可否を確認してから verified にする。ふるなび掲載案内では「自治体マイページはご利用いただけません」とも記載。本文再確認。 検証保留（2026-12-23）：本文取得失敗（browser.open 429レート制限のため直接確認できず、再試行停止）。確認内容：本文未確認（候補ノートの窓口記載のみではverifiedにしない） 楽天根拠：未確認",
+      "source_url": "https://www.town.shonai.lg.jp/gyousei/furusato/furusato/furusatoouenkifukin.html",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "自治体マイページ"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "27208",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "貝塚市",
+      "notes": "ふるラボ掲載の貝塚市案内に「書類送付が不要な申請方法『自治体マイページ』のご案内も同封しております」と明記。",
+      "prefecture": "大阪府",
+      "researcher_note": "要確認：楽天可否を確認してから verified にする。検索抜粋に基づくため本文再確認。 検証保留（2026-12-23）：本文取得失敗（browser.open 429レート制限のため直接確認できず、再試行停止）。確認内容：本文未確認（候補ノートの窓口記載のみではverifiedにしない） 楽天根拠：未確認",
+      "source_url": "https://furusato.asahi.co.jp/city/detail/272086",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "自治体マイページ"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "33202",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "倉敷市",
+      "notes": "倉敷市公式HP掲載の業務委託仕様書に「オンラインワンストップサービス：株式会社Workthyが提供する『自治体マイページ』（変更不可）」と明記。",
+      "prefecture": "岡山県",
+      "researcher_note": "要確認：楽天可否と、仕様書の委託期間（令和9年4月1日から）と現行窓口の同一性を確認してから verified にする。本文再確認。 検証保留（2026-12-23）：仕様書等（業務委託仕様書であり寄附者向け案内ではない）＋本文取得失敗（browser 429）。確認内容：本文未確認。候補ノートでは仕様書に自治体マイページ明記 楽天根拠：未確認",
+      "source_url": "https://www.city.kurashiki.okayama.jp/_res/projects/default_project/_page_/001/027/121/siyousyor8.pdf",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "自治体マイページ"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "25203",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "長浜市",
+      "notes": "ふるなび掲載の長浜市からのご案内に「オンライン申請をされる場合は『自治体マイページ』をご利用してのお手続き」と明記。",
+      "prefecture": "滋賀県",
+      "researcher_note": "要確認：楽天可否を確認してから verified にする。検索抜粋に基づくため本文再確認。 検証保留（2026-12-23）：本文取得失敗（browser.open 429レート制限のため直接確認できず、再試行停止）。確認内容：本文未確認（候補ノートの窓口記載のみではverifiedにしない） 楽天根拠：未確認",
+      "source_url": "https://furunavi.jp/product_detail.aspx?pid=1864969",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "自治体マイページ"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "36201",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "徳島市",
+      "notes": "ふるさとチョイス掲載の自治体案内に、ふるまどを2026年3月31日で終了し2026年4月1日午後以降は『自治体マイページ』へ移行予定と明記。現行窓口は自治体マイページのみ候補。",
+      "prefecture": "徳島県",
+      "researcher_note": "要確認：楽天可否と移行完了を確認してから verified にする。本文再確認。 検証保留（2026-12-23）：本文取得失敗（browser 429）・ふるまど終了／自治体マイページ移行完了未確認。確認内容：本文未確認（候補ノートの窓口記載のみではverifiedにしない） 楽天根拠：未確認",
+      "source_url": "https://www.furusato-tax.jp/city/info/36201",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "自治体マイページ"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "15223",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "阿賀野市",
+      "notes": "阿賀野市公式HPに「当市は『自治体マイページ』を利用してワンストップ特例をオンラインで申請することができます」と明記。",
+      "prefecture": "新潟県",
+      "researcher_note": "要確認：楽天可否を確認してから verified にする。検索抜粋に基づくため本文再確認。 検証保留（2026-12-23）：本文取得失敗（browser.open 429レート制限のため直接確認できず、再試行停止）。確認内容：本文未確認（候補ノートの窓口記載のみではverifiedにしない） 楽天根拠：未確認",
+      "source_url": "https://www.city.agano.niigata.jp/soshiki/machizukuri-seisakuka/1/12120.html",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "自治体マイページ"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "01561",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "興部町",
+      "notes": "興部町公式HPに「外部サイト『自治体マイページ』より、特例申請を完全オンラインで行えます」「寄附で利用したポータルサイトに制限はなく、全ての寄附が対象」と明記。",
+      "prefecture": "北海道",
+      "researcher_note": "要確認：楽天可否を確認してから verified にする。検索抜粋に基づくため本文再確認。 検証保留（2026-12-23）：本文取得失敗（browser.open 429レート制限のため直接確認できず、再試行停止）。確認内容：本文未確認（候補ノートの窓口記載のみではverifiedにしない） 楽天根拠：未確認",
+      "source_url": "https://www.town.okoppe.lg.jp/cms/furusato/nbm3tm00000016xn.html",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "自治体マイページ"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "01581",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "厚真町",
+      "notes": "ふるなび掲載の厚真町からのご案内に「オンラインでワンストップ申請が可能な『自治体マイページ』を導入しております」と明記。",
+      "prefecture": "北海道",
+      "researcher_note": "要確認：楽天可否を確認してから verified にする。検索抜粋に基づくため本文再確認。 検証保留（2026-12-23）：本文取得失敗（browser.open 429レート制限のため直接確認できず、再試行停止）。確認内容：本文未確認（候補ノートの窓口記載のみではverifiedにしない） 楽天根拠：未確認",
+      "source_url": "https://furunavi.jp/product_detail.aspx?pid=64056",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "ふるまど"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "02210",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "平川市",
+      "notes": "dショッピングふるさと納税百選の平川市自治体ページに「ワンストップ申請オンラインサービス | ふるまど」と明記。",
+      "prefecture": "青森県",
+      "researcher_note": "要確認：楽天可否と市公式HPでの裏付けを確認してから verified にする。本文再確認。 検証保留（2026-12-23）：本文取得失敗（公式ワンストップページが429で再取得不可、自治体案内転載で窓口名明記を確認できず）。確認内容：dショッピング自治体ページの自治体情報表に「ワンストップ申請オンラインサービス | ふるまど」とあるのみで、自治体発行案内の転載としては確認できなかった。公式ワンストップページ本文は429で取得失敗。 楽天根拠：市公式の実績ページ本文に申込ポータルとして「楽天 ふるさと納税」掲載を確認（https://www.city.hirakawa.lg.jp/jouhou/furusato/hurusato_jissekitukaimiti.html）。楽天店舗ページではふるまど名の明記を確認できなかった。",
+      "source_url": "https://dshopping-furusato.docomo.ne.jp/jichitai/022101",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "自治体マイページ"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "01694",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "羅臼町",
+      "notes": "KABU&ふるさと納税の羅臼町ページに「申請先は、自治体マイページとなります」と明記。",
+      "prefecture": "北海道",
+      "researcher_note": "要確認：楽天可否と町公式HPでの裏付けを確認してから verified にする。本文再確認。 検証保留（2026-12-23）：楽天根拠なし・公式ソースで窓口明記を確認できない。確認内容：KABU&ページ本文に「申請先は、自治体マイページ」とあるが自治体案内転載ではなく寄付サイト側の自治体情報。JALふるさと納税の町ページは情報一元管理の説明のみでワンストップ申請窓口の明記なし。 楽天根拠：楽天店舗は紙申請案内中心で自治体マイページ明記を確認できず、公式ページの楽天掲載＋一般案内も確認できなかった。",
+      "source_url": "https://kabuand.com/furusato/areas/1/cities/ncvyavz8jcrqf554069jabf1y0?inStock=true&onlineOnestop=false&onlyRanked=false&page=9&perPage=50&sort=POPULARITY&tab=government",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "自治体マイページ"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "19430",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "富士河口湖町",
+      "notes": "富士河口湖町公式HPに「富士河口湖町は自治体マイページ対応自治体です」と明記し、機能としてオンラインワンストップ特例申請を挙げている。",
+      "prefecture": "山梨県",
+      "researcher_note": "要確認：楽天可否を確認してから verified にする。検索抜粋に基づくため本文再確認。 検証保留（2026-12-23）：本文取得失敗（公式ページが429で再取得不可、自治体案内転載でも窓口名明記を確認できず）。確認内容：公式ページ本文は429で取得失敗。ふるなび「富士河口湖町からのご案内」本文は紙申請書郵送案内のみで自治体マイページ名の明記なし（ふるなび汎用一覧は根拠にしない）。 楽天根拠：楽天店舗ページ本文には「オンライン申請 ＜自治体マイページ＞」と明記あり（https://item.rakuten.co.jp/f194301-fujikawagutiko/bn003-r/）。ただし公式ソース本文での窓口明記が未確認のためhold。",
+      "source_url": "https://www.town.fujikawaguchiko.lg.jp/ka/info.php?if_id=3502",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "自治体マイページ"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "23206",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "春日井市",
+      "notes": "春日井市公式HPに「『自治体マイページ』からオンラインでワンストップ特例申請ができます」と明記。",
+      "prefecture": "愛知県",
+      "researcher_note": "要確認：楽天可否を確認してから verified にする。検索抜粋に基づくため本文再確認。 検証保留（2026-12-23）：本文取得失敗・楽天根拠なし（公式ページが429で再取得不可、現行の自治体案内転載では窓口名明記なし）。確認内容：公式ページ本文は429で取得失敗。ふるなび現行自治体案内はオンライン申請利用可の旨のみで窓口名なし。ふるさとチョイス自治体案内の自治体マイページ明記は2020年6月4日付で古い。 楽天根拠：公式の楽天ポータル掲載や楽天店舗での窓口明記を確認できなかった。",
+      "source_url": "https://www.city.kasugai.lg.jp/kurashi/zei/1033188/1003475/1027646.html",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "自治体マイページ"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "32343",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "奥出雲町",
+      "notes": "ふるさとチョイス掲載の奥出雲町からのご案内に「『自治体マイページ』よりオンラインで申請いただけます」と明記（2025年11〜12月の案内）。",
+      "prefecture": "島根県",
+      "researcher_note": "要確認：楽天可否と最新案内か確認してから verified にする。本文再確認。 検証保留（2026-12-23）：楽天根拠なし・最新公式案内に窓口明記なし。確認内容：ふるさとチョイス自治体案内の自治体マイページ明記は2025年11月17日・12月16日付で、2026年12月の案内は紙申請書郵送中心。町公式ワンストップページ（最終更新日2026年7月15日）本文は紙申請中心で自治体マイページ明記なし。 楽天根拠：公式ワンストップページ本文に楽天の明記はなく、楽天店舗での窓口明記も確認できなかった。",
+      "source_url": "https://www.furusato-tax.jp/city/product/32343",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "自治体マイページ"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "12205",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "館山市",
+      "notes": "館山市公式HPに自治体マイページでオンラインワンストップ特例申請ができ、寄付サイトを問わず対象と明記。",
+      "prefecture": "千葉県",
+      "researcher_note": "要確認：楽天寄附情報の反映と最新性（最終更新令和6年1月11日表示）を確認してから verified にする。本文再確認。 検証保留（2026-12-23）：本文取得失敗（公式ページが429で再取得不可、自治体案内転載・楽天店舗でも窓口名明記を確認できず）。確認内容：公式ページ本文は429で取得失敗。ふるなび「館山市からのご案内」本文はオンライン申請として公式ページへのリンクのみで窓口名の明記なし（ふるなび汎用一覧は根拠にしない）。 楽天根拠：楽天店舗ページは紙申請書案内中心で自治体マイページ明記を確認できなかった。",
+      "source_url": "https://www.city.tateyama.chiba.jp/gyouzai/page100074.html",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "自治体マイページ"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "37203",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "坂出市",
+      "notes": "坂出市公式HPに申請方法として「自治体マイページを利用したオンラインワンストップ特例申請」と明記。",
+      "prefecture": "香川県",
+      "researcher_note": "要確認：楽天可否を確認してから verified にする。検索抜粋に基づくため本文再確認。 検証保留（2026-12-23）：本文取得失敗（browser.open 429）。確認内容：公式ソース本文を直接確認できず 楽天根拠：未確認",
+      "source_url": "https://www.city.sakaide.lg.jp/soshiki/seisaku/furusatoonestop.html",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "自治体マイページ"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "47208",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "浦添市",
+      "notes": "浦添市公式HPに「下記『自治体マイページ』からアカウントをご登録いただき、オンライン申請をお願いいたします」と明記。さとふる・Yahoo!ふるさと納税は別途案内あり。",
+      "prefecture": "沖縄県",
+      "researcher_note": "要確認：楽天可否を確認してから verified にする。検索抜粋に基づくため本文再確認。 検証保留（2026-12-23）：本文取得失敗（browser.open 429）。確認内容：公式ソース本文を直接確認できず 楽天根拠：未確認",
+      "source_url": "https://www.city.urasoe.lg.jp/doc/2025120900045/",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "自治体マイページ"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "44462",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "玖珠町",
+      "notes": "玖珠町公式HPに「『自治体マイページ』を利用すると、オンラインで申請することができます」と明記。",
+      "prefecture": "大分県",
+      "researcher_note": "要確認：楽天可否を確認してから verified にする。検索抜粋に基づくため本文再確認。 検証保留（2026-12-23）：本文取得失敗（browser.open 429）。確認内容：公式ソース本文を直接確認できず 楽天根拠：未確認",
+      "source_url": "https://www.town.kusu.oita.jp/hometown/2787.html",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "自治体マイページ"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "44210",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "杵築市",
+      "notes": "杵築市公式HPに「『自治体マイページ』からのオンラインでのワンストップ特例申請も実施しております」と明記。2024年9月3日にふるまどから自治体マイページへ移管した旨の公式お知らせもあり。",
+      "prefecture": "大分県",
+      "researcher_note": "要確認：楽天可否を確認してから verified にする。検索抜粋に基づくため本文再確認。 検証保留（2026-12-23）：本文取得失敗（browser.open 429）。確認内容：公式ソース本文を直接確認できず 楽天根拠：未確認",
+      "source_url": "https://www.city.kitsuki.lg.jp/soshiki/1/syoukou_kankou/furusato/nenmatsu.html",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "ふるまど"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "38214",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "西予市",
+      "notes": "ふるなび掲載の西予市からのご案内に「オンライン申請【ふるまど】からの申請も可能です」と明記。",
+      "prefecture": "愛媛県",
+      "researcher_note": "要確認：楽天可否と現行年度案内か確認してから verified にする。本文再確認。 検証保留（2026-12-23）：本文取得失敗（browser.open 429）。確認内容：自治体案内転載本文を直接確認できず 楽天根拠：未確認",
+      "source_url": "https://furunavi.jp/product_detail.aspx?pid=512928",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "ふるまど"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "45383",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "綾町",
+      "notes": "ふるなび掲載の綾町からの案内に「ふるさと納税総合窓口『ふるまど』」をオンラインサービスとして明記。",
+      "prefecture": "宮崎県",
+      "researcher_note": "要確認：楽天可否と、申請自体がふるまどで完結するか本文確認してから verified にする。 検証保留（2026-12-23）：楽天根拠なし。確認内容：ふるなび掲載・綾町からのご案内: ふるさと納税総合窓口「ふるまど」オンラインサービス明記 楽天根拠：公式総合案内 https://www.town.aya.miyazaki.jp/site/furusato2/ に楽天ポータル掲載確認できず、楽天店舗FAQ明記も確認できず",
+      "source_url": "https://furunavi.jp/product_detail.aspx?pid=1341206",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "自治体マイページ"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "08220",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "つくば市",
+      "notes": "ふるなび掲載のつくば市からのご案内に「自治体マイページからオンラインでワンストップ特例申請をすすめることを推奨しています」と明記。",
+      "prefecture": "茨城県",
+      "researcher_note": "要確認：楽天可否を確認してから verified にする。検索抜粋に基づくため本文再確認。 検証保留（2026-12-23）：本文取得失敗（browser.open 429）。確認内容：自治体案内転載本文を直接確認できず 楽天根拠：未確認",
+      "source_url": "https://furunavi.jp/product_detail.aspx?pid=1156457",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "自治体マイページ"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "32201",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "松江市",
+      "notes": "ふるなび掲載の松江市からのお知らせに「オンライン申請をされる場合は『自治体マイページ』をご利用してのお手続きとなります」と明記。",
+      "prefecture": "島根県",
+      "researcher_note": "要確認：楽天可否を確認してから verified にする。検索抜粋に基づくため本文再確認。 検証保留（2026-12-23）：楽天根拠なし（公式楽天掲載は仕様書等のみで確認、公式ポータル掲載・楽天店舗FAQ明記なし）。確認内容：ふるなび掲載・松江市よりのお知らせ: オンライン申請は「自治体マイページ」をご利用してのお手続き 楽天根拠：公式検索では仕様書等に楽天ふるさと納税記載のみ、基準を満たす根拠確認できず",
+      "source_url": "https://furunavi.jp/product_detail.aspx?pid=1411035",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "ふるまど"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "13103",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "港区",
+      "notes": "港区公式HP掲載の案内にオンライン申請は「【ふるまど】より申請をお願いします」と明記。",
+      "prefecture": "東京都",
+      "researcher_note": "要確認：楽天可否を確認してから verified にする。検索抜粋に基づくため本文再確認。 検証保留（2026-12-23）：楽天根拠なし（公式ポータル一覧に楽天掲載なし）。確認内容：港区公式HP掲載案内: オンライン申請は【ふるまど】より申請をお願いします 楽天根拠：公式返礼品ページのポータル一覧に楽天ふるさと納税掲載確認できず、楽天店舗FAQ明記も確認できず",
+      "source_url": "https://www.city.minato.tokyo.jp/documents/81793/20260227105020.pdf",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "自治体マイページ"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "36202",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "鳴門市",
+      "notes": "ファミマふるさと納税掲載の自治体案内文に「『自治体マイページ』サービスよりオンラインでのワンストップ特例申請が可能です」と明記。",
+      "prefecture": "徳島県",
+      "researcher_note": "要確認：楽天可否と市公式HPでの裏付けを確認してから verified にする。本文再確認。 検証保留（2026-12-23）：楽天根拠なし。確認内容：ファミマふるさと納税掲載の自治体案内本文「『自治体マイページ』サービスよりオンラインでのワンストップ特例申請が可能です」をbrowser.openで確認（窓口明記あり） 楽天根拠：市公式ページの楽天ポータル掲載、楽天店舗FAQ等の明記、本文の楽天・全ポータル対象明記はいずれもbrowser.openで確認できず（楽天商品ページ本文にも自治体マイページ明記なし）",
+      "source_url": "https://furusato.family.co.jp/gifts/detail/?gid=2502e083a5ca53cdf9558bffad04d892251a747b1fdef0013ce1a601a9e9e990",
+      "status": "candidate"
+    },
+    {
+      "candidates": [
+        "ふるさとPASS"
+      ],
+      "checked_at": "2026-12-23",
+      "city_code": "21209",
+      "confidence": "unverified",
+      "donation_site": "rakuten",
+      "effective_from": null,
+      "effective_to": null,
+      "municipality": "羽島市",
+      "notes": "JRE MALL掲載の自治体案内の電子申請欄に「【ふるさとPASS】ワンストップ特例制度の手続きをスマホでできるサービス」と明記。",
+      "prefecture": "岐阜県",
+      "researcher_note": "要確認：楽天可否と他窓口併用の有無、市公式HPでの裏付けを確認してから verified にする。本文再確認。 検証保留（2026-12-23）：複数窓口選択不明。確認内容：JRE MALL掲載案内本文は電子申請「【ふるさとPASS】」と明記する一方、羽島市公式HP（https://www.city.hashima.lg.jp/1456.html）本文は申請方法として「ふるさと納税総合窓口『ふるまど』」を案内。いずれもbrowser.openで確認し、楽天寄付時の窓口選択が不明 楽天根拠：楽天ルートでどちらの窓口かを示す明記を確認できず",
+      "source_url": "https://furusato.jreast.co.jp/furusato/municipality/detail/f676",
+      "status": "candidate"
+    }
+  ]
+}

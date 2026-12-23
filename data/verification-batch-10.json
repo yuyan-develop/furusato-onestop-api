@@ -1,0 +1,182 @@
+[
+  {
+    "city_code": "11210",
+    "municipality": "加須市",
+    "verdict": "verified",
+    "reason": "公式本文でふるまど明記、公式ポータル一覧に楽天掲載＋一般案内",
+    "evidence": "加須市公式HP本文『本市は、ふるまど（申請アプリIAM）によるオンラインワンストップ特例申請に対応しております』をbrowser.openで確認",
+    "rakuten_evidence": "加須市公式『ふるさとづくり寄附制度』ページのポータルサイト一覧に『楽天ふるさと納税』掲載をbrowser.openで確認し、上記一般案内と併せて楽天ルート成立",
+    "source_url": "https://www.city.kazo.lg.jp/kurashi_bosai/zeikin/2/32477.html"
+  },
+  {
+    "city_code": "18201",
+    "municipality": "福井市",
+    "verdict": "verified",
+    "reason": "公式本文で自治体マイページ明記、楽天店舗FAQ明記",
+    "evidence": "福井市公式HP本文『本市では、「自治体マイページ」よりオンラインでワンストップ特例申請することが可能です』をbrowser.openで確認",
+    "rakuten_evidence": "楽天市場内福井市FAQ検索結果に『オンライン申請「自治体マイページ」よりオンラインでワンストップ特例申請することが可能です』と明記（FAQ本文openは429で取得失敗のため検索抜粋）",
+    "source_url": "https://www.city.fukui.lg.jp/kurasi/tax/furusato/furusato4.html"
+  },
+  {
+    "city_code": "15217",
+    "municipality": "妙高市",
+    "verdict": "verified",
+    "reason": "公式本文でふるまど明記、楽天店舗FAQ明記",
+    "evidence": "妙高市公式HP本文『ふるさと納税総合窓口「ふるまど」と、スマートフォンアプリ「IAM」をご利用いただくことで、ワンストップ特例のオンライン申請ができます』をbrowser.openで確認",
+    "rakuten_evidence": "楽天市場妙高市FAQ本文『Q５．ワンストップ特例はオンラインで申請できますか？ A．できます。ふるさと納税総合窓口「ふるまど」から申請してください』をbrowser.openで確認",
+    "source_url": "http://www.city.Myoko.niigata.jp/docs/1010.html"
+  },
+  {
+    "city_code": "06205",
+    "municipality": "新庄市",
+    "verdict": "verified",
+    "reason": "公式本文で自治体マイページ明記、公式ポータル一覧に楽天掲載＋一般案内",
+    "evidence": "新庄市公式HP本文『本市にご寄附された方については、自治体マイページより、オンラインにてワンストップ特例申請を行うことができます』をbrowser.openで確認",
+    "rakuten_evidence": "新庄市公式『ふるさと納税の手続き』ページの申込先一覧に『楽天ふるさと納税』掲載をbrowser.openで確認し、一般案内と併せて成立",
+    "source_url": "https://www.city.shinjo.yamagata.jp/s002/070/080/20150408170508.html"
+  },
+  {
+    "city_code": "25213",
+    "municipality": "東近江市",
+    "verdict": "verified",
+    "reason": "自治体案内転載本文で自治体マイページ明記、公式ポータル一覧に楽天掲載＋一般案内",
+    "evidence": "ふるさとチョイス掲載『東近江市からのお知らせ』本文『寄附者個人の専用ページ「自治体マイページ」を開設しました！これに伴いオンラインでワンストップ特例申請ができるようになりました』をbrowser.openで確認",
+    "rakuten_evidence": "東近江市公式HP本文『東近江市では以下のポータルサイトから申込みを受け付けています。…「楽天ふるさと納税」』をbrowser.openで確認し、一般案内と併せて成立",
+    "source_url": "https://www.furusato-tax.jp/product/detail/25213/6037449"
+  },
+  {
+    "city_code": "41401",
+    "municipality": "有田町",
+    "verdict": "hold",
+    "reason": "本文取得失敗（browser.open 429）",
+    "evidence": "source_url本文をbrowser.openしたが429 upstream_unavailableで取得できず、窓口明記を直接確認できなかった",
+    "rakuten_evidence": "なし（本文未確認のため楽天ルートも未確認）",
+    "source_url": "https://www.town.arita.lg.jp/kiji003645/index.html"
+  },
+  {
+    "city_code": "30205",
+    "municipality": "御坊市",
+    "verdict": "hold",
+    "reason": "本文取得失敗（browser.open 429）",
+    "evidence": "source_url本文をbrowser.openしたが429 upstream_unavailableで取得できず、窓口明記を直接確認できなかった",
+    "rakuten_evidence": "なし（本文未確認のため楽天ルートも未確認）",
+    "source_url": "https://dshopping-furusato.docomo.ne.jp/jichitai/302058"
+  },
+  {
+    "city_code": "39201",
+    "municipality": "高知市",
+    "verdict": "hold",
+    "reason": "本文取得失敗（browser.open 429）",
+    "evidence": "source_url本文をbrowser.openしたが429 upstream_unavailableで取得できず、窓口明記を直接確認できなかった",
+    "rakuten_evidence": "なし（本文未確認のため楽天ルートも未確認）",
+    "source_url": "https://www.city.kochi.kochi.jp/soshiki/204/kakuteisinkokuwansutopu.html"
+  },
+  {
+    "city_code": "17206",
+    "municipality": "加賀市",
+    "verdict": "hold",
+    "reason": "本文取得失敗（browser.open 429）",
+    "evidence": "source_url本文をbrowser.openしたが429 upstream_unavailableで取得できず、窓口明記を直接確認できなかった",
+    "rakuten_evidence": "なし（本文未確認のため楽天ルートも未確認）",
+    "source_url": "https://www.city.kaga.ishikawa.jp/kurashi/furusato/3324.html"
+  },
+  {
+    "city_code": "13107",
+    "municipality": "墨田区",
+    "verdict": "hold",
+    "reason": "本文取得失敗（browser.open 429）",
+    "evidence": "source_url本文をbrowser.openしたが429 upstream_unavailableで取得できず、窓口明記を直接確認できなかった",
+    "rakuten_evidence": "なし（本文未確認のため楽天ルートも未確認）",
+    "source_url": "https://www.city.sumida.lg.jp/bunka_kanko/katusika_hokusai/kihu/furusato_shinsei2021.html"
+  },
+  {
+    "city_code": "47362",
+    "municipality": "八重瀬町",
+    "verdict": "verified",
+    "reason": "公式本文で自治体マイページ明記、同ページに楽天ポータル掲載＋一般案内",
+    "evidence": "八重瀬町公式HP本文『オンラインによる申請（自治体マイページ）』をbrowser.openで確認",
+    "rakuten_evidence": "同公式ページ本文『ふるさとチョイスや楽天ふるさと納税などの各ポータルサイトからのお手続きが可能です』およびポータル一覧に楽天掲載を確認し、一般案内と併せて成立",
+    "source_url": "https://www.town.yaese.lg.jp/docs/2017111500013/"
+  },
+  {
+    "city_code": "01633",
+    "municipality": "上士幌町",
+    "verdict": "verified",
+    "reason": "楽天店舗案内本文で自治体マイページ明記",
+    "evidence": "楽天市場上士幌町案内本文『上士幌町では「自治体マイページ」に対応しています』をbrowser.openで確認",
+    "rakuten_evidence": "同楽天ページ本文『楽天の注文者情報（＝会員登録情報）…オンライン申請ができません』等、楽天注文前提の案内であることを確認",
+    "source_url": "https://www.rakuten.co.jp/f016331-kamishihoro/contents/mypg/"
+  },
+  {
+    "city_code": "05212",
+    "municipality": "大仙市",
+    "verdict": "verified",
+    "reason": "公式本文で2025-06-16よりふるまど開始明記、同ページに楽天ポータル掲載＋一般案内",
+    "evidence": "大仙市公式HP本文『2025年6月16日（月曜日）より「ふるまど」を利用したオンラインワンストップ特例申請を開始いたします』をbrowser.openで確認",
+    "rakuten_evidence": "同公式ページの専用サイト一覧に『3 楽天ふるさと納税』掲載を確認し、一般案内と併せて成立（開始日以前の寄附は対象外として扱う前提）",
+    "source_url": "https://www.city.daisen.lg.jp/archive/p20240928172404"
+  },
+  {
+    "city_code": "37324",
+    "municipality": "小豆島町",
+    "verdict": "verified",
+    "reason": "公式本文で自治体マイページ明記（ふるなび・さとふるは各サイト限定と明示）、同ページに楽天ポータル掲載",
+    "evidence": "小豆島町公式HP本文『小豆島町で対応しているワンストップ特例オンライン申請サイト…・自治体マイページ／・ふるなびワンストップ e申請 (ふるなびからご寄附された方のみ)／・さとふるアプリdeワンストップ申請(さとふるからご寄附された方のみ)』をbrowser.openで確認",
+    "rakuten_evidence": "同公式ページのポータル一覧に『楽天ふるさと納税』掲載を確認。限定明示のない自治体マイページが楽天分に該当する一般案内として成立",
+    "source_url": "https://www.town.shodoshima.lg.jp/gyousei/choseijoho/furusato/6547.html"
+  },
+  {
+    "city_code": "22214",
+    "municipality": "藤枝市",
+    "verdict": "hold",
+    "reason": "本文取得失敗（browser.open 429）",
+    "evidence": "source_url本文をbrowser.openしたが429 upstream_unavailableで取得できず、窓口明記を直接確認できなかった",
+    "rakuten_evidence": "なし（本文未確認のため楽天ルートも未確認）",
+    "source_url": "https://item.rakuten.co.jp/f222143-fujieda/c/0000000159"
+  },
+  {
+    "city_code": "15222",
+    "municipality": "上越市",
+    "verdict": "verified",
+    "reason": "公式本文で全受付サイト対象＋新ふるまど明記、公式ポータル一覧に楽天掲載",
+    "evidence": "上越市公式HP本文『上越市が寄附を受け付けているふるさと納税サイトからのご寄附であれば、どちらのサイトでご寄付いただいても、オンラインワンストップ申請の対象となります』『新ふるまど（オンライン申請先）』をbrowser.openで確認",
+    "rakuten_evidence": "上越市公式申込ページ『参加しているポータルサイト…楽天ふるさと納税』をbrowser.openで確認し、全サイト対象案内と併せて成立",
+    "source_url": "https://www.city.joetsu.niigata.jp/soshiki/furusato-ouen/furusatonouzei-onestop.html"
+  },
+  {
+    "city_code": "20590",
+    "municipality": "飯綱町",
+    "verdict": "verified",
+    "reason": "自治体案内転載本文でふるまど明記、公式ページに楽天ポータル掲載＋一般案内",
+    "evidence": "セゾン掲載飯綱町案内本文『【 IAM 】をご利用いただき、「ふるまど」へアクセスすることで、オンラインワンストップ特例申請をご利用いただけます』をbrowser.openで確認。飯綱町公式HPでも『ふるさと納税総合窓口「ふるまど」』一般案内を確認",
+    "rakuten_evidence": "飯綱町公式HP本文で寄附ポータルとして『楽天ふるさと納税』を列挙していることをbrowser.openで確認し、一般案内と併せて成立",
+    "source_url": "https://furusato.saisoncard.co.jp/city.php?n=205907"
+  },
+  {
+    "city_code": "10426",
+    "municipality": "草津町",
+    "verdict": "hold",
+    "reason": "楽天根拠なし（公式一般案内は確認できたが、公式ページの楽天ポータル掲載・楽天店舗FAQ明記のいずれも確認できず）",
+    "evidence": "ふるなび掲載『草津町からのご案内』本文『草津町では自治体マイページを利用したオンライン申請がご利用可能です』および草津町公式特設サイト本文で同旨をbrowser.openで確認（ふるなび汎用一覧は根拠にしていない）",
+    "rakuten_evidence": "なし。楽天店舗の存在は検索で確認できたが、窓口を明記する楽天店舗FAQも、楽天ポータル掲載を示す公式ページも確認できなかった",
+    "source_url": "https://furunavi.jp/product_detail.aspx?pid=1112007"
+  },
+  {
+    "city_code": "05204",
+    "municipality": "大館市",
+    "verdict": "hold",
+    "reason": "公式案内本文に窓口明記なし（ふるなび汎用一覧のみで根拠にできない）",
+    "evidence": "ふるなび掲載『大館市からのご案内』本文をbrowser.openで確認したが、オンライン申請の利用推奨のみで自治体マイページ等の窓口名明記はなかった。窓口名はふるなび汎用『対応サービス一覧』にのみ現れた",
+    "rakuten_evidence": "なし（窓口自体が公式案内本文で未確認）",
+    "source_url": "https://furunavi.jp/product_detail.aspx?pid=396217&rid=0a6c354d0fb16c07b4b51702"
+  },
+  {
+    "city_code": "33212",
+    "municipality": "瀬戸内市",
+    "verdict": "verified",
+    "reason": "自治体案内転載本文で自治体マイページ明記、楽天店舗案内明記",
+    "evidence": "ふるラボ掲載瀬戸内市案内本文『マイナンバーカードをお持ちの方は、「自治体マイページ」からオンラインでのワンストップ特例申請が可能となっております』をbrowser.openで確認",
+    "rakuten_evidence": "楽天市場瀬戸内市店舗ページ本文『＜オンライン申請される方＞…下記URLから「自治体マイページ」にログインいただき手続きをお願いいたします』をbrowser.openで確認",
+    "source_url": "https://furusato.asahi.co.jp/city/detail/332127"
+  }
+]

@@ -1,0 +1,128 @@
+[
+  {
+    "city_code": "01519",
+    "municipality": "利尻富士町",
+    "verdict": "verified",
+    "reason": "窓口ふるまど明記＋公式ページに楽天ポータル掲載＋一般案内",
+    "evidence": "dショッピングふるさと納税百選自治体ページ本文「ワンストップ申請オンラインサービス：ふるまど」「『ふるまど』および公的個人認証アプリ＜アイアム＞と、マイナンバーカードを利用して申請します」をbrowser.openで確認",
+    "rakuten_evidence": "利尻富士町公式HP（https://www.town.rishirifuji.hokkaido.jp/rishirifuji/1263.htm）本文にポータルサイトとして「〇楽天ふるさと納税」掲載をbrowser.openで確認。窓口案内はポータル限定でない一般案内",
+    "source_url": "https://dshopping-furusato.docomo.ne.jp/jichitai/015199"
+  },
+  {
+    "city_code": "36202",
+    "municipality": "鳴門市",
+    "verdict": "hold",
+    "reason": "楽天根拠なし",
+    "evidence": "ファミマふるさと納税掲載の自治体案内本文「『自治体マイページ』サービスよりオンラインでのワンストップ特例申請が可能です」をbrowser.openで確認（窓口明記あり）",
+    "rakuten_evidence": "市公式ページの楽天ポータル掲載、楽天店舗FAQ等の明記、本文の楽天・全ポータル対象明記はいずれもbrowser.openで確認できず（楽天商品ページ本文にも自治体マイページ明記なし）",
+    "source_url": "https://furusato.family.co.jp/gifts/detail/?gid=2502e083a5ca53cdf9558bffad04d892251a747b1fdef0013ce1a601a9e9e990"
+  },
+  {
+    "city_code": "01460",
+    "municipality": "上富良野町",
+    "verdict": "verified",
+    "reason": "窓口自治体マイページ明記＋公式ページに楽天ポータル掲載＋一般案内",
+    "evidence": "上富良野町公式HP（https://www.town.kamifurano.hokkaido.jp/index.php?id=3472）本文「上富良野町では、自治体マイページからオンライン申請ができるようになりました」をbrowser.openで確認",
+    "rakuten_evidence": "同町公式HP（https://www.town.kamifurano.hokkaido.jp/index.php?id=2097）本文のふるさと納税サイト一覧に「『楽天』」掲載をbrowser.openで確認。窓口案内は一般案内",
+    "source_url": "https://dshopping-furusato.docomo.ne.jp/jichitai/014605"
+  },
+  {
+    "city_code": "46206",
+    "municipality": "阿久根市",
+    "verdict": "verified",
+    "reason": "窓口自治体マイページ明記＋楽天店舗ページに明記",
+    "evidence": "JRE MALL掲載の自治体案内本文「自治体マイページによるオンラインワンストップ特例申請が可能となりました」をbrowser.openで確認",
+    "rakuten_evidence": "楽天市場阿久根市商品ページ（https://item.rakuten.co.jp/f462063-akune/a-12-312/）本文「ワンストップ特例申請書が必要な場合は、【自治体マイページ】の『書類発行』または【楽天ふるさと納税 紙面での申請手順ガイド】よりダウンロード」をbrowser.openで確認",
+    "source_url": "https://furusato.jreast.co.jp/furusato/municipality/detail/f504"
+  },
+  {
+    "city_code": "21209",
+    "municipality": "羽島市",
+    "verdict": "hold",
+    "reason": "複数窓口選択不明",
+    "evidence": "JRE MALL掲載案内本文は電子申請「【ふるさとPASS】」と明記する一方、羽島市公式HP（https://www.city.hashima.lg.jp/1456.html）本文は申請方法として「ふるさと納税総合窓口『ふるまど』」を案内。いずれもbrowser.openで確認し、楽天寄付時の窓口選択が不明",
+    "rakuten_evidence": "楽天ルートでどちらの窓口かを示す明記を確認できず",
+    "source_url": "https://furusato.jreast.co.jp/furusato/municipality/detail/f676"
+  },
+  {
+    "city_code": "15208",
+    "municipality": "小千谷市",
+    "verdict": "verified",
+    "reason": "窓口ふるまど明記＋公式資料に楽天ポータル掲載＋一般案内",
+    "evidence": "小千谷市公式HP本文「『ふるまど』を利用してスマートフォンからオンラインで申請できます」をbrowser.openで確認",
+    "rakuten_evidence": "小千谷市公式資料（https://www.city.ojiya.niigata.jp/uploaded/attachment/40162.pdf）本文「返礼品の詳細は以下のポータルサイトで…楽天ふるさと納税」をbrowser.openで確認。窓口案内は一般案内",
+    "source_url": "https://www.city.ojiya.niigata.jp/site/furusato-tax/onestop.html"
+  },
+  {
+    "city_code": "27206",
+    "municipality": "泉大津市",
+    "verdict": "verified",
+    "reason": "窓口自治体マイページ明記＋公式ページに楽天ポータル掲載＋一般案内",
+    "evidence": "泉大津市公式HP本文「オンラインワンストップ特例申請システム『自治体マイページ』を導入しています」をbrowser.openで確認",
+    "rakuten_evidence": "泉大津市公式ふるさと納税ページ（https://www.city.izumiotsu.lg.jp/kakuka/koushitsu/hishokoho/tantougyoumu/hurusato/izumiotsufurusatoLP/9568.html）本文「ふるさと納税サイト紹介」に楽天ふるさと納税バナー・リンク掲載をbrowser.openで確認。窓口案内は一般案内",
+    "source_url": "https://www.city.izumiotsu.lg.jp/kakuka/koushitsu/hishokoho/tantougyoumu/hurusato/9907.html"
+  },
+  {
+    "city_code": "42211",
+    "municipality": "五島市",
+    "verdict": "verified",
+    "reason": "窓口ふるまど明記＋公式ページに楽天ポータル掲載＋一般案内（ふるなび汎用一覧は根拠にしていない）",
+    "evidence": "ふるなび掲載の「五島市からのご案内」本文「■オンライン申請『ふるまど』をご利用ください」をbrowser.openで確認",
+    "rakuten_evidence": "五島市公式HP（https://www.city.goto.nagasaki.jp/li/shisei/020/090/index.html）本文「インターネットからのお申し込み」に「楽天」掲載をbrowser.openで確認。窓口案内は一般案内",
+    "source_url": "https://furunavi.jp/product_detail.aspx?pid=520470&rid=b5d888b7027603f5950d1da0"
+  },
+  {
+    "city_code": "01436",
+    "municipality": "雨竜町",
+    "verdict": "verified",
+    "reason": "窓口ふるまど明記＋本文に楽天明記",
+    "evidence": "雨竜町公式HP本文「『IAM』と『ふるまど』を利用したワンストップ特例制度のオンライン申請サービス」をbrowser.openで確認",
+    "rakuten_evidence": "同公式HP本文「対応している寄付方法はふるなび、ANA、楽天、JRE、三越、セゾン、au、FAX、申請書となります」と楽天明記をbrowser.openで確認",
+    "source_url": "https://www.town.uryu.hokkaido.jp/docs/4532.html"
+  },
+  {
+    "city_code": "28221",
+    "municipality": "丹波篠山市",
+    "verdict": "verified",
+    "reason": "窓口自治体マイページ明記＋公式ページに楽天ポータル掲載＋一般案内（ふるなび汎用一覧は根拠にしていない）",
+    "evidence": "ふるなび掲載の丹波篠山市案内本文「マイナンバーカードをお持ちの方は自治体マイページがおすすめ」「自治体マイページはこちら https://mypg.jp/」をbrowser.openで確認",
+    "rakuten_evidence": "丹波篠山市公式HP（https://www.city.tambasasayama.lg.jp/soshikikarasagasu/sozoutoshika/kigyoshinko/furusato/5395.html）本文に楽天ふるさと納税バナー・リンク掲載をbrowser.openで確認。窓口案内は一般案内",
+    "source_url": "https://furunavi.jp/product_detail.aspx?pid=2011348"
+  },
+  {
+    "city_code": "46215",
+    "municipality": "薩摩川内市",
+    "verdict": "verified",
+    "reason": "窓口自治体マイページ明記＋公式ページに楽天ポータル掲載＋一般案内（ふるなび汎用一覧は根拠にしていない）",
+    "evidence": "ふるなび掲載の「薩摩川内市からのご案内」本文「▼自治体マイページよりご申請ください」をbrowser.openで確認",
+    "rakuten_evidence": "薩摩川内市公式HP（https://www.city.satsumasendai.lg.jp/soshiki/1007/1/2/1192.html）本文「本市は以下の寄附受付サイトのみ…楽天ふるさと納税」をbrowser.openで確認。窓口案内は一般案内",
+    "source_url": "https://furunavi.jp/product_detail.aspx?pid=826949"
+  },
+  {
+    "city_code": "43210",
+    "municipality": "菊池市",
+    "verdict": "verified",
+    "reason": "窓口自治体マイページ明記＋公式ページに楽天ポータル掲載＋一般案内",
+    "evidence": "菊池市公式サイト本文「オンラインでの受付については自治体マイページでの対応となります」をbrowser.openで確認",
+    "rakuten_evidence": "同公式本文に申込サイトとして「『楽天ふるさと納税』・『ふるさとチョイス』…でのお申込み」掲載をbrowser.openで確認。窓口案内は一般案内",
+    "source_url": "https://www.city.kikuchi.lg.jp/article/view/1430/16336.html"
+  },
+  {
+    "city_code": "46505",
+    "municipality": "屋久島町",
+    "verdict": "verified",
+    "reason": "窓口自治体マイページ明記＋公式ページに楽天ポータル掲載＋一般案内",
+    "evidence": "屋久島町公式HP本文「2 オンラインによる手続き（自治体マイページ）」をbrowser.openで確認",
+    "rakuten_evidence": "屋久島町公式ふるさと納税ページ（https://www.town.yakushima.kagoshima.jp/gyosei/furusatonozei/index.html）本文のサイト一覧に「楽天ふるさと納税」掲載をbrowser.openで確認。窓口案内は一般案内",
+    "source_url": "https://www.town.yakushima.kagoshima.jp/gyosei/furusatonozei/2873.html"
+  },
+  {
+    "city_code": "46404",
+    "municipality": "長島町",
+    "verdict": "verified",
+    "reason": "窓口自治体マイページ明記＋楽天店舗ページに明記",
+    "evidence": "長島町公式HP（https://www.town.nagashima.lg.jp/info_chisei/%e3%81%b5%e3%82%8b%e3%81%95%e3%81%a8%e7%b4%8d%e7%a8%8e%e3%80%80%e6%8e%a7%e9%99%a4%e7%94%b3%e8%ab%8b%e3%81%ae%e3%81%94%e6%a1%88%e5%86%85/）本文「『自治体マイページ』へのご登録・ログインによりオンラインワンストップ申請が可能です」をbrowser.openで確認",
+    "rakuten_evidence": "楽天市場長島町店舗ページ（https://www.rakuten.co.jp/f464040-nagashima/contents/online-onestop/）題名「『自治体マイページ』のオンラインワンストップ申請」をbrowser.openで確認",
+    "source_url": "https://furusato.asahi.co.jp/city/detail/464040"
+  }
+]
